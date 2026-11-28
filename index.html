@@ -1,29 +1,76 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PJSK 虚拟歌手与原创角色研究</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f3f7f7;color:#193b45;font:16px/1.6 system-ui,-apple-system,sans-serif}
-main{max-width:70rem;margin:auto;padding:clamp(1.1rem,6vw,4rem)}
-h1{font-size:clamp(1.8rem,5vw,3.1rem);line-height:1.2;margin:.25em 0}
-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin:1.8rem 0}
-nav a{display:block;color:#193b45;background:white;border:1px solid #c5dce0;border-radius:.8rem;text-decoration:none;padding:1.2rem}
-nav a:hover{border-color:#087f8c}
-nav a:focus-visible{outline:3px solid #087f8c;outline-offset:3px}
-nav strong{font-size:1.2rem;color:#086475}nav p{margin:.35rem 0 0}
-footer a{color:#086475}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="在一页浏览 PJSK 虚拟歌手与原创角色的关系雷达、周年趋势和歌曲统计，查看评分对应的日文剧情出处。">
+  <meta name="theme-color" content="#f7faf9">
+  <title>PJSK 虚拟歌手与原创角色研究</title>
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script type="module" src="./assets/app.js"></script>
 </head>
-<body><main>
-<h1>PJSK 虚拟歌手与原创角色研究</h1>
-<p>日服剧情全文复评与歌曲数据 · 截至 2026-11-28</p>
-<nav aria-label="三个交互页面">
-<a href="radar/"><strong>剧情关系雷达</strong><p>比较20位原创角色与六位虚拟歌手的成长、情感与综合评分，逐组查看剧情出处。</p></a>
-<a href="music/"><strong>五团歌曲与VS占比</strong><p>切换团队、书下曲范围和占比口径，筛选每位歌手的曲目。</p></a>
-<a href="timeline/"><strong>周年趋势与角色评分</strong><p>从1周年到当前的七个截点，对照歌曲参与分布与各角色的剧情评分依据。</p></a>
-</nav>
-<footer><a href="https://github.com/HachiMiku39/PJSK-Virtual-Singer-OC-Relationship-Research/blob/6352917ce653b77639b157ae0af411d66c833841/research/timeline/README.md">复评报告与数据来源</a></footer>
-</main></body>
+<body>
+  <div id="research-app">
+    <header class="site-header">
+      <div class="site-frame header-inner">
+        <a class="site-brand" href="./">
+          <span class="site-emblem" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>PJSK 关系研究</span>
+        </a>
+        <a class="report-link" href="https://github.com/HachiMiku39/PJSK-Virtual-Singer-OC-Relationship-Research/blob/e2f6b1b3b5f1f28d3b2aa72d529631a59ea344c7/research/timeline/README.md" target="_blank" rel="noopener">
+          研究报告 <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="site-frame overview" aria-labelledby="research-title">
+        <div class="intro">
+          <p class="data-vintage"><span class="vintage-dot" aria-hidden="true"></span> 日服资料 <span class="vintage-divider" aria-hidden="true">·</span> <time datetime="2026-11-28">2026-11-28</time></p>
+          <h1 id="research-title">PJSK 虚拟歌手与<span>原创角色研究</span></h1>
+          <p class="intro-summary">从剧情证据看角色关系，比较七个截点的评分变化与五团歌曲中的虚拟歌手参与情况。</p>
+        </div>
+
+        <div class="coverage" role="group" aria-label="资料覆盖范围">
+          <dl class="metrics">
+            <div class="metric hero-metric"><dt>组角色关系</dt><dd>120</dd></div>
+            <div class="metric"><dt>个评分截点</dt><dd>7</dd></div>
+            <div class="metric"><dt>支原创团队</dt><dd>5</dd></div>
+          </dl>
+          <div class="coverage-map" aria-hidden="true">
+            <span class="map-miku"></span><span class="map-rin"></span><span class="map-len"></span>
+            <span class="map-luka"></span><span class="map-meiko"></span><span class="map-kaito"></span>
+          </div>
+        </div>
+      </section>
+
+      <div id="workspace-nav"></div>
+      <div class="view-navigation">
+        <div class="site-frame view-navigation-inner">
+          <div class="view-tabs" role="tablist" aria-label="研究视图">
+            <button class="view-tab" id="tab-radar" type="button" role="tab" aria-selected="true" aria-controls="panel-radar" tabindex="0" data-view="radar">关系雷达</button>
+            <button class="view-tab" id="tab-timeline" type="button" role="tab" aria-selected="false" aria-controls="panel-timeline" tabindex="-1" data-view="timeline">周年趋势</button>
+            <button class="view-tab" id="tab-music" type="button" role="tab" aria-selected="false" aria-controls="panel-music" tabindex="-1" data-view="music">歌曲统计</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-frame view-content">
+        <noscript><p class="panel-status">启用 JavaScript 后即可操作图表与筛选器。</p></noscript>
+        <section class="view-panel" id="panel-radar" role="tabpanel" aria-labelledby="tab-radar" tabindex="0">
+          <p class="panel-status" data-status="radar" role="status">正在载入关系雷达…</p>
+          <div class="view-mount" data-mount="radar"></div>
+        </section>
+        <section class="view-panel" id="panel-timeline" role="tabpanel" aria-labelledby="tab-timeline" tabindex="0" hidden>
+          <p class="panel-status" data-status="timeline" role="status">正在载入周年趋势…</p>
+          <div class="view-mount" data-mount="timeline"></div>
+        </section>
+        <section class="view-panel" id="panel-music" role="tabpanel" aria-labelledby="tab-music" tabindex="0" hidden>
+          <p class="panel-status" data-status="music" role="status">正在载入歌曲统计…</p>
+          <div class="view-mount" data-mount="music"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
 </html>
