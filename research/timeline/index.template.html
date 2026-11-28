@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PJSK 周年前后关系与歌曲统计</title>
+<style>
+:root{color-scheme:light;--ink:#193b45;--muted:#4f6a73;--line:#d1dfe1;--bg:#f3f7f7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:28px 18px 48px}h1,h2{margin:.25em 0 .65em;line-height:1.2}h1{font-size:clamp(1.8rem,5vw,3rem)}a{color:#065a8c}nav,.filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end}section{background:#fff;border:1px solid var(--line);border-radius:12px;margin:18px 0;padding:clamp(12px,3vw,24px)}label{display:grid;gap:5px;font-weight:600;font-size:.92rem}select{padding:6px 9px;border:1px solid #849fa6;border-radius:6px;color:var(--ink);background:white;font:inherit}table{width:100%;border-collapse:collapse;margin:12px 0;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--line);text-align:left;padding:7px 9px;white-space:nowrap}thead{background:#edf6f6}.scroll{overflow-x:auto}button,summary{cursor:pointer}button{color:#09627b;background:white;border:1px solid #9ab3b8;padding:2px 8px;border-radius:5px;font:inherit}button[aria-pressed=true]{background:#dcf1f2}small,.muted{color:var(--muted)}:focus-visible{outline:3px solid #00789c;outline-offset:2px}.note{padding:5px 12px;border-left:3px solid #176177}.bar{height:7px;display:block;background:#25837b;border-radius:2px}
+</style>
+</head>
+<body><main>
+<nav><a href="../all-characters/dashboard.html">剧情关系雷达</a><a href="../music/index.html">歌曲明细</a><a href="README.md">研究方法与来源</a></nav>
+<h1>从1周年到现在，六位VS的角色怎样变化？</h1>
+<section aria-labelledby="story-head">
+<h2 id="story-head">角色关系与历史评分依据</h2>
+<p class="note">历史栏显示截点内逐项复评值，以及引用均已公开的可复用档。待评表示需要补日期或重读该阶段正文。当前栏为11月28日的完整评分。</p>
+<div class="filters"><label>原创角色<select id="oc"></select></label><label>截止截点<select id="phase"></select></label></div>
+<p id="coverage" class="muted" aria-live="polite"></p>
+<div class="scroll"><table>
+<thead><tr><th scope="col">虚拟歌手</th><th scope="col">成长原指数</th><th scope="col">情感原指数</th><th scope="col">综合相对分</th><th scope="col">已取值维度</th></tr></thead>
+<tbody id="pair-table"></tbody></table></div>
+<h3 id="pair-heading"></h3>
+<div class="scroll"><table>
+<thead><tr><th scope="col">截点</th><th scope="col">成长原指数</th><th scope="col">情感原指数</th><th scope="col">已核评分维度</th><th scope="col">可定位的历史证据</th></tr></thead>
+<tbody id="series"></tbody></table></div>
+<div id="details"></div>
+</section>
+<section aria-labelledby="music-head">
+<h2 id="music-head">各阶段的歌曲参与</h2>
+<div class="filters"><label>团队<select id="unit"><option value="all">五团合计</option></select></label>
+<label>歌曲范围<select id="scope"><option value="all">全部常规SEKAI版</option><option value="commissioned">游戏书下曲</option><option value="covers">非书下曲</option></select></label>
+<label>观察窗口<select id="window"><option value="period">仅该阶段新增曲</option><option value="cumulative">截至该阶段累计</option></select></label></div>
+<p class="muted">每格显示参与曲数与带VS曲目覆盖率。多人合唱各计一次。当前阶段为2026年10月1日至11月28日，时长短于周年阶段。</p>
+<div class="scroll"><table id="music-table"></table></div>
+</section>
+</main>
+<script id="timeline-data" type="application/json">__TIMELINE_DATA__</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const data = JSON.parse($('timeline-data').textContent);
+const names = ['初音未来','镜音铃','镜音连','巡音流歌','MEIKO','KAITO'];
+const units = ['Leo/need','MORE MORE JUMP！','Vivid BAD SQUAD','Wonderlands×Showtime','25时，在Nightcord。'];
+const unitKeys = ['light_sound','idol','street','theme_park','school_refusal'];
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const option = (value,label) => '<option value="'+esc(value)+'">'+esc(label)+'</option>';
+$('oc').innerHTML = [...new Set(data.records.map(r=>r.oc))].map(oc=>option(oc,oc)).join('');
+$('phase').innerHTML = data.checkpoints.map((x,i)=>option(i,x.label+' · '+x.through)).join('');
+$('phase').value = String(data.checkpoints.length-1);
+$('unit').innerHTML += unitKeys.map((u,i)=>option(u,units[i])).join('');
+const score = (value,digits=2) => value == null ? '待评' : value.toFixed(digits);
+const cells = values => values.map(value=>'<td>'+value+'</td>').join('');
+const dimensions = row => row.grades.filter(x=>x != null).length;
+let selectedSinger = names[0];
+function story() {
+  const stage=Number($('phase').value);
+  const pairs=data.records.filter(r=>r.oc===$('oc').value);
+  if (!pairs.length) return;
+  const current=pairs.find(r=>r.vs===selectedSinger) ?? pairs[0];
+  const count=data.records.reduce((n,r)=>n+Number(r.checkpoints[stage].growth!=null&&r.checkpoints[stage].emotion!=null),0);
+  $('coverage').textContent='五团在此截点可显示两项原指数：'+count+'／120组。';
+  $('pair-table').innerHTML=pairs.map(r=>{
+    const row=r.checkpoints[stage];
+    return '<tr><th scope="row"><button data-pair="'+esc(r.vs)+'" aria-pressed="'+(r===current)+'">'+esc(r.vs)+'</button></th>'+
+      cells([score(row.growth),score(row.emotion),score(row.combined_relative),dimensions(row)+'／9'])+'</tr>';
+  }).join('');
+  $('pair-heading').textContent=current.oc+' — '+current.vs;
+  $('series').innerHTML=current.checkpoints.map((r,i)=>'<tr><th scope="row">'+esc(data.checkpoints[i].label)+'</th>'+
+    cells([score(r.growth),score(r.emotion),dimensions(r)+'／9',r.eligible_refs?.length ?? '见当前研究报告'])+'</tr>').join('');
+  const row=current.checkpoints[stage];
+  const grades=data.dimensions.map((label,i)=>'<li>'+esc(label)+'：'+(row.grades[i]??'待评')+'</li>').join('');
+  const links=(row.eligible_refs??[]).map(key=>{
+    const ref=data.refs[key];return '<li>'+esc(ref.date)+' · <a href="'+esc(ref.url)+'">'+esc(ref.title)+'</a> <small>'+esc(ref.basis)+'</small></li>';
+  }).join('');
+  const undated=current.date_unresolved.map(key=>{
+    const ref=data.refs[key];return '<li><a href="'+esc(ref.url)+'">'+esc(ref.title)+'</a> <small>'+esc(ref.basis)+'</small></li>';
+  }).join('');
+  $('details').innerHTML='<details><summary>维度与证据</summary>'+
+    (row.rationale?'<p><strong>本截点逐项复评。</strong> '+esc(row.rationale)+'</p>':'')+'<ul>'+grades+'</ul>'+
+    (links?'<p>截点前可定位的引用</p><ul>'+links+'</ul>':'')+
+    (row.eligible_refs&&undated?'<p>待核公开日期</p><ul>'+undated+'</ul>':'')+
+    (!row.eligible_refs?'<p><a href="../all-characters/refined-ranking.md">当前评分的逐组剧情出处</a></p>':'')+'</details>';
+}
+function music() {
+  const selected=$('unit').value;
+  const units=selected==='all'?unitKeys:[selected];
+  const scope=$('scope').value, windowName=$('window').value;
+  const head=['截点','带VS／总曲数',...names,'主数据快照'];
+  $('music-table').innerHTML='<thead><tr>'+head.map(x=>'<th scope="col">'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+
+    data.music.map(row=>{
+      let withVs=0,total=0;
+      const counts=Array(6).fill(0);
+      for(const unit of units){
+        const s=row.counts[unit][scope][windowName];
+        withVs+=s.with_vs;total+=s.total;s.counts.forEach((n,i)=>counts[i]+=n);
+      }
+      const ratios=counts.map(n=>withVs?n/withVs*100:null);
+      return '<tr><th scope="row">'+esc(row.label)+'<br><small>'+esc(row.through)+'</small></th>'+
+        cells([withVs+'／'+total,...counts.map((n,i)=>n+' · '+(ratios[i]==null?'—':ratios[i].toFixed(1)+'%')+
+          '<span class="bar" aria-hidden="true" style="width:'+(ratios[i]??0)+'%"></span>'),
+          '<a href="https://github.com/'+esc(row.repo)+'/commit/'+esc(row.commit)+'">'+esc(row.commit.slice(0,8))+'</a>'])+'</tr>';
+    }).join('')+'</tbody>';
+}
+for(const id of ['oc','phase'])$(id).addEventListener('change',story);
+for(const id of ['unit','scope','window'])$(id).addEventListener('change',music);
+$('pair-table').addEventListener('click',event=>{
+  const button=event.target.closest('button[data-pair]');
+  if(!button)return;
+  selectedSinger=button.dataset.pair;story();
+  [...$('pair-table').querySelectorAll('button')].find(x=>x.dataset.pair===selectedSinger)?.focus();
+});
+story();music();
+</script>
+</body></html>
