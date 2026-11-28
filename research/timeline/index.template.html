@@ -64,7 +64,10 @@ const color = (name) => /^#[0-9A-F]{6}$/i.test(singerColors[name]) ? singerColor
 const badge = name => '<span class="key" aria-hidden="true" style="--singer:'+color(name)+'"></span>';
 const refLink = key => {
   const ref=data.refs[key];
-  return '<a href="'+esc(ref.url)+'">'+esc(ref.title)+'</a> <small>'+esc(ref.date ?? ref.basis)+'</small>';
+  const date=esc(ref.date ?? ref.basis);
+  const publication=ref.date_url?'<a href="'+esc(ref.date_url)+'" title="'+esc(ref.basis)+'">'+date+'</a>':date;
+  const canonical=ref.canonical_story_url?' · <a href="'+esc(ref.canonical_story_url)+'">同文的已日期版本</a>':'';
+  return '<a href="'+esc(ref.url)+'">'+esc(ref.title)+'</a> <small>'+publication+canonical+'</small>';
 };
 let selectedSinger = names[0];
 function chart(pairs, current, stage) {
@@ -112,7 +115,9 @@ function story() {
   const current=pairs.find(r=>r.vs===selectedSinger) ?? pairs[0];
   $('story-head').style.setProperty('--oc-color',color(current.oc));
   const positive=data.records.reduce((n,r)=>n+Number(r.checkpoints[stage].grades.some(x=>x>0)),0);
-  $('coverage').textContent='本截点覆盖120组，其中'+positive+'组有可授正分的证据。';
+  const full=data.full_text_coverage;
+  const reviewed=full?'已审读 '+full.sources_fully_reviewed.toLocaleString('zh-CN')+' 份日文转录。':'';
+  $('coverage').textContent=reviewed+'本截点覆盖120组，其中'+positive+'组有可授正分的证据。';
   $('pair-table').innerHTML=[...pairs].sort((a,b)=>a.checkpoints[stage].combined_relative_rank-b.checkpoints[stage].combined_relative_rank).map(r=>{
     const row=r.checkpoints[stage];
     return '<tr'+(r===current?' data-active':'')+'><th scope="row"><button data-pair="'+esc(r.vs)+'" aria-pressed="'+(r===current)+'">'+badge(r.vs)+esc(r.vs)+'</button></th>'+
@@ -125,7 +130,13 @@ function story() {
     cells([score(r.growth),score(r.emotion),score(r.combined),score(r.combined_relative),
       '<button data-stage="'+i+'" aria-pressed="'+(i===stage)+'">'+r.eligible_refs.length+'处</button>'])+'</tr>').join('');
   const row=current.checkpoints[stage];
-  const grades=data.dimensions.map((label,i)=>'<li>'+esc(label)+' '+row.grades[i]+'</li>').join('');
+  const grades=data.dimensions.map((label,i)=>{
+    const sources=row.refs_by_dimension?.[i] ?? [];
+    const grade=esc(label)+' '+row.grades[i];
+    if (!sources.length) return '<li>'+grade+'</li>';
+    return '<li><details><summary>'+grade+' · '+sources.length+'处</summary><ul class="link-list">'+
+      sources.map(key=>'<li>'+refLink(key)+'</li>').join('')+'</ul></details></li>';
+  }).join('');
   const links=row.eligible_refs.map(key=>'<li>'+refLink(key)+'</li>').join('');
   const undated=current.date_unresolved.map(key=>'<li>'+refLink(key)+'</li>').join('');
   const notes=(stage===data.checkpoints.length-1?[row]:current.checkpoints.slice(0,stage+1))
@@ -133,14 +144,16 @@ function story() {
        (stage===data.checkpoints.length-1?'':'<ul class="link-list">'+note.refs.map(key=>'<li>'+refLink(key)+'</li>').join('')+'</ul>')+'</li>').join('');
   const ties=data.ties[stage].filter(t=>t.pairs.includes(current.pair_id)).map(t=>{
     const other=pairs.find(p=>p.pair_id!==current.pair_id&&t.pairs.includes(p.pair_id));
-    return '<li><strong>'+esc(other.vs+' · '+metrics[t.metric])+'</strong> '+esc(t.rationale)+'</li>';
+    const citations=Object.values(t.refs_by_pair ?? {}).flat().map(key=>'<li>'+refLink(key)+'</li>').join('');
+    return '<li><strong>'+esc(other.vs+' · '+metrics[t.metric])+'</strong> '+esc(t.rationale)+
+      (citations?'<ul class="link-list">'+citations+'</ul>':'')+'</li>';
   }).join('');
   $('details').innerHTML='<details class="evidence" open><summary>维度与证据 · '+esc(data.checkpoints[stage].label)+'</summary>'+
     '<p>'+esc(row.status)+'</p><ul>'+grades+'</ul>'+
     (notes?'<p>截至本期的判读</p><ol class="review-list">'+notes+'</ol>':'<p>现有检索没有定位可在本期授分的个别证据。</p>')+
     (ties?'<p>同分对读</p><ul>'+ties+'</ul>':'')+'</details>'+
     (links?'<details class="evidence"><summary>全部已用出处 · '+row.eligible_refs.length+'处</summary><ul class="link-list">'+links+'</ul></details>':'')+
-    (stage<data.checkpoints.length-1&&undated?'<details class="evidence"><summary>尚未定位公开日期的材料</summary><ul>'+undated+'</ul></details>':'');
+    (undated?'<details class="evidence"><summary>尚未定位公开日期的材料</summary><ul>'+undated+'</ul></details>':'');
 }
 function music() {
   const selected=$('unit').value;

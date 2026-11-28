@@ -1,4 +1,4 @@
-> **2026-11-28 更新** · [日服剧情复评](research/all-characters/november-28-update.md) · [五团VS曲数与占比](research/music/index.html)
+> **2026-11-28 日服全文复评** · [研究结果与逐期出处](research/timeline/README.md) · [周年趋势](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/timeline/) · [角色雷达](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/radar/) · [五团 VS 曲数与占比](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/music/)
 
 > **2026-11-09 社区联想补充**：[剧情＋社区候选配对（重点WxS）](research/community/README.md)。司—KAITO、笑梦—未来、宁宁—流歌、类—连；定性候选，剧情原分保留。
 
@@ -6,9 +6,9 @@
 
 # PJSK 虚拟歌手与原创角色的关系研究
 
-以10月12日为剧情基线，最新增量复评截至2026年11月28日。项目研究20名原创角色与6位虚拟歌手的120组关系。成长作用与情感表现分别细分评分，综合先计算两套角色内相对指数的1:1原平均，再以每角色最高原平均归一100。每组列9个维度的理由、独立剧情线及日文来源。
+项目研究 20 名原创角色与 6 位虚拟歌手的 120 组关系。全文复评覆盖固定日文转录的 4,265 份文本，提供 1 至 6 周年和 2026-11-28 共七个截点评分。成长与情感分别以每位 OC 的最高分为 100。综合取两套相对分的 1:1 平均，再以该 OC 的最高均值归一为 100。每个非零维度附有日文原文行号。 [全文范围和日期核验](research/timeline/date-audit.md)
 
-**114组完成本轮正文证据窗口核验；一歌6组的原整数档保留；当前120组另外作有来源的细分比较。** 补查原5项情感待查后，成长和情感120组原始指数均完整；新增各角色两套最高值分别为100的相对分，原始档位与指数保留。这是有来源的首轮研究编码，不是4147篇全文逐行穷尽审计或官方结论。
+10 月 12 日版核验 114 组证据窗口，并沿用一歌 6 组首评。历次评分可以在 [旧分与全文复评差异](research/timeline/changes.json) 中对照。
 
 ## 查看结果
 

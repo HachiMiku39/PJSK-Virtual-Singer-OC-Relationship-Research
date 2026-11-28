@@ -1,6 +1,6 @@
 # PJSK是否“端水”：分配结果、制作职责与因果边界
 
-更新：2026-10-12。这是公开材料与剧情编码的研究分析，不是内部决策记录。
+剧情初版发布于 2026-10-12，官方资料补核至 2026-11-28。
 
 [返回首页](../../README.md) · [120组逐维研究](../all-characters/README.md) · [交互图表](../all-characters/dashboard.html) · [魔法未来2020—2026逐曲原记录](../miku-centrality/mirai-setlists.json) · [原专题与详细计数口径](../miku-centrality/README.md)
 
@@ -88,6 +88,12 @@ PJSK官方人物页区分现实世界的歌手与SEKAI中的不同形象，公�
 |主动削弱Miku或强迫所有关系同质|部分年度个人独唱份额较低|2024/2026回升及持续中心品牌、关系差异是反证/限制；需长期绝对内容与特殊定位前后比较|
 
 截至补查，已找到CP特定上映活动关注组合平衡的公开说明，但没有找到足以确认“六VS剧情/舞台一律均分”或“削弱Miku”的公开配额文件或内部指令。没有找到不等于不存在；研究将它标为未证明，而不以粉丝愤怒、公司名单或相关性替代证据。
+
+## 2026 年 11 月官方材料补核
+
+- **魔法未来。** CFM 11 月 11 日更新了 2027 征曲的投稿渠道，继续接受六位歌手的投稿，并承诺在现场演出一首大奖作品。2019 年征曲已经向六位开放，早于 PJSK 上线。两份规则确认了公开征曲的范围，整场曲目配置仍要用演后逐曲表核算。 [CFM 2027 征曲公告](https://www.crypton.co.jp/cfm/news/2026/09/07_mm27musiccon) · [2019 官方征曲规则](https://piapro.jp/pages/official_collabo/magical2019_music/detail)
+- **游戏与角色商品。** SEGA 与 Colorful Palette 11 月 26 日公布新书下曲与 World Crown 档期，六位 VS 的剧情份额在公告中没有公开。CFM 11 月 25 日给 MEIKO 推出日、英语通知语音，是继初音未来后的第二款角色通知语音。公告分别证明游戏活动与角色商品有新增内容。 [SEGA 联合公告](https://www.sega.jp/topics/detail/261126_3/) · [CFM 官方博客](https://blog.piapro.net/2026/11/oy261125.html)
+- **决策归属。** CFM 岗位说明列出 CG 演唱会制作、内外部协调及现场监修职责。TOKYO MX 11 月 21 日幕后节目的公开简介确认采访了创作者与相关人员。本轮没有取得节目逐字稿，也未从上述公开资料定位到每位歌手份额的审批链。 [CFM 岗位说明](https://www.crypton.co.jp/recruit/career/job_live.html) · [TOKYO MX 节目页](https://s.mxtv.jp/magicalmirai2026_tokuban_lm/)
 
 复核命令：`python3 research/miku-centrality/audit_mirai.py`。若要改变剧情分档，请提供具体关系ID、维度及日文行号；若要改变责任归属结论，需要明确谈到分配目标、决策权限或调整理由的官方材料。
 
