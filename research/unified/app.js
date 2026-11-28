@@ -77,6 +77,7 @@ export function mountApp(app) {
     if (routeKey === key) return;
     routeKey = key;
     active = view;
+    remembered.set(view, filters);
     const version = ++generation;
     for (const tab of tabs) {
       const selected = tab.dataset.view === view;
@@ -85,12 +86,14 @@ export function mountApp(app) {
       app.querySelector(`#panel-${tab.dataset.view}`).hidden = !selected;
     }
 
+    const status = app.querySelector(`[data-status="${view}"]`);
+    const pane = app.querySelector(`#panel-${view}`);
     if (mounted.get(view) === filters.toString()) {
+      status.hidden = true;
+      pane.removeAttribute('aria-busy');
       replaceRoute(view, filters);
       return;
     }
-    const status = app.querySelector(`[data-status="${view}"]`);
-    const pane = app.querySelector(`#panel-${view}`);
     status.hidden = false;
     status.textContent = '正在加载研究数据…';
     pane.setAttribute('aria-busy', 'true');

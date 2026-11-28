@@ -336,8 +336,13 @@ async function checkApplication(shell) {
       assert.equal(nodes[`panel-${view}`].hidden, view !== key);
     }
   };
+  tabs[2].click();
+  tabs[0].click();
   await ready('radar');
   active('radar');
+  assert.equal(readRoute(win.location.hash).filters.get('vs'), 'Luka', 'Rapid navigation lost the original deep link');
+  history.splice(0, history.length, history[index]);
+  index = 0;
   assert(!host('timeline').shadowRoot && !host('music').shadowRoot, 'Inactive panels loaded eagerly');
   const radar = host('radar').shadowRoot;
   assert.equal(radar.getElementById('mode').value, 'both');
