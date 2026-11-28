@@ -1,0 +1,63 @@
+<div class="panel-content concert-panel">
+  <header class="concert-intro">
+    <h2 class="panel-title">现场演出研究</h2>
+    <p>查看 SEKAI LIVE 与 SEKAI SYMPHONY 的曲目、演出署名和六位虚拟歌手在各场的参与情况。</p>
+    <div class="concert-header-resources">
+      <p id="concert-as-of" class="concert-date" hidden></p>
+      <a class="concert-source-link" href="__CONCERT_REPORT__">演出研究报告</a>
+    </div>
+  </header>
+
+  <section aria-labelledby="concert-selection-heading">
+    <h3 id="concert-selection-heading" class="concert-section-title">场次与统计口径</h3>
+    <div class="concert-controls">
+      <label for="concert-series">演出系列
+        <select id="concert-series"></select>
+      </label>
+      <label for="concert-edition">场次
+        <select id="concert-edition"></select>
+      </label>
+      <label for="concert-programme">统计口径
+        <select id="concert-programme"></select>
+      </label>
+    </div>
+    <p id="concert-series-description" class="concert-series-description" hidden></p>
+    <div class="concert-edition" aria-live="polite">
+      <h4 id="concert-edition-title" class="concert-subtitle"></h4>
+      <p id="concert-edition-meta" class="concert-edition-meta" hidden></p>
+      <p id="concert-edition-summary" class="concert-edition-summary" hidden></p>
+    </div>
+    <p id="concert-basis" class="concert-basis" hidden></p>
+    <p id="concert-empty" class="concert-empty" hidden></p>
+  </section>
+
+  <div id="concert-results" class="concert-results" hidden>
+    <section aria-labelledby="concert-count-heading">
+      <h3 id="concert-count-heading" class="concert-section-title">六位虚拟歌手的曲目数</h3>
+      <p id="concert-coverage" class="concert-coverage" role="status"></p>
+      <ul id="concert-chart" class="concert-chart" role="list"></ul>
+      <p id="concert-footnote" class="concert-footnote"></p>
+    </section>
+
+    <section id="concert-track-list" aria-labelledby="concert-tracks-heading" hidden>
+      <h3 id="concert-tracks-heading" class="concert-section-title">已列曲目与署名</h3>
+      <table aria-labelledby="concert-tracks-heading">
+        <thead>
+          <tr><th id="concert-track-heading" scope="col">曲目 / 分组</th><th scope="col">虚拟歌手</th><th id="concert-track-source-heading" scope="col">出处</th></tr>
+        </thead>
+        <tbody id="concert-rows"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <section id="concert-provenance" aria-labelledby="concert-sources-heading" hidden>
+    <h3 id="concert-sources-heading" class="concert-section-title">资料出处</h3>
+    <ul id="concert-sources" class="concert-sources"></ul>
+  </section>
+
+  <section id="concert-method" aria-labelledby="concert-method-heading" hidden>
+    <h3 id="concert-method-heading" class="concert-section-title">比较口径</h3>
+    <ul id="concert-notes" class="concert-notes"></ul>
+  </section>
+</div>
+<script id="concert-data" type="application/json">__CONCERTS__</script>

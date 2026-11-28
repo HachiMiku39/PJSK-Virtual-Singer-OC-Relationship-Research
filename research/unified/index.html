@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="在一页浏览 PJSK 虚拟歌手与原创角色的关系雷达、周年趋势和歌曲统计，查看评分对应的日文剧情出处。">
+  <meta name="description" content="在一页浏览 PJSK 虚拟歌手与原创角色的关系雷达、周年趋势、歌曲统计和现场演出资料。">
   <meta name="theme-color" content="#f7faf9">
   <title>PJSK 虚拟歌手与原创角色研究</title>
   <link rel="stylesheet" href="./assets/styles.css">
@@ -28,7 +28,7 @@
         <div class="intro">
           <p class="data-vintage"><span class="vintage-dot" aria-hidden="true"></span> 日服资料 <span class="vintage-divider" aria-hidden="true">·</span> <time datetime="__CUTOFF__">__CUTOFF__</time></p>
           <h1 id="research-title">PJSK 虚拟歌手与<span>原创角色研究</span></h1>
-          <p class="intro-summary">从剧情证据看角色关系，比较七个截点的评分变化与五团歌曲中的虚拟歌手参与情况。</p>
+          <p class="intro-summary">从剧情证据看角色关系，并比较七个截点的评分变化、五团歌曲与现场演出中的虚拟歌手参与情况。</p>
         </div>
 
         <div class="coverage" role="group" aria-label="资料覆盖范围">
@@ -51,6 +51,7 @@
             <button class="view-tab" id="tab-radar" type="button" role="tab" aria-selected="true" aria-controls="panel-radar" tabindex="0" data-view="radar">关系雷达</button>
             <button class="view-tab" id="tab-timeline" type="button" role="tab" aria-selected="false" aria-controls="panel-timeline" tabindex="-1" data-view="timeline">周年趋势</button>
             <button class="view-tab" id="tab-music" type="button" role="tab" aria-selected="false" aria-controls="panel-music" tabindex="-1" data-view="music">歌曲统计</button>
+            <button class="view-tab" id="tab-concerts" type="button" role="tab" aria-selected="false" aria-controls="panel-concerts" tabindex="-1" data-view="concerts">现场演出</button>
           </div>
         </div>
       </div>
@@ -68,6 +69,10 @@
         <section class="view-panel" id="panel-music" role="tabpanel" aria-labelledby="tab-music" tabindex="0" hidden>
           <p class="panel-status" data-status="music" role="status">正在载入歌曲统计…</p>
           <div class="view-mount" data-mount="music"></div>
+        </section>
+        <section class="view-panel" id="panel-concerts" role="tabpanel" aria-labelledby="tab-concerts" tabindex="0" hidden>
+          <p class="panel-status" data-status="concerts" role="status">正在载入现场演出研究…</p>
+          <div class="view-mount" data-mount="concerts"></div>
         </section>
       </div>
     </main>

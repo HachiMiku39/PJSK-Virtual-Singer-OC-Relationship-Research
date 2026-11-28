@@ -10,6 +10,7 @@ const views = {
   radar: ['research-data', 'all-characters/dashboard.html'],
   timeline: ['timeline-data', 'timeline/index.html'],
   music: ['music-data', 'music/index.html'],
+  concerts: ['concert-data', 'concerts/concerts.json'],
 };
 const site = process.argv[2]
   ? resolve(process.argv[2])
@@ -56,6 +57,7 @@ class Element {
   get innerHTML() { return this.contents ?? ''; }
   get content() { return this.contents ?? ''; }
   append(...children) { this.children.push(...children); }
+  replaceChildren(...children) { this.children = children; }
   getContext() { return new Proxy({}, { get: () => () => {} }); }
   getBoundingClientRect() { return { top: 0 }; }
   setAttribute(key, value) { this.attrs[key] = value; }
@@ -288,6 +290,56 @@ function checkAlias(html, key) {
   for (const [name, value] of new URLSearchParams(hash.slice(1))) assert.equal(params.get(name), value);
 }
 
+function checkConcerts(module, json) {
+  const data = JSON.parse(json);
+  const { nodes } = mount(module, views.concerts[0], json);
+  const element = name => nodes['concert-' + name];
+  const select = (name, value) => {
+    element(name).value = value;
+    element(name).fire('change');
+  };
+  const values = () => element('chart').children.map(item => item.children.at(-1).textContent);
+  assert.deepEqual(values(), ['17 首 · 70.8%', ...Array(5).fill('2 首 · 8.3%')]);
+  assert.equal(element('rows').children.length, 24);
+  select('edition', 'live-5th');
+  assert.deepEqual(values(), ['8 首 · 33.3%', '7 首 · 29.2%', '6 首 · 25.0%',
+    '7 首 · 29.2%', '5 首 · 20.8%', '6 首 · 25.0%']);
+  select('programme', 'oc');
+  assert.equal(element('rows').children.length, 21);
+  select('programme', 'day');
+  assert.deepEqual(values(), Array(6).fill('待核'));
+  assert.equal(element('rows').children.length, 24);
+  select('series', data.series[1].id);
+  select('edition', '2024');
+  assert.deepEqual(values(), ['3 段 · 42.9%', '1 段 · 14.3%', '3 段 · 42.9%',
+    '2 段 · 28.6%', '2 段 · 28.6%', '1 段 · 14.3%']);
+  select('edition', '2026');
+  assert.deepEqual(values(), ['≥1 首 · ≥5.2%', ...Array(5).fill('待核')]);
+  select('programme', 'tokyo-day');
+  assert.deepEqual(values(), Array(6).fill('0 首 · 0.0%'));
+  assert.equal(element('rows').children.length, 17);
+  select('edition', '2027');
+  assert(element('results').hidden);
+  let verified = 0;
+  for (const series of data.series) {
+    select('series', series.id);
+    for (const edition of series.editions) {
+      select('edition', edition.id);
+      assert.equal(element('edition-title').textContent, edition.label);
+      for (const programme of edition.programmes) {
+        select('programme', programme.id);
+        assert.equal(element('rows').children.length, programme.slots.length);
+        assert.equal(element('basis').textContent, programme.basis);
+        assert.equal(values().length, 6);
+        assert(programme.total_slots === null || programme.total_slots === programme.slots.length);
+        assert(programme.slots.every(slot => /^(https:\/\/)/.test(slot.source.url)));
+        verified++;
+      }
+    }
+  }
+  return verified;
+}
+
 async function waitUntil(test, name) {
   const limit = performance.now() + 2000;
   while (!test()) {
@@ -343,7 +395,7 @@ async function checkApplication(shell) {
   assert.equal(readRoute(win.location.hash).filters.get('vs'), 'Luka', 'Rapid navigation lost the original deep link');
   history.splice(0, history.length, history[index]);
   index = 0;
-  assert(!host('timeline').shadowRoot && !host('music').shadowRoot, 'Inactive panels loaded eagerly');
+  assert(['timeline', 'music', 'concerts'].every(key => !host(key).shadowRoot), 'Inactive panels loaded eagerly');
   const radar = host('radar').shadowRoot;
   assert.equal(radar.getElementById('mode').value, 'both');
   assert.equal(radar.getElementById('vs').value, 'Luka');
@@ -362,15 +414,20 @@ async function checkApplication(shell) {
   timeline.getElementById('phase').fire('change');
 
   list.fire('keydown', { target: tabs[1], key: 'End' });
-  assert(tabs[2].focused && tabs[2].tabIndex === 0);
+  assert(tabs[3].focused && tabs[3].tabIndex === 0);
   tabs[2].click();
   await ready('music');
   active('music');
-  list.fire('keydown', { target: tabs[2], key: 'Home' });
+  tabs[3].click();
+  await ready('concerts');
+  active('concerts');
+  list.fire('keydown', { target: tabs[3], key: 'Home' });
   assert(tabs[0].focused && tabs[0].tabIndex === 0);
   list.fire('focusout', { relatedTarget: app });
-  assert.equal(tabs[2].tabIndex, 0);
+  assert.equal(tabs[3].tabIndex, 0);
 
+  win.history.back();
+  active('music');
   win.history.back();
   active('timeline');
   assert.equal(timeline.getElementById('phase').value, '2');
@@ -378,7 +435,7 @@ async function checkApplication(shell) {
   active('radar');
   assert.equal(radar.getElementById('vs').value, 'KAITO');
   assert.equal(readRoute(win.location.hash).filters.get('vs'), 'KAITO');
-  assert.equal(history.length, 3, 'Back navigation unexpectedly created entries');
+  assert.equal(history.length, 4, 'Back navigation unexpectedly created entries');
 }
 
 const shell = await readFile(resolve(site, 'index.html'), 'utf8');
@@ -396,8 +453,13 @@ for (const [key, [id, source]] of Object.entries(views)) {
   assert(module.css.length && module.html.length);
   assert(!/<iframe\b/i.test(module.html), `${key} is not native to the document`);
   const json = payload(module.html, id);
-  assert.equal(json, payload(await readFile(resolve(repo, source), 'utf8'), id),
-    `${key} embedded data differs from its published research source`);
+  const published = await readFile(resolve(repo, source), 'utf8');
+  if (key === 'concerts') {
+    assert.deepEqual(JSON.parse(json), JSON.parse(published));
+    checks.concertProgrammes = checkConcerts(module, json);
+    continue;
+  }
+  assert.equal(json, payload(published, id), `${key} embedded data differs from its published research source`);
   const alias = await readFile(resolve(site, key, 'index.html'), 'utf8');
   checkAlias(alias, key);
   switch (key) {
@@ -407,4 +469,4 @@ for (const [key, [id, source]] of Object.entries(views)) {
   }
 }
 await checkApplication(shell);
-console.log(JSON.stringify({ ...checks, legacyRoutes: Object.keys(views).length, tabNavigation: true }));
+console.log(JSON.stringify({ ...checks, legacyRoutes: 3, tabNavigation: true }));

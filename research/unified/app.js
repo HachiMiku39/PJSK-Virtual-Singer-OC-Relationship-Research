@@ -2,6 +2,7 @@ const panels = {
   radar: () => import('./panel-radar.js'),
   timeline: () => import('./panel-timeline.js'),
   music: () => import('./panel-music.js'),
+  concerts: () => import('./panel-concerts.js'),
 };
 const radarKeys = ['oc', 'vs', 'mode', 'scale'];
 

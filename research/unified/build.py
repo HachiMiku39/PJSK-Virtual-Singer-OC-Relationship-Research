@@ -82,6 +82,24 @@ def embedded_data(html, view):
     return json.loads(match[1])
 
 
+def concert_panel(repo, source_url):
+    data = json.loads((repo / "research/concerts/concerts.json").read_text(encoding="utf-8"))
+    colors = json.loads((repo / "research/all-characters/character-colors.json").read_text(encoding="utf-8"))["entries"]
+    singers = [(key, colors[key]["name"], colors[key]["hex"]) for key in ("Miku", "Rin", "Len", "Luka", "MEIKO", "KAITO")]
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    template = (HERE / "concerts.html").read_text(encoding="utf-8")
+    if template.count("__CONCERTS__") != 1:
+        raise ValueError("Missing unique concert data placeholder.")
+    markup = template.replace("__CONCERTS__", payload).replace("__CONCERT_REPORT__", source_url + "research/concerts/README.md")
+    css = "\n".join((HERE / name).read_text(encoding="utf-8") for name in ("panels.css", "concerts.css"))
+    script = (HERE / "concerts.js").read_text(encoding="utf-8")
+    script = script.replace("__CONCERT_SINGERS__", json.dumps(singers, ensure_ascii=False))
+    return (
+        f"export const html = {json.dumps(markup, ensure_ascii=False)};\n"
+        f"export const css = {json.dumps(css, ensure_ascii=False)};\n{script}\n"
+    )
+
+
 def check_links(out, files):
     for name, content in files.items():
         if not name.endswith(".html"):
@@ -123,6 +141,7 @@ def build(repo, out, source_ref):
         "music/index.html": legacy_redirect("music", "歌曲统计"),
         "assets/app.js": (HERE / "app.js").read_text(encoding="utf-8"),
         "assets/styles.css": (HERE / "styles.css").read_text(encoding="utf-8"),
+        "assets/panel-concerts.js": concert_panel(repo, source_url),
     }
     files.update(build_panels(originals))
     check_links(out, files)

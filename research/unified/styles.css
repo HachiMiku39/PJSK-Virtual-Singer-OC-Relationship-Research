@@ -239,7 +239,7 @@ a { color: var(--accent-strong); }
 .view-tabs {
   display: grid;
   width: min(100%, 470px);
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 3px;
   padding: 4px;
   border: 1px solid #deebe8;

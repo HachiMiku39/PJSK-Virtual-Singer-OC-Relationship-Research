@@ -14,6 +14,7 @@
 
 - [1–6周年至今：剧情评分依据与VS歌曲分布](research/timeline/README.md)复评全部120组关系，提供840条历史评分、逐组日文出处及歌曲分布。
 - [五团歌曲与虚拟歌手占比](research/music/index.html)可切换团队、书下曲范围和占比口径，点歌手查看曲目。详见[统计口径与数据](research/music/README.md)。
+- [现场演出研究](research/concerts/README.md)比较 COLORFUL LIVE 与 SEKAI SYMPHONY 的虚拟歌手参与，附逐曲、逐段署名出处。 [交互图表](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/#view=concerts)
 - [11月28日剧情增量复评](research/all-characters/november-28-update.md)列出改分与日文行号。
 - [最新重新深入排序与1:1综合：120组细分、三套完整顺位](research/all-characters/refined-ranking.md)
 - [原整数档核验附录：20角色、120组、逐维理由与正文定位](research/all-characters/README.md)
