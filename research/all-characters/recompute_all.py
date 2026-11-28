@@ -5,7 +5,7 @@ from refined_scores import compute
 from tie_review_gate import require_review
 from pathlib import Path
 
-def validate(path, corpus_dir=None):
+def validate(path, corpus_dir=None, source_corpora=None):
  d=json.loads(path.read_text());seen=set();counts={'retained':0,'reviewed':0,'unknown_emotion_dimensions':0,'complete_emotion_indices':0};refs=d['audit_refs']
  for row in d['records']:
   key=row['pair_id'];assert key not in seen;seen.add(key)
@@ -40,7 +40,15 @@ def validate(path, corpus_dir=None):
   assert ref['start_line']>=1 and ref['end_line']>=ref['start_line'];assert ref['reviewed_line_runs']
   assert all(ref['start_line']<=s<=e<=ref['end_line'] for s,e in ref['reviewed_line_runs'])
   if corpus_dir:
-   version_dir=corpus_dir.parent/'november' if source.get('commit') else corpus_dir
+   commit=source.get('commit',d['source_commit'])
+   version_dir=(source_corpora or {}).get(commit)
+   if version_dir is None:
+    if commit==d['source_commit']:
+     version_dir=corpus_dir
+    elif commit=='1d1b260b8a4f789f99940ebd40477bae0837f2cb':
+     version_dir=corpus_dir.parent/'november'
+    else:
+     raise ValueError(f'Provide --source-corpus {commit}=PATH for {source["path"]}')
    b=(version_dir/source['path']).read_bytes();assert hashlib.sha256(b).hexdigest()==source['sha256'];assert ref['end_line']<=len(b.decode().splitlines())
  assert len(seen)==120 and len({r['oc'] for r in d['records']})==20
  assert counts['reviewed']==114 and counts['retained']==6
@@ -69,4 +77,18 @@ def validate(path, corpus_dir=None):
  print(json.dumps({'pairs':120,'reviewed_coarse_tie_history':tie_count,'current_refined_ties':0,'composite_weight':'1:1 mean, then per-OC max100',**counts,'fixed_version_refs':len(refs),'checks':'passed'},ensure_ascii=False))
 
 if __name__=='__main__':
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--input',type=Path,default=Path(__file__).with_name('assessments.json'));ap.add_argument('--corpus-dir',type=Path);a=ap.parse_args();validate(a.input,a.corpus_dir)
+ ap=argparse.ArgumentParser(description=__doc__)
+ ap.add_argument('--input',type=Path,default=Path(__file__).with_name('assessments.json'))
+ ap.add_argument('--corpus-dir',type=Path,help='Verify text and line anchors against the baseline corpus.')
+ ap.add_argument('--source-corpus',action='append',default=[],metavar='COMMIT=PATH',
+                 help='Map a pinned incremental source commit to its corpus folder. Repeat as needed.')
+ args=ap.parse_args()
+ source_corpora={}
+ for item in args.source_corpus:
+  commit, separator, folder=item.partition('=')
+  if not separator or len(commit)!=40 or not folder or commit in source_corpora:
+   ap.error(f'Expected a unique COMMIT=PATH mapping, received {item!r}.')
+  source_corpora[commit]=Path(folder)
+ if source_corpora and not args.corpus_dir:
+  ap.error('--source-corpus requires --corpus-dir to validate the baseline too.')
+ validate(args.input,args.corpus_dir,source_corpora)

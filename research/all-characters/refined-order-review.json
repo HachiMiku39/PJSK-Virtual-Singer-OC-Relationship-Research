@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-03",
+  "as_of": "2026-11-28",
   "original_groups": 47,
   "pairwise_comparisons": [
     {
@@ -418,7 +418,8 @@
         "OC05_Luka_E3",
         "OC05_Luka_X1",
         "OC05_Luka_G1",
-        "OC05_Luka_G3"
+        "OC05_Luka_G3",
+        "N1128_C1499_DANCE"
       ],
       "lower_refs": [
         "OC05_Miku_E1",
@@ -427,7 +428,8 @@
         "OC05_Miku_G4",
         "OC05_Miku_E5",
         "OC05_Rin_E4",
-        "OC05_Miku_X1"
+        "OC05_Miku_X1",
+        "N1128_C1499_DANCE"
       ]
     },
     {
@@ -442,7 +444,8 @@
         "OC05_Luka_E3",
         "OC05_Luka_X1",
         "OC05_Luka_G1",
-        "OC05_Luka_G3"
+        "OC05_Luka_G3",
+        "N1128_C1499_DANCE"
       ],
       "lower_refs": [
         "OC05_Rin_E1",
@@ -466,7 +469,8 @@
         "OC05_Luka_E3",
         "OC05_Luka_X1",
         "OC05_Luka_G1",
-        "OC05_Luka_G3"
+        "OC05_Luka_G3",
+        "N1128_C1499_DANCE"
       ],
       "lower_refs": [
         "OC05_Len_E1",
@@ -491,7 +495,8 @@
         "OC05_Miku_G4",
         "OC05_Miku_E5",
         "OC05_Rin_E4",
-        "OC05_Miku_X1"
+        "OC05_Miku_X1",
+        "N1128_C1499_DANCE"
       ],
       "lower_refs": [
         "OC05_Rin_E1",
@@ -517,7 +522,8 @@
         "OC05_Miku_G4",
         "OC05_Miku_E5",
         "OC05_Rin_E4",
-        "OC05_Miku_X1"
+        "OC05_Miku_X1",
+        "N1128_C1499_DANCE"
       ],
       "lower_refs": [
         "OC05_Len_E1",
@@ -768,7 +774,7 @@
       "metric": "emotion",
       "higher": "OC07_KAITO",
       "lower": "OC07_MEIKO",
-      "dimension_comparison": "表达 3.5 对 2.25；袒露 3.5 对 3.25；投入 2.5 对 3.5；定位 2.75 对 2.5",
+      "dimension_comparison": "表达 3.5 对 2.25；投入 2.5 对 3.75；定位 2.75 对 2.5",
       "higher_refs": [
         "OC07_KAITO_X2",
         "OC07_KAITO_E5",
@@ -783,7 +789,9 @@
         "OC07_Miku_X1",
         "OC07_MEIKO_E7",
         "OC07_MEIKO_E8",
-        "OC07_MEIKO_E6"
+        "OC07_MEIKO_E6",
+        "N1128_C1497_TRUST",
+        "N1128_C1494_TREE"
       ]
     },
     {
@@ -885,14 +893,15 @@
       "metric": "emotion",
       "higher": "OC09_MEIKO",
       "lower": "OC09_Miku",
-      "dimension_comparison": "投入 2.75 对 2.5",
+      "dimension_comparison": "投入 3 对 2.5",
       "higher_refs": [
         "OC09_MEIKO_E6",
         "OC09_MEIKO_E1",
         "OC09_MEIKO_G2",
         "OC09_MEIKO_G1",
         "OC09_MEIKO_X1",
-        "OC09_MEIKO_E5"
+        "OC09_MEIKO_E5",
+        "N1128_C1494_CAFE"
       ],
       "lower_refs": [
         "OC09_Miku_E1",
@@ -908,14 +917,15 @@
       "metric": "emotion",
       "higher": "OC09_MEIKO",
       "lower": "OC09_Len",
-      "dimension_comparison": "袒露 3.5 对 3.25；投入 2.75 对 2.25；定位 2.75 对 2.5",
+      "dimension_comparison": "袒露 3.5 对 3.25；投入 3 对 2.25；定位 2.75 对 2.5",
       "higher_refs": [
         "OC09_MEIKO_E6",
         "OC09_MEIKO_E1",
         "OC09_MEIKO_G2",
         "OC09_MEIKO_G1",
         "OC09_MEIKO_X1",
-        "OC09_MEIKO_E5"
+        "OC09_MEIKO_E5",
+        "N1128_C1494_CAFE"
       ],
       "lower_refs": [
         "OC09_Len_E2",
@@ -1099,7 +1109,8 @@
         "OC10_MEIKO_E1",
         "OC10_MEIKO_E3",
         "OC09_MEIKO_X1",
-        "OC10_KAITO_X2"
+        "OC10_KAITO_X2",
+        "N1128_C1494_CAFE"
       ]
     },
     {
@@ -1559,7 +1570,9 @@
         "N1103_E223_06",
         "N1103_E223_07",
         "N1103_E223_08",
-        "N1103_C1491"
+        "N1103_C1491",
+        "N1128_L521",
+        "N1128_L521_FINAL"
       ],
       "lower_refs": [
         "OC17_Rin_G1",

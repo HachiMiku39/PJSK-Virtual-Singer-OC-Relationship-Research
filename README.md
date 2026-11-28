@@ -1,15 +1,19 @@
+> **2026-11-28 更新** · [日服剧情复评](research/all-characters/november-28-update.md) · [五团VS曲数与占比](research/music/index.html)
+
 > **2026-11-09 社区联想补充**：[剧情＋社区候选配对（重点WxS）](research/community/README.md)。司—KAITO、笑梦—未来、宁宁—流歌、类—连；定性候选，剧情原分保留。
 
 > **2026-11-03 增量更新**：[新剧情复评与变动说明](research/all-characters/november-update.md) · [最新评分](research/all-characters/refined-ranking.md) · [交互图表](research/all-characters/dashboard.html)。旧整数档及Excel为10月12日历史快照。
 
 # PJSK 虚拟歌手与原创角色的关系研究
 
-截至2026-10-12日服公开剧情，研究20名原创角色与6位虚拟歌手的120组关系。成长作用与情感表现分别细分评分，综合先计算两套角色内相对指数的1:1原平均，再以每角色最高原平均归一100。每组列9个维度的理由、独立剧情线及日文来源。
+以10月12日为剧情基线，最新增量复评截至2026年11月28日。项目研究20名原创角色与6位虚拟歌手的120组关系。成长作用与情感表现分别细分评分，综合先计算两套角色内相对指数的1:1原平均，再以每角色最高原平均归一100。每组列9个维度的理由、独立剧情线及日文来源。
 
 **114组完成本轮正文证据窗口核验；一歌6组的原整数档保留；当前120组另外作有来源的细分比较。** 补查原5项情感待查后，成长和情感120组原始指数均完整；新增各角色两套最高值分别为100的相对分，原始档位与指数保留。这是有来源的首轮研究编码，不是4147篇全文逐行穷尽审计或官方结论。
 
 ## 查看结果
 
+- [五团歌曲与虚拟歌手占比](research/music/index.html)可切换团队、书下曲范围和占比口径，点歌手查看曲目。详见[统计口径与数据](research/music/README.md)。
+- [11月28日剧情增量复评](research/all-characters/november-28-update.md)列出改分与日文行号。
 - [最新重新深入排序与1:1综合：120组细分、三套完整顺位](research/all-characters/refined-ranking.md)
 - [原整数档核验附录：20角色、120组、逐维理由与正文定位](research/all-characters/README.md)
 - [交互雷达图、角色对照与热力矩阵](research/all-characters/dashboard.html)：下载后用浏览器打开HTML，切换角色/指标，点击VS圆点或矩阵数字查看分档与来源，支持导出CSV；配色采用角色代表色、线型区分成长、情感与综合，单页离线运行，无外部依赖。GitHub文件页通常显示源码。
@@ -45,7 +49,7 @@ python3 research/all-characters/build_dashboard.py
 python3 research/miku-centrality/audit_mirai.py
 ```
 
-第一条检查120组覆盖、细分判读、精确1:1原平均、三套最高100与无同分与公式、未知值、9维解释、同分深入评价、来源锚点与固定版本；传入`--corpus-dir`可校验实际文件哈希。剧情来源是[ci-ke/ProjectSekai-story](https://github.com/ci-ke/ProjectSekai-story)固定快照，最新内容结合pjsk.moe等索引定位。未重发整库剧情全文。
+第一条检查120组覆盖、细分判读、精确1:1原平均、三套最高100与无同分与公式、未知值、9维解释、同分深入评价、来源锚点与固定版本；传入`--corpus-dir`与各版本的`--source-corpus COMMIT=PATH`可校验实际文件哈希。剧情来源是[ci-ke/ProjectSekai-story](https://github.com/ci-ke/ProjectSekai-story)固定快照，最新内容结合pjsk.moe等索引定位。未重发整库剧情全文。
 
 ## 保留的历史研究
 

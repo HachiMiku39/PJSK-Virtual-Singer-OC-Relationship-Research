@@ -1,6 +1,6 @@
 {
-  "schema_version": "all-characters-incremental-7",
-  "as_of": "2026-11-03",
+  "schema_version": "all-characters-incremental-8",
+  "as_of": "2026-11-28",
   "source_commit": "aa934ac00875eae6e89066292fe96c8bd9abb283",
   "scope": "120组有来源的粗档核验与细分研究估计；成长、情感、综合三套均按角色最高100，综合原平均严格1:1且保留；旧粗档作为对照",
   "growth_vector_order": [
@@ -8223,7 +8223,7 @@
         "pair_id": "OC05_Miku",
         "growth_subgrades": [
           2,
-          1
+          2
         ],
         "emotion_subgrades": [
           1,
@@ -8231,14 +8231,15 @@
           1,
           3
         ],
-        "growth_comparison": "主线使憧憬转为行动、17帮助自我认识，重要自我问题的直接作用较强。",
-        "emotion_comparison": "怕成为负担与帮不了遥是真实交托，愿共唱和按愿望庆生；主动行动仍偏共同活动。",
+        "growth_comparison": "主线使憧憬转为行动、17帮助自我认识，重要自我问题的直接作用较强。 【2026-11-28复评】1499后篇未来实际观看与反馈、认同动作僵硬，并陪练一小时。S升至2.50。练习步骤的具体力度建议主要由流歌提出。",
+        "emotion_comparison": "怕成为负担与帮不了遥是真实交托，愿共唱和按愿望庆生；主动行动仍偏共同活动。 【2026-11-28复评】实乃理说两人的陪练令人安心，随后继续主动请教。当前情感档涵盖这种个别化合作。",
         "growth_refs": [
           "OC05_Miku_G1",
           "OC05_Miku_G3",
           "OC05_Miku_G4",
           "OC05_Miku_G5",
-          "OC05_Miku_X1"
+          "OC05_Miku_X1",
+          "N1128_C1499_DANCE"
         ],
         "emotion_refs": [
           "OC05_Miku_E1",
@@ -8247,15 +8248,17 @@
           "OC05_Miku_G4",
           "OC05_Miku_E5",
           "OC05_Rin_E4",
-          "OC05_Miku_X1"
+          "OC05_Miku_X1",
+          "N1128_C1499_DANCE"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "update_as_of": "2026-11-28"
       },
       "refined": {
         "growth_vector": [
           3.5,
           7,
-          2.25,
+          2.5,
           1,
           2
         ],
@@ -8265,19 +8268,19 @@
           2.25,
           2.75
         ],
-        "growth_index_raw": 71.33333333333333,
+        "growth_index_raw": 72.58333333333333,
         "emotion_index_raw": 67.1875,
         "growth_index": 100.0,
         "emotion_index": 97.72727272727273,
         "combined_index_raw": 98.86363636363637,
-        "growth_denominator": 71.33333333333333,
+        "growth_denominator": 72.58333333333333,
         "emotion_denominator": 68.75,
         "combined_denominator": 98.86363636363637,
         "combined_index": 100.0,
         "growth_rank": 1,
         "emotion_rank": 2,
         "combined_rank": 1,
-        "gap_to_next": 3.429476850359876,
+        "gap_to_next": 2.4796442192221946,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -8593,17 +8596,17 @@
         ],
         "growth_index_raw": 46.208333333333336,
         "emotion_index_raw": 65.625,
-        "growth_index": 64.77803738317758,
+        "growth_index": 63.66245694603905,
         "emotion_index": 95.45454545454545,
-        "combined_index_raw": 80.11629141886152,
-        "growth_denominator": 71.33333333333333,
+        "combined_index_raw": 79.55850120029226,
+        "growth_denominator": 72.58333333333333,
         "emotion_denominator": 68.75,
         "combined_denominator": 98.86363636363637,
-        "combined_index": 81.03716833172199,
+        "combined_index": 80.47296673133009,
         "growth_rank": 4,
         "emotion_rank": 3,
         "combined_rank": 3,
-        "gap_to_next": 4.398968739929103,
+        "gap_to_next": 4.343006453145421,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -8882,17 +8885,17 @@
         ],
         "growth_index_raw": 41.625,
         "emotion_index_raw": 64.0625,
-        "growth_index": 58.35280373831776,
+        "growth_index": 57.34787600459243,
         "emotion_index": 93.18181818181819,
-        "combined_index_raw": 75.76731096006797,
-        "growth_denominator": 71.33333333333333,
+        "combined_index_raw": 75.2648470932053,
+        "growth_denominator": 72.58333333333333,
         "emotion_denominator": 68.75,
         "combined_denominator": 98.86363636363637,
-        "combined_index": 76.63819959179288,
+        "combined_index": 76.12996027818467,
         "growth_rank": 5,
         "emotion_rank": 4,
         "combined_rank": 4,
-        "gap_to_next": 1.514663229133106,
+        "gap_to_next": 1.6469377251672626,
         "order_caution": "暂定：综合差距不足2分，子档微调可能换位"
       }
     },
@@ -9132,7 +9135,7 @@
         "pair_id": "OC05_Luka",
         "growth_subgrades": [
           1,
-          1
+          3
         ],
         "emotion_subgrades": [
           1,
@@ -9140,29 +9143,32 @@
           2,
           3
         ],
-        "growth_comparison": "独有价值提问参与核心自我认识，实际发现亦有粉丝，作用保留共同背景。",
-        "emotion_comparison": "追不上队友/成为负担直接托付，周年medley按愿望设计且实现、长期教学认可较清楚。",
+        "growth_comparison": "独有价值提问参与核心自我认识，实际发现亦有粉丝，作用保留共同背景。 【2026-11-28复评】1499后篇流歌指出舞步用力过满，建议区分力度与柔韧。实乃理当场采用，一小时后步法明显改善。S升至2.75，在既有舞台动作指导线上增强直接结果。",
+        "emotion_comparison": "追不上队友/成为负担直接托付，周年medley按愿望设计且实现、长期教学认可较清楚。 【2026-11-28复评】实乃理向两人承认跟不上，并请她们继续指导。既有更深层的团队负担倾诉已确定当前信任档。",
         "growth_refs": [
           "OC05_Luka_G1",
           "OC05_Luka_G2",
           "OC05_Luka_G3",
           "OC05_Miku_X1",
-          "OC05_Luka_X1"
+          "OC05_Luka_X1",
+          "N1128_C1499_DANCE"
         ],
         "emotion_refs": [
           "OC05_Luka_E1",
           "OC05_Luka_E3",
           "OC05_Luka_X1",
           "OC05_Luka_G1",
-          "OC05_Luka_G3"
+          "OC05_Luka_G3",
+          "N1128_C1499_DANCE"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "update_as_of": "2026-11-28"
       },
       "refined": {
         "growth_vector": [
           3.25,
           7,
-          2.25,
+          2.75,
           0,
           2
         ],
@@ -9172,19 +9178,19 @@
           2.5,
           2.75
         ],
-        "growth_index_raw": 64.875,
+        "growth_index_raw": 67.375,
         "emotion_index_raw": 68.75,
-        "growth_index": 90.94626168224299,
+        "growth_index": 92.82433983926522,
         "emotion_index": 100.0,
-        "combined_index_raw": 95.4731308411215,
-        "growth_denominator": 71.33333333333333,
+        "combined_index_raw": 96.41216991963262,
+        "growth_denominator": 72.58333333333333,
         "emotion_denominator": 68.75,
         "combined_denominator": 98.86363636363637,
-        "combined_index": 96.57052314964012,
+        "combined_index": 97.5203557807778,
         "growth_rank": 2,
         "emotion_rank": 1,
         "combined_rank": 2,
-        "gap_to_next": 15.533354817918138,
+        "gap_to_next": 17.047389049447716,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -9442,17 +9448,17 @@
         ],
         "growth_index_raw": 52.458333333333336,
         "emotion_index_raw": 51.5625,
-        "growth_index": 73.53971962616824,
+        "growth_index": 72.27324913892079,
         "emotion_index": 75.0,
-        "combined_index_raw": 74.26985981308411,
-        "growth_denominator": 71.33333333333333,
+        "combined_index_raw": 73.6366245694604,
+        "growth_denominator": 72.58333333333333,
         "emotion_denominator": 68.75,
         "combined_denominator": 98.86363636363637,
-        "combined_index": 75.12353636265978,
+        "combined_index": 74.4830225530174,
         "growth_rank": 3,
         "emotion_rank": 6,
         "combined_rank": 5,
-        "gap_to_next": 16.46256311096787,
+        "gap_to_next": 16.119666917402384,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -9694,13 +9700,13 @@
         ],
         "growth_index_raw": 24.375,
         "emotion_index_raw": 56.25,
-        "growth_index": 34.17056074766355,
+        "growth_index": 33.582089552238806,
         "emotion_index": 81.81818181818181,
-        "combined_index_raw": 57.994371282922685,
-        "growth_denominator": 71.33333333333333,
+        "combined_index_raw": 57.70013568521031,
+        "growth_denominator": 72.58333333333333,
         "emotion_denominator": 68.75,
         "combined_denominator": 98.86363636363637,
-        "combined_index": 58.66097325169191,
+        "combined_index": 58.36335563561502,
         "growth_rank": 6,
         "emotion_rank": 5,
         "combined_rank": 6,
@@ -12465,7 +12471,7 @@
         "pair_id": "OC07_Len",
         "growth_subgrades": [
           2,
-          1
+          2
         ],
         "emotion_subgrades": [
           1,
@@ -12473,25 +12479,27 @@
           2,
           3
         ],
-        "growth_comparison": "从她为人设计MC反推旧时希望，直接重识职业自我，具名说心情转轻。",
+        "growth_comparison": "从她为人设计MC反推旧时希望，直接重识职业自我，具名说心情转轻。 【2026-11-28复评】1497前篇连追问动作是否有不协调之处，爱莉找到形似而没有情绪的问题，并决定借用演戏入戏方法。S升至2.50。该卡未单独展示这一方法的执行结果。",
         "emotion_comparison": "对自己的综艺否定/理想能实际交托，并主动为连设计MC，个别理解渠道较Miku共同听众集中。",
         "growth_refs": [
           "OC07_Len_G1",
           "OC07_Len_E3",
-          "OC07_Miku_F1"
+          "OC07_Miku_F1",
+          "N1128_C1497_DANCE"
         ],
         "emotion_refs": [
           "OC07_Len_G1",
           "OC07_Len_E3",
           "OC07_Len_E2"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "update_as_of": "2026-11-28"
       },
       "refined": {
         "growth_vector": [
           3.5,
           4,
-          2.25,
+          2.5,
           1,
           2
         ],
@@ -12501,19 +12509,19 @@
           2.5,
           2.75
         ],
-        "growth_index_raw": 66.83333333333333,
+        "growth_index_raw": 68.08333333333333,
         "emotion_index_raw": 68.75,
-        "growth_index": 82.59526261585992,
+        "growth_index": 84.14006179196704,
         "emotion_index": 83.01886792452831,
-        "combined_index_raw": 82.80706527019412,
+        "combined_index_raw": 83.57946485824768,
         "growth_denominator": 80.91666666666667,
         "emotion_denominator": 82.8125,
         "combined_denominator": 100.0,
-        "combined_index": 82.80706527019412,
+        "combined_index": 83.57946485824768,
         "growth_rank": 3,
         "emotion_rank": 4,
         "combined_rank": 3,
-        "gap_to_next": 6.995802809785673,
+        "gap_to_next": 5.88140994500904,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -13074,12 +13082,12 @@
         ],
         "emotion_subgrades": [
           1,
-          1,
           2,
+          3,
           2
         ],
         "growth_comparison": "168本人明确采用伸展后顺畅，实务方法归因完整，214仍具体取稿协助。",
-        "emotion_comparison": "专属活动、搬箱、邀朋友/同练形成持续回报；深层旧事多共同交流，定位未特殊。",
+        "emotion_comparison": "专属活动、搬箱、邀朋友/同练形成持续回报；深层旧事多共同交流，定位未特殊。 【2026-11-28复评】1497后篇爱莉承认没察觉雫困难的自责。1494后篇她主动写邀请、安排大树SEKAI的庆祝，准备料理并明确感谢旧日帮助。结合原有MMJ关系，将袒露细化至3.50、投入3.75。跨SEKAI行动保留在大树MEIKO名下的证据说明中。",
         "growth_refs": [
           "OC07_MEIKO_E6",
           "OC07_MEIKO_F1",
@@ -13093,9 +13101,12 @@
           "OC07_Miku_X1",
           "OC07_MEIKO_E7",
           "OC07_MEIKO_E8",
-          "OC07_MEIKO_E6"
+          "OC07_MEIKO_E6",
+          "N1128_C1497_TRUST",
+          "N1128_C1494_TREE"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "update_as_of": "2026-11-28"
       },
       "refined": {
         "growth_vector": [
@@ -13107,23 +13118,23 @@
         ],
         "emotion_vector": [
           2.25,
-          3.25,
           3.5,
+          3.75,
           2.5
         ],
         "growth_index_raw": 52.458333333333336,
-        "emotion_index_raw": 71.875,
+        "emotion_index_raw": 75.0,
         "growth_index": 64.83007209062822,
-        "emotion_index": 86.79245283018868,
-        "combined_index_raw": 75.81126246040844,
+        "emotion_index": 90.56603773584905,
+        "combined_index_raw": 77.69805491323864,
         "growth_denominator": 80.91666666666667,
         "emotion_denominator": 82.8125,
         "combined_denominator": 100.0,
-        "combined_index": 75.81126246040844,
+        "combined_index": 77.69805491323864,
         "growth_rank": 4,
         "emotion_rank": 3,
         "combined_rank": 4,
-        "gap_to_next": 9.262965625789391,
+        "gap_to_next": 11.149758078619584,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -13437,7 +13448,7 @@
         "growth_rank": 2,
         "emotion_rank": 2,
         "combined_rank": 2,
-        "gap_to_next": 9.042418825175375,
+        "gap_to_next": 8.270019237121815,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -13975,19 +13986,22 @@
           1
         ],
         "emotion_subgrades": [
-          1,
-          1,
-          0,
+          3,
+          3,
+          2,
           0
         ],
-        "growth_comparison": "场地与服装讨论是真实实务帮助，没有新核心因果。",
-        "emotion_comparison": "本人绣铃肖像及购物照看有具体行动，直接定位证据仍一般伙伴。",
+        "growth_comparison": "场地与服装讨论是真实实务帮助，没有新核心因果。 【2026-11-28复评】225-05雫让铃陪她回到旧团剧场。铃主动观察研究生中心位的舞台功力与努力，陪雫回想初心。225-06雫具名感谢并随后主动请求担任中心位。这是新的共同作用线，记K2.25、C4、S2.25。休练由遥提出，决心由雫自己作出，未将半决赛胜利归因给铃。",
+        "emotion_comparison": "本人绣铃肖像及购物照看有具体行动，直接定位证据仍一般伙伴。 【2026-11-28复评】雫主动让铃进入自己偶像生涯的原点，之后主动邀她重看半决赛，也提议回寄粉丝信。情感表达2.75、信任2.75、投入2.50、定位2.00。旧团痛苦主要由铃事先听到，写信仍是约定。",
         "growth_refs": [
           "OC08_Rin_F1",
           "OC08_Rin_E1",
           "OC08_Rin_E2",
           "OC08_Rin_E4",
-          "OC08_MEIKO_X2"
+          "OC08_MEIKO_X2",
+          "N1128_E225_05",
+          "N1128_E225_06",
+          "N1128_E225_07"
         ],
         "emotion_refs": [
           "OC08_Rin_F1",
@@ -13995,37 +14009,56 @@
           "OC08_Rin_E2",
           "OC08_Rin_E4",
           "OC08_Miku_X2",
-          "OC08_MEIKO_X2"
+          "OC08_MEIKO_X2",
+          "N1128_E225_05",
+          "N1128_E225_06",
+          "N1128_C1496",
+          "N1128_A225"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "growth_base_override": [
+          2,
+          4,
+          2,
+          1,
+          1
+        ],
+        "emotion_base_override": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "update_as_of": "2026-11-28",
+        "override_reason": "225新剧情跨整数底档。原整数档为历史快照。"
       },
       "refined": {
         "growth_vector": [
-          1.25,
-          0,
-          1.25,
+          2.25,
+          4,
+          2.25,
           1,
           1
         ],
         "emotion_vector": [
-          2.25,
-          2.25,
-          2.0,
-          1.0
+          2.75,
+          2.75,
+          2.5,
+          2.0
         ],
-        "growth_index_raw": 26.458333333333332,
-        "emotion_index_raw": 46.875,
-        "growth_index": 37.0911214953271,
-        "emotion_index": 68.18181818181819,
-        "combined_index_raw": 52.636469838572644,
+        "growth_index_raw": 49.958333333333336,
+        "emotion_index_raw": 62.5,
+        "growth_index": 70.03504672897198,
+        "emotion_index": 90.9090909090909,
+        "combined_index_raw": 80.47206881903145,
         "growth_denominator": 71.33333333333333,
         "emotion_denominator": 68.75,
         "combined_denominator": 97.72727272727272,
-        "combined_index": 53.8605737883069,
-        "growth_rank": 6,
-        "emotion_rank": 6,
-        "combined_rank": 6,
-        "gap_to_next": null,
+        "combined_index": 82.34351227993916,
+        "growth_rank": 4,
+        "emotion_rank": 4,
+        "combined_rank": 4,
+        "gap_to_next": 4.814170832427735,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -14326,10 +14359,10 @@
         "emotion_denominator": 68.75,
         "combined_denominator": 97.72727272727272,
         "combined_index": 77.36089980439037,
-        "growth_rank": 4,
-        "emotion_rank": 5,
-        "combined_rank": 5,
-        "gap_to_next": 23.50032601608347,
+        "growth_rank": 5,
+        "emotion_rank": 6,
+        "combined_rank": 6,
+        "gap_to_next": null,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -14922,9 +14955,9 @@
         "emotion_denominator": 68.75,
         "combined_denominator": 97.72727272727272,
         "combined_index": 77.52934144751143,
-        "growth_rank": 5,
+        "growth_rank": 6,
         "emotion_rank": 3,
-        "combined_rank": 4,
+        "combined_rank": 5,
         "gap_to_next": 0.16844164312105647,
         "order_caution": "暂定：综合差距不足2分，子档微调可能换位"
       }
@@ -15243,9 +15276,9 @@
         "combined_denominator": 97.72727272727272,
         "combined_index": 90.32818952401652,
         "growth_rank": 3,
-        "emotion_rank": 4,
+        "emotion_rank": 5,
         "combined_rank": 3,
-        "gap_to_next": 12.798848076505095,
+        "gap_to_next": 7.984677244077361,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -15587,16 +15620,16 @@
         "growth_index_raw": 75.58333333333333,
         "emotion_index_raw": 68.75,
         "growth_index": 87.97284190106691,
-        "emotion_index": 97.77777777777777,
-        "combined_index_raw": 92.87530983942234,
+        "emotion_index": 95.65217391304348,
+        "combined_index_raw": 91.81250790705519,
         "growth_denominator": 85.91666666666667,
-        "emotion_denominator": 70.3125,
-        "combined_denominator": 92.87530983942234,
+        "emotion_denominator": 71.875,
+        "combined_denominator": 91.81250790705519,
         "combined_index": 100.0,
         "growth_rank": 3,
         "emotion_rank": 2,
         "combined_rank": 1,
-        "gap_to_next": 0.7031875514916521,
+        "gap_to_next": 0.5534758744229578,
         "order_caution": "暂定：综合差距不足2分，子档微调可能换位"
       }
     },
@@ -15873,16 +15906,16 @@
         "growth_index_raw": 85.91666666666667,
         "emotion_index_raw": 59.375,
         "growth_index": 100.00000000000001,
-        "emotion_index": 84.44444444444444,
-        "combined_index_raw": 92.22222222222223,
+        "emotion_index": 82.6086956521739,
+        "combined_index_raw": 91.30434782608697,
         "growth_denominator": 85.91666666666667,
-        "emotion_denominator": 70.3125,
-        "combined_denominator": 92.87530983942234,
-        "combined_index": 99.29681244850835,
+        "emotion_denominator": 71.875,
+        "combined_denominator": 91.81250790705519,
+        "combined_index": 99.44652412557704,
         "growth_rank": 1,
         "emotion_rank": 5,
         "combined_rank": 2,
-        "gap_to_next": 1.3193469406700018,
+        "gap_to_next": 1.4135452311508345,
         "order_caution": "暂定：综合差距不足2分，子档微调可能换位"
       }
     },
@@ -16151,16 +16184,16 @@
         "growth_index_raw": 78.08333333333333,
         "emotion_index_raw": 64.0625,
         "growth_index": 90.88263821532492,
-        "emotion_index": 91.11111111111111,
-        "combined_index_raw": 90.99687466321802,
+        "emotion_index": 89.1304347826087,
+        "combined_index_raw": 90.00653649896681,
         "growth_denominator": 85.91666666666667,
-        "emotion_denominator": 70.3125,
-        "combined_denominator": 92.87530983942234,
-        "combined_index": 97.97746550783835,
+        "emotion_denominator": 71.875,
+        "combined_denominator": 91.81250790705519,
+        "combined_index": 98.03297889442621,
         "growth_rank": 2,
         "emotion_rank": 3,
         "combined_rank": 3,
-        "gap_to_next": 5.396906438923622,
+        "gap_to_next": 4.380727097352022,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -16423,12 +16456,12 @@
         "growth_index_raw": 64.875,
         "emotion_index_raw": 60.9375,
         "growth_index": 75.50921435499515,
-        "emotion_index": 86.66666666666667,
-        "combined_index_raw": 81.08794051083092,
+        "emotion_index": 84.78260869565217,
+        "combined_index_raw": 80.14591152532367,
         "growth_denominator": 85.91666666666667,
-        "emotion_denominator": 70.3125,
-        "combined_denominator": 92.87530983942234,
-        "combined_index": 87.30839299597352,
+        "emotion_denominator": 71.875,
+        "combined_denominator": 91.81250790705519,
+        "combined_index": 87.29302069218934,
         "growth_rank": 5,
         "emotion_rank": 4,
         "combined_rank": 6,
@@ -16742,11 +16775,11 @@
         "emotion_subgrades": [
           1,
           2,
-          3,
+          0,
           3
         ],
         "growth_comparison": "童年总做不到的固有认识得到具体回应，尚未彻底重构自信，归因主要相談感谢。",
-        "emotion_comparison": "详细交托童年自我否定、咖啡安心经常被本人确认并主动实际帮店，关系有生活性回报。 帮店为本人自发提出并实际分工完成，相较请求陪练含更多为对方需求付出，投入细分2.75。",
+        "emotion_comparison": "详细交托童年自我否定、咖啡安心经常被本人确认并主动实际帮店，关系有生活性回报。 帮店为本人自发提出并实际分工完成，相较请求陪练含更多为对方需求付出，投入细分2.75。 【2026-11-28复评】1494前篇心羽实际参与为街头MEIKO制作专门餐点，并从日常观察回想食材存放。结合既有自发帮店，投入升至3.00。多人参与，不计专属创意或新的成长因果。",
         "growth_refs": [
           "OC09_MEIKO_G1",
           "OC09_MEIKO_G2",
@@ -16761,9 +16794,18 @@
           "OC09_MEIKO_G2",
           "OC09_MEIKO_G1",
           "OC09_MEIKO_X1",
-          "OC09_MEIKO_E5"
+          "OC09_MEIKO_E5",
+          "N1128_C1494_CAFE"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "emotion_base_override": [
+          2,
+          3,
+          3,
+          2
+        ],
+        "update_as_of": "2026-11-28",
+        "override_reason": "225新剧情跨整数底档。原整数档为历史快照。"
       },
       "refined": {
         "growth_vector": [
@@ -16776,22 +16818,22 @@
         "emotion_vector": [
           2.25,
           3.5,
-          2.75,
+          3.0,
           2.75
         ],
         "growth_index_raw": 61.833333333333336,
-        "emotion_index_raw": 70.3125,
+        "emotion_index_raw": 71.875,
         "growth_index": 71.96896217264792,
         "emotion_index": 100.0,
         "combined_index_raw": 85.98448108632397,
         "growth_denominator": 85.91666666666667,
-        "emotion_denominator": 70.3125,
-        "combined_denominator": 92.87530983942234,
-        "combined_index": 92.58055906891472,
+        "emotion_denominator": 71.875,
+        "combined_denominator": 91.81250790705519,
+        "combined_index": 93.65225179707419,
         "growth_rank": 6,
         "emotion_rank": 1,
         "combined_rank": 4,
-        "gap_to_next": 3.618050801239292,
+        "gap_to_next": 4.633350940449688,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -17087,16 +17129,16 @@
         "growth_index_raw": 71.33333333333333,
         "emotion_index_raw": 57.8125,
         "growth_index": 83.02618816682832,
-        "emotion_index": 82.22222222222223,
-        "combined_index_raw": 82.62420519452527,
+        "emotion_index": 80.43478260869566,
+        "combined_index_raw": 81.73048538776199,
         "growth_denominator": 85.91666666666667,
-        "emotion_denominator": 70.3125,
-        "combined_denominator": 92.87530983942234,
-        "combined_index": 88.96250826767543,
+        "emotion_denominator": 71.875,
+        "combined_denominator": 91.81250790705519,
+        "combined_index": 89.0189008566245,
         "growth_rank": 4,
         "emotion_rank": 6,
         "combined_rank": 5,
-        "gap_to_next": 1.6541152717019116,
+        "gap_to_next": 1.7258801644351536,
         "order_caution": "暂定：综合差距不足2分，子档微调可能换位"
       }
     },
@@ -18671,7 +18713,7 @@
           2
         ],
         "growth_comparison": "摄影思路经心羽传达且本人确认自己风格，实际作用成立但渠道间接。",
-        "emotion_comparison": "憧憬可靠姐姐及实际帮店/秘密清洁很具体，但已核袒露是摄影不自信，低于深层搭档困惑。",
+        "emotion_comparison": "憧憬可靠姐姐及实际帮店/秘密清洁很具体，但已核袒露是摄影不自信，低于深层搭档困惑。 【2026-11-28复评】1494前篇杏与心羽共同备餐，让街头MEIKO作为客人休息。与已核清洁及帮店相互补证。与流歌复比时，完成备餐仍属于熟悉的咖啡馆回报，在关系范围上未扩展至新的情境，投入维持3.50。",
         "growth_refs": [
           "OC10_MEIKO_F1",
           "OC10_MEIKO_E4",
@@ -18687,9 +18729,11 @@
           "OC10_MEIKO_E1",
           "OC10_MEIKO_E3",
           "OC09_MEIKO_X1",
-          "OC10_KAITO_X2"
+          "OC10_KAITO_X2",
+          "N1128_C1494_CAFE"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "update_as_of": "2026-11-28"
       },
       "refined": {
         "growth_vector": [
@@ -19188,12 +19232,12 @@
         "growth_index_raw": 27.708333333333332,
         "emotion_index_raw": 48.4375,
         "growth_index": 36.498353457738745,
-        "emotion_index": 58.490566037735846,
-        "combined_index_raw": 47.494459747737295,
+        "emotion_index": 57.407407407407405,
+        "combined_index_raw": 46.952880432573075,
         "growth_denominator": 75.91666666666667,
-        "emotion_denominator": 82.8125,
+        "emotion_denominator": 84.375,
         "combined_denominator": 100.0,
-        "combined_index": 47.494459747737295,
+        "combined_index": 46.952880432573075,
         "growth_rank": 6,
         "emotion_rank": 6,
         "combined_rank": 6,
@@ -19422,16 +19466,16 @@
         "growth_index_raw": 66.83333333333333,
         "emotion_index_raw": 67.1875,
         "growth_index": 88.03512623490668,
-        "emotion_index": 81.13207547169812,
-        "combined_index_raw": 84.5836008533024,
+        "emotion_index": 79.62962962962963,
+        "combined_index_raw": 83.83237793226816,
         "growth_denominator": 75.91666666666667,
-        "emotion_denominator": 82.8125,
+        "emotion_denominator": 84.375,
         "combined_denominator": 100.0,
-        "combined_index": 84.5836008533024,
+        "combined_index": 83.83237793226816,
         "growth_rank": 3,
         "emotion_rank": 3,
         "combined_rank": 3,
-        "gap_to_next": 9.776733011618987,
+        "gap_to_next": 8.745985282758056,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -19671,13 +19715,13 @@
           2
         ],
         "emotion_subgrades": [
-          2,
+          3,
           2,
           2,
           3
         ],
         "growth_comparison": "核心自我和相棒支撑跨情境，主线核心方法保留MEIKO作用。",
-        "emotion_comparison": "本人明确歌与话入心、多次相助，相棒痛苦真实向连说，个人信任与持续意义更集中。",
+        "emotion_comparison": "本人明确歌与话入心、多次相助，相棒痛苦真实向连说，个人信任与持续意义更集中。 【2026-11-28复评】523彰人具名感谢连安排生日即兴，并在连询问是否享受时明确认可大家的作用。对连的感谢细化至3.75，连的策划与KAITO的DJ分开归因。",
         "growth_refs": [
           "OC11_Len_G1",
           "OC11_Rin_X1",
@@ -19692,9 +19736,12 @@
           "OC11_Len_E1",
           "OC11_Len_G1",
           "OC11_Rin_X1",
-          "OC11_Rin_X2"
+          "OC11_Rin_X2",
+          "N1128_L523",
+          "N1128_L523_FINAL"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "update_as_of": "2026-11-28"
       },
       "refined": {
         "growth_vector": [
@@ -19705,24 +19752,24 @@
           2
         ],
         "emotion_vector": [
-          3.5,
+          3.75,
           3.5,
           2.5,
           3.75
         ],
         "growth_index_raw": 75.91666666666667,
-        "emotion_index_raw": 82.8125,
+        "emotion_index_raw": 84.375,
         "growth_index": 100.0,
         "emotion_index": 100.0,
         "combined_index_raw": 100.0,
         "growth_denominator": 75.91666666666667,
-        "emotion_denominator": 82.8125,
+        "emotion_denominator": 84.375,
         "combined_denominator": 100.0,
         "combined_index": 100.0,
         "growth_rank": 1,
         "emotion_rank": 1,
         "combined_rank": 1,
-        "gap_to_next": 9.862684588778663,
+        "gap_to_next": 10.63137781030207,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -20012,16 +20059,16 @@
         "growth_index_raw": 73.83333333333333,
         "emotion_index_raw": 68.75,
         "growth_index": 97.25576289791437,
-        "emotion_index": 83.01886792452831,
-        "combined_index_raw": 90.13731541122134,
+        "emotion_index": 81.48148148148148,
+        "combined_index_raw": 89.36862218969793,
         "growth_denominator": 75.91666666666667,
-        "emotion_denominator": 82.8125,
+        "emotion_denominator": 84.375,
         "combined_denominator": 100.0,
-        "combined_index": 90.13731541122134,
+        "combined_index": 89.36862218969793,
         "growth_rank": 2,
         "emotion_rank": 2,
         "combined_rank": 2,
-        "gap_to_next": 5.553714557918937,
+        "gap_to_next": 5.536244257429772,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -20262,11 +20309,11 @@
         "emotion_subgrades": [
           0,
           2,
-          1,
+          2,
           2
         ],
         "growth_comparison": "主线茶杯比喻直接促见冬弥，重要关系因果清楚但本人归因仍共谢。",
-        "emotion_comparison": "真实听相棒否定痛苦，伸展/集会有本人动作，但直接情感表达及特殊定位仍较弱。",
+        "emotion_comparison": "真实听相棒否定痛苦，伸展/集会有本人动作，但直接情感表达及特殊定位仍较弱。 【2026-11-28复评】1494彰人参与准备两地庆祝，为街头MEIKO传话，并在大树SEKAI公开兑现。由实际完成的个人承诺支持投入2.50。两个形象的参与关系分别注明。",
         "growth_refs": [
           "OC11_MEIKO_G1",
           "OC11_Len_G1",
@@ -20281,9 +20328,12 @@
           "OC11_Len_G1",
           "OC11_MEIKO_G1",
           "OC11_MEIKO_X1",
-          "OC11_Miku_X1"
+          "OC11_Miku_X1",
+          "N1128_C1494_MESSENGER",
+          "N1128_C1494_TREE"
         ],
-        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感"
+        "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
+        "update_as_of": "2026-11-28"
       },
       "refined": {
         "growth_vector": [
@@ -20296,22 +20346,22 @@
         "emotion_vector": [
           1.0,
           3.5,
-          2.25,
+          2.5,
           2.5
         ],
         "growth_index_raw": 60.583333333333336,
-        "emotion_index_raw": 57.8125,
+        "emotion_index_raw": 59.375,
         "growth_index": 79.80241492864984,
-        "emotion_index": 69.81132075471699,
-        "combined_index_raw": 74.80686784168341,
+        "emotion_index": 70.37037037037037,
+        "combined_index_raw": 75.0863926495101,
         "growth_denominator": 75.91666666666667,
-        "emotion_denominator": 82.8125,
+        "emotion_denominator": 84.375,
         "combined_denominator": 100.0,
-        "combined_index": 74.80686784168341,
+        "combined_index": 75.0863926495101,
         "growth_rank": 4,
         "emotion_rank": 4,
         "combined_rank": 4,
-        "gap_to_next": 16.379988815939363,
+        "gap_to_next": 17.21856323941944,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -20520,16 +20570,16 @@
         "growth_index_raw": 42.875,
         "emotion_index_raw": 50.0,
         "growth_index": 56.47639956092206,
-        "emotion_index": 60.37735849056604,
-        "combined_index_raw": 58.42687902574405,
+        "emotion_index": 59.25925925925926,
+        "combined_index_raw": 57.867829410090664,
         "growth_denominator": 75.91666666666667,
-        "emotion_denominator": 82.8125,
+        "emotion_denominator": 84.375,
         "combined_denominator": 100.0,
-        "combined_index": 58.42687902574405,
+        "combined_index": 57.867829410090664,
         "growth_rank": 5,
         "emotion_rank": 5,
         "combined_rank": 5,
-        "gap_to_next": 10.932419278006755,
+        "gap_to_next": 10.91494897751759,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -30643,7 +30693,7 @@
         "growth_rank": 1,
         "emotion_rank": 1,
         "combined_rank": 1,
-        "gap_to_next": 8.972317162643378,
+        "gap_to_next": 8.11024819712614,
         "order_caution": "研究估计；来源有依据，仍需独立复评"
       }
     },
@@ -31633,13 +31683,13 @@
           3
         ],
         "emotion_subgrades": [
-          2,
+          3,
           0,
           1,
           3
         ],
-        "growth_comparison": "26创作目的及63自身快乐产生实际认识，关键发现仍与瑞希生活体验共同完成。 【2026-11-03增量复评】223-03促成接触少女，05—07持续追问信任与自身恐惧，奏明确认同流歌所言并转入创作。K3.75/S2.75；这是旧有创作动机问题延伸，不把每话重复加C。强烈触发不等于有益结果，MEIKO质疑风险，最终救助尚未发生。",
-        "emotion_comparison": "本人反复认可引路与自身快乐建议，是较明确稳定顾问意义；所讲困惑尚不等于父亲负罪深层口述。 【2026-11-03增量复评】奏在223-05—06当面承认害怕、想知道原因以及胸口不安，真实核心袒露升至3档。反复受其影响不直接当亲近或恋爱；未新增专门回报。",
+        "growth_comparison": "26创作目的及63自身快乐产生实际认识，关键发现仍与瑞希生活体验共同完成。 【2026-11-03增量复评】223-03促成接触少女，05—07持续追问信任与自身恐惧，奏明确认同流歌所言并转入创作。K3.75/S2.75；这是旧有创作动机问题延伸，不把每话重复加C。强烈触发不等于有益结果，MEIKO质疑风险，最终救助尚未发生。 【2026-11-28复评】521补上奏直接向流歌确认共同帮助使她认清不安并理解真冬，延续223同一叙事线。交付后效果仍未在该演出中确证。",
+        "emotion_comparison": "本人反复认可引路与自身快乐建议，是较明确稳定顾问意义；所讲困惑尚不等于父亲负罪深层口述。 【2026-11-03增量复评】奏在223-05—06当面承认害怕、想知道原因以及胸口不安，真实核心袒露升至3档。反复受其影响不直接当亲近或恋爱；未新增专门回报。 【2026-11-28复评】奏具名向流歌致谢，并说明自己无法独自认清这些感受。核心作用受到当面确认，情感表达升至3.75。她想另向未来和MEIKO道谢，尚未在此完成。",
         "growth_refs": [
           "OC17_Luka_G1",
           "OC17_Luka_G2",
@@ -31656,7 +31706,9 @@
           "N1103_E223_06",
           "N1103_E223_07",
           "N1103_E223_08",
-          "N1103_C1491"
+          "N1103_C1491",
+          "N1128_L521",
+          "N1128_L521_FINAL"
         ],
         "emotion_refs": [
           "OC17_Luka_E1",
@@ -31667,7 +31719,9 @@
           "OC17_Luka_X5",
           "OC17_Luka_E6",
           "N1103_E223_05",
-          "N1103_E223_06"
+          "N1103_E223_06",
+          "N1128_L521",
+          "N1128_L521_FINAL"
         ],
         "judgment_confidence": "研究者单轮估计；相邻名次可能对0.25子档变化敏感",
         "emotion_base_override": [
@@ -31676,7 +31730,7 @@
           2,
           3
         ],
-        "update_as_of": "2026-11-03",
+        "update_as_of": "2026-11-28",
         "override_reason": "新正文改变档位；旧整数档仅作10月12日历史快照。"
       },
       "refined": {
@@ -31688,24 +31742,24 @@
           2
         ],
         "emotion_vector": [
-          3.5,
+          3.75,
           3.0,
           2.25,
           3.75
         ],
         "growth_index_raw": 76.95833333333333,
-        "emotion_index_raw": 78.125,
+        "emotion_index_raw": 79.6875,
         "growth_index": 95.84846912298909,
-        "emotion_index": 86.20689655172414,
-        "combined_index_raw": 91.02768283735662,
+        "emotion_index": 87.93103448275862,
+        "combined_index_raw": 91.88975180287386,
         "growth_denominator": 80.29166666666667,
         "emotion_denominator": 90.625,
         "combined_denominator": 100.0,
-        "combined_index": 91.02768283735662,
+        "combined_index": 91.88975180287386,
         "growth_rank": 2,
         "emotion_rank": 3,
         "combined_rank": 2,
-        "gap_to_next": 1.0003042070039214,
+        "gap_to_next": 1.8623731725211599,
         "order_caution": "暂定：综合差距不足2分，子档微调可能换位"
       }
     },
@@ -41641,6 +41695,66 @@
       "commit": "1d1b260b8a4f789f99940ebd40477bae0837f2cb",
       "sha256": "797d7d52b0dc00b6cf9403294543a68f5b4e6dc2f68ac7807ae456fd4b45a82e",
       "url": "https://github.com/ci-ke/ProjectSekai-story/blob/1d1b260b8a4f789f99940ebd40477bae0837f2cb/story_jp/area/talk_event_216.txt"
+    },
+    "8d891610336296a7f77cd50": {
+      "path": "story_jp/event/225 My Searing Light (MMJ_日野森雫)/225-05 私の原点.txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "e2cb9759a5a229918f5f155313a09d25609fe313b931a22659dad787f04b0869",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/event/225%20My%20Searing%20Light%20%28MMJ_%E6%97%A5%E9%87%8E%E6%A3%AE%E9%9B%AB%29/225-05%20%E7%A7%81%E3%81%AE%E5%8E%9F%E7%82%B9.txt"
+    },
+    "8d9a284c7ec05b8cee5cfb4": {
+      "path": "story_jp/event/225 My Searing Light (MMJ_日野森雫)/225-06 夢を掴む覚悟.txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "b545242a8ed3394d33136f66189eb68480c06443ca9996bf010eca0af48a22f5",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/event/225%20My%20Searing%20Light%20%28MMJ_%E6%97%A5%E9%87%8E%E6%A3%AE%E9%9B%AB%29/225-06%20%E5%A4%A2%E3%82%92%E6%8E%B4%E3%82%80%E8%A6%9A%E6%82%9F.txt"
+    },
+    "18c095d035fd5a68d3265ef": {
+      "path": "story_jp/event/225 My Searing Light (MMJ_日野森雫)/225-07 誰より強く、輝いて.txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "c4901b10a9fd5681bb1e570a9e97929ec6881d60720967415a66739b420c7050",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/event/225%20My%20Searing%20Light%20%28MMJ_%E6%97%A5%E9%87%8E%E6%A3%AE%E9%9B%AB%29/225-07%20%E8%AA%B0%E3%82%88%E3%82%8A%E5%BC%B7%E3%81%8F%E3%80%81%E8%BC%9D%E3%81%84%E3%81%A6.txt"
+    },
+    "e47bd68d8d0a553e0479447": {
+      "path": "story_jp/area/talk_event_225.txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "b7000ed3383752338a48be7e6bd9de863a0127a3403cf283611ce3d17869b509",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/area/talk_event_225.txt"
+    },
+    "3edd27b4a79ff38f5300245": {
+      "path": "story_jp/card/08 MMJ_日野森雫/1496_日野森雫_R4 こぼれる涙も抱きしめて (event_225).txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "418cd8b4992eecb27b3779747f82c3c6e64b51c4ba415f096517e65374f7375d",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/card/08%20MMJ_%E6%97%A5%E9%87%8E%E6%A3%AE%E9%9B%AB/1496_%E6%97%A5%E9%87%8E%E6%A3%AE%E9%9B%AB_R4%20%E3%81%93%E3%81%BC%E3%82%8C%E3%82%8B%E6%B6%99%E3%82%82%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E3%81%A6%20%28event_225%29.txt"
+    },
+    "50510d93e930dd0cfd148bb": {
+      "path": "story_jp/card/05 MMJ_花里みのり/1499_花里みのり_R3 やるって決めたから！ (event_225).txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "8e6f05f01a05b461a05d8a609974607f712fa23fb20a8362ce9ae8bc5f042b54",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/card/05%20MMJ_%E8%8A%B1%E9%87%8C%E3%81%BF%E3%81%AE%E3%82%8A/1499_%E8%8A%B1%E9%87%8C%E3%81%BF%E3%81%AE%E3%82%8A_R3%20%E3%82%84%E3%82%8B%E3%81%A3%E3%81%A6%E6%B1%BA%E3%82%81%E3%81%9F%E3%81%8B%E3%82%89%EF%BC%81%20%28event_225%29.txt"
+    },
+    "e6dc84c0a3cdbdd0e69f38b": {
+      "path": "story_jp/card/07 MMJ_桃井愛莉/1497_桃井愛莉_R4 見落としたもの (event_225).txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "4558e0c3cea5d34fe7c922c49294f07fd89e6dc71708c83667b0361ce3e22fc8",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/card/07%20MMJ_%E6%A1%83%E4%BA%95%E6%84%9B%E8%8E%89/1497_%E6%A1%83%E4%BA%95%E6%84%9B%E8%8E%89_R4%20%E8%A6%8B%E8%90%BD%E3%81%A8%E3%81%97%E3%81%9F%E3%82%82%E3%81%AE%20%28event_225%29.txt"
+    },
+    "02c29155942687112b9c1ab": {
+      "path": "story_jp/card/25 VS_MEIKO/1494_MEIKO_RB Happy Anniversary！！2026.txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "6bd6ad73ff9ce3755fddd2b8c5a360a092ac22df5426439d885e5c2042c0b49a",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/card/25%20VS_MEIKO/1494_MEIKO_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt"
+    },
+    "c7d679cba54948639327292": {
+      "path": "story_jp/virtual_live/521 いつかの君へ、旋律を アフターライブ (event_223).txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "bf02368d4c1115142eb1dfcf98a6133eb1ebc727ce1540171058bb5db3db7748",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/virtual_live/521%20%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AE%E5%90%9B%E3%81%B8%E3%80%81%E6%97%8B%E5%BE%8B%E3%82%92%20%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%96%20%28event_223%29.txt"
+    },
+    "b30e275d95c6bf3f91296a4": {
+      "path": "story_jp/virtual_live/523 HAPPY BIRTHDAYライブ 彰人 2026.txt",
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "sha256": "e32b49931fdadad031f19ddcd04cda84b52f7afdc20fa06c062e5b5a79dd8107",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp/virtual_live/523%20HAPPY%20BIRTHDAY%E3%83%A9%E3%82%A4%E3%83%96%20%E5%BD%B0%E4%BA%BA%202026.txt"
     }
   },
   "audit_refs": {
@@ -60595,6 +60709,216 @@
         ]
       ],
       "reading_scope": "contiguous_window"
+    },
+    "N1128_E225_05": {
+      "source_id": "8d891610336296a7f77cd50",
+      "start_line": 93,
+      "end_line": 150,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          93,
+          150
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_E225_06": {
+      "source_id": "8d9a284c7ec05b8cee5cfb4",
+      "start_line": 117,
+      "end_line": 156,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          117,
+          156
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_E225_07": {
+      "source_id": "18c095d035fd5a68d3265ef",
+      "start_line": 72,
+      "end_line": 81,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          72,
+          81
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_A225": {
+      "source_id": "e47bd68d8d0a553e0479447",
+      "start_line": 25,
+      "end_line": 31,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          25,
+          31
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_C1496": {
+      "source_id": "3edd27b4a79ff38f5300245",
+      "start_line": 80,
+      "end_line": 102,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          80,
+          102
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_C1499_DANCE": {
+      "source_id": "50510d93e930dd0cfd148bb",
+      "start_line": 75,
+      "end_line": 122,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          75,
+          122
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_C1497_DANCE": {
+      "source_id": "e6dc84c0a3cdbdd0e69f38b",
+      "start_line": 30,
+      "end_line": 60,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          30,
+          60
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_C1497_TRUST": {
+      "source_id": "e6dc84c0a3cdbdd0e69f38b",
+      "start_line": 70,
+      "end_line": 116,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          70,
+          116
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_C1494_CAFE": {
+      "source_id": "02c29155942687112b9c1ab",
+      "start_line": 23,
+      "end_line": 79,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          23,
+          79
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_C1494_MESSENGER": {
+      "source_id": "02c29155942687112b9c1ab",
+      "start_line": 90,
+      "end_line": 97,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          90,
+          97
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_C1494_TREE": {
+      "source_id": "02c29155942687112b9c1ab",
+      "start_line": 105,
+      "end_line": 160,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          105,
+          160
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_L521": {
+      "source_id": "c7d679cba54948639327292",
+      "start_line": 7,
+      "end_line": 18,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          7,
+          18
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_L521_FINAL": {
+      "source_id": "c7d679cba54948639327292",
+      "start_line": 52,
+      "end_line": 68,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          52,
+          68
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_L523": {
+      "source_id": "b30e275d95c6bf3f91296a4",
+      "start_line": 10,
+      "end_line": 18,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          10,
+          18
+        ]
+      ],
+      "reading_scope": "contiguous_window"
+    },
+    "N1128_L523_FINAL": {
+      "source_id": "b30e275d95c6bf3f91296a4",
+      "start_line": 51,
+      "end_line": 65,
+      "kind": "november_28_incremental_review",
+      "review_status": "新增正文窗口已核验",
+      "reviewed_line_runs": [
+        [
+          51,
+          65
+        ]
+      ],
+      "reading_scope": "contiguous_window"
     }
   },
   "audit_limits": [
@@ -60647,20 +60971,28 @@
     {
       "commit": "1d1b260b8a4f789f99940ebd40477bae0837f2cb",
       "role": "11月2日增量转录；未实装内容排除"
+    },
+    {
+      "commit": "d455062747ce062d090ea6909e5836e62cdcbc08",
+      "role": "11月27日发布的日文转录，按11月28日实装范围复评"
     }
   ],
   "incremental_review": {
-    "as_of": "2026-11-03",
-    "snapshot": "1d1b260b8a4f789f99940ebd40477bae0837f2cb",
+    "as_of": "2026-11-28",
+    "snapshot": "d455062747ce062d090ea6909e5836e62cdcbc08",
+    "previous_as_of": "2026-11-03",
     "changed_judgments": [
-      "OC10_Len",
-      "OC17_Miku",
-      "OC17_Luka",
-      "OC17_MEIKO",
-      "OC18_Luka",
-      "OC19_Luka"
+      "OC08_Rin",
+      "OC05_Luka",
+      "OC05_Miku",
+      "OC07_Len",
+      "OC07_MEIKO",
+      "OC09_MEIKO",
+      "OC10_MEIKO",
+      "OC11_MEIKO",
+      "OC11_Len",
+      "OC17_Luka"
     ],
-    "excluded": "1494、521、522对应11月5日/活动后内容，不纳入11月3日实装评分；回顾221/222不重复加独立线。",
-    "coverage": "96个日文文件差异自动筛选；重点阅读全文223八话、1488—1493卡、区域、520、sp071；回顾与MySEKAI筛选，不声称96篇全部人工逐句复核。"
+    "report": "november-28-update.md"
   }
 }

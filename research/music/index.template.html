@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PJSK 团队曲目与虚拟歌手</title>
+<style>
+:root{color-scheme:light;--bg:#f3f7f7;--ink:#193b45;--muted:#46616a;--border:#cadadd;--accent:#12616f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:28px 20px 48px}h1,h2{line-height:1.2;margin:.4em 0 .65em}h1{font-size:clamp(1.85rem,5vw,3rem)}a{color:#075b8b}p{margin:.5em 0 1em}
+nav,.filters{display:flex;gap:16px;flex-wrap:wrap;align-items:end}.filters{margin:18px 0}label{display:grid;gap:5px;font-size:.93rem;font-weight:550}select,input{background:white;color:var(--ink);padding:.48em .65em;border:1px solid #879fa5;border-radius:6px;font:inherit;max-width:100%}:focus-visible{outline:3px solid #00759b;outline-offset:2px}
+section{background:white;border:1px solid var(--border);border-radius:12px;padding:clamp(13px,3vw,25px);margin:16px 0}summary{cursor:pointer;font-weight:650}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--border);padding:8px;text-align:left}th{font-size:.9rem}#music-bars th:first-child{min-width:105px}#music-bars .chart-column{width:42%;min-width:100px}.bar{height:14px;background:#e8eeee;border-radius:4px;overflow:hidden}.bar span{height:100%;display:block;border-radius:4px}.chart-label{min-width:75px;white-space:nowrap}
+.stats{display:flex;flex-wrap:wrap;gap:10px 27px;margin:0 0 15px}.stats span{display:block;color:var(--muted);font-size:.92rem}.stats strong{font-size:1.3rem}
+button{background:white;color:#09566f;border:1px solid #9db3b9;border-radius:5px;cursor:pointer;font:inherit;padding:2px 9px}button[aria-pressed=true]{background:#daedf0;border-color:#31565e}.muted{color:var(--muted)}.song-name{min-width:170px}#compare-table td,#compare-table th{white-space:nowrap}
+</style>
+</head>
+<body><main>
+<nav><a href="../all-characters/dashboard.html">剧情关系雷达</a><a href="../community/README.md">社区配对</a></nav>
+<h1>五团歌曲里的虚拟歌手</h1>
+<p class="muted" id="snapshot"></p>
+<div class="filters">
+<label>团队<select id="team"></select></label>
+<label>歌曲范围<select id="scope"><option value="all">全部常规 SEKAI 版</option><option value="commissioned">仅游戏书下曲</option><option value="covers">仅非书下曲（以翻唱为主）</option></select></label>
+<label>条形图占比<select id="percentage"><option value="coverage">在带VS歌曲中的覆盖率</option><option value="share">占六位VS的参与次数</option></select></label>
+</div>
+<section aria-labelledby="unit-heading">
+<h2 id="unit-heading"></h2>
+<div class="stats" id="stats" aria-live="polite"></div>
+<div class="scroll"><table id="music-bars"><thead><tr><th scope="col">虚拟歌手</th><th scope="col" class="chart-column">占比</th><th scope="col">曲数</th><th scope="col" id="percentage-heading"></th></tr></thead><tbody id="bars"></tbody></table></div>
+<p class="muted">点歌手姓名筛选下方曲目。</p>
+</section>
+<section aria-labelledby="compare-heading">
+<h2 id="compare-heading">五团对照</h2>
+<div class="scroll"><table id="compare-table"></table></div>
+</section>
+<section aria-labelledby="song-heading">
+<h2 id="song-heading">曲目明细</h2>
+<div class="filters">
+<label>虚拟歌手<select id="singer"></select></label>
+<label>搜索曲名或ID<input id="query" type="search"></label>
+</div>
+<p id="result" aria-live="polite"></p>
+<div class="scroll"><table><thead><tr><th scope="col">歌曲</th><th scope="col">游戏书下</th><th scope="col">六位VS中的参与者</th></tr></thead><tbody id="songs"></tbody></table></div>
+</section>
+<section>
+<details open><summary>统计口径与数据来源</summary>
+<p>以日服游戏常规 SEKAI 版的声乐署名为准。只纳入同一团队的OC参与的版本。同一团队内，同一曲ID计一首，同一歌手在多版本中只计一次。周年等跨团合唱、VS原唱版、Another Vocal、愚人节、Connect Live专用版及截止日已结束的限时曲不进入团队统计。</p>
+<p>覆盖率的分母是该团至少有一位指定VS参与的独立曲数。多位VS同唱时，每位各计一首，所以覆盖率合计可以超过100%。参与次数占比的分母是六位VS对应曲数之和。缺少六位VS的歌曲在团队总曲数中单列。</p>
+<p>“书下曲”取游戏元数据的委托标记，口径涵盖满足团队条件的游戏书下曲。统计覆盖游戏目录。实体专辑选曲和分轨署名采用各唱片自己的发行口径。</p>
+<p id="source"></p></details>
+</section>
+</main>
+<script id="music-data" type="application/json">__MUSIC_DATA__</script>
+<script>
+'use strict';
+const element = id => document.getElementById(id);
+const data = JSON.parse(element('music-data').textContent);
+const esc = text => String(text).replace(/[&<>"']/g, char =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+const singers = Object.entries(data.singers);
+const teams = Object.entries(data.units);
+const option = (value, label) => '<option value="' + esc(value) + '">' + esc(label) + '</option>';
+element('team').innerHTML = teams.map(([key, name]) => option(key, name)).join('');
+element('singer').innerHTML = option('any', '所有带VS曲目') +
+  singers.map(([id, singer]) => option(id, singer[0])).join('') + option('none', '六位VS均未参与') + option('all', '全部曲目');
+element('snapshot').textContent = '日服游戏目录 · 截至 ' + data.as_of;
+const sourceLink = document.createElement('a');
+sourceLink.href = data.source_url;
+sourceLink.textContent = '日服主数据固定快照';
+element('source').append(sourceLink, ' · ', data.source_commit.slice(0, 12), ' · ');
+const catalogue = document.createElement('a');
+catalogue.href = 'https://pjsk.moe/ja-jp/music/';
+catalogue.textContent = 'Moesekai 曲目图鉴';
+element('source').append(catalogue);
+function filteredTracks(unit, scope) {
+  return data.tracks.filter(track => track.unit === unit &&
+    (scope === 'all' || track.commissioned === (scope === 'commissioned')));
+}
+function totals(tracks) {
+  const counts = Object.fromEntries(singers.map(([id]) => [id, 0]));
+  let withVs = 0, appearances = 0;
+  for (const track of tracks) {
+    if (track.singers.length) withVs++;
+    for (const id of track.singers) {
+      counts[id]++;
+      appearances++;
+    }
+  }
+  return {tracks: tracks.length, withVs, appearances, counts};
+}
+function percent(count, stats, mode) {
+  const denominator = mode === 'coverage' ? stats.withVs : stats.appearances;
+  return denominator ? 100 * count / denominator : null;
+}
+const formatted = value => value === null ? '—' : value.toFixed(1) + '%';
+function updateSongs(tracks) {
+  const query = element('query').value.trim().toLocaleLowerCase();
+  const selected = element('singer').value;
+  const songs = tracks.filter(track =>
+    (selected === 'all' || (selected === 'any' && track.singers.length) ||
+      (selected === 'none' && !track.singers.length) || track.singers.includes(Number(selected))) &&
+    (!query || track.id.toString() === query || track.title.toLocaleLowerCase().includes(query)));
+  element('result').textContent = songs.length + ' 首 · 按游戏发布时间倒序';
+  element('songs').innerHTML = songs.map(track => {
+    const singerNames = track.singers.map(id => data.singers[id][0]).join('、');
+    return '<tr><td class="song-name"><a href="https://pjsk.moe/ja-jp/music/' + String(track.id).padStart(3, '0') + '/">' +
+      esc(track.title) + '</a> <small>#' + track.id + '</small></td><td>' +
+      (track.commissioned ? '是' : '否') + '</td><td>' + (singerNames ? esc(singerNames) : '—') + '</td></tr>';
+  }).join('');
+}
+function render() {
+  const unit = element('team').value;
+  const scope = element('scope').value;
+  const mode = element('percentage').value;
+  const tracks = filteredTracks(unit, scope);
+  const stats = totals(tracks);
+  const singerFilter = element('singer').value;
+  element('unit-heading').textContent = data.units[unit];
+  element('percentage-heading').textContent = mode === 'coverage' ? '覆盖率' : '参与占比';
+  element('stats').innerHTML = [
+    ['该团总曲数', stats.tracks], ['带VS的歌曲', stats.withVs],
+    ['六位VS均未参与', stats.tracks - stats.withVs], ['VS参与次数', stats.appearances]
+  ].map(([label, count]) => '<div><span>' + label + '</span><strong>' + count + '</strong></div>').join('');
+  element('bars').innerHTML = singers.map(([id, [name, color]]) => {
+    const count = stats.counts[id], value = percent(count, stats, mode);
+    return '<tr><th scope="row"><button type="button" data-singer="' + id + '" aria-pressed="' +
+      (id === singerFilter) + '">' + esc(name) + '</button></th><td><div class="bar" aria-hidden="true"><span style="width:' +
+      (value ?? 0) + '%;background:' + color + '"></span></div></td><td>' + count +
+      '</td><td class="chart-label">' + formatted(value) + '</td></tr>';
+  }).join('');
+  element('compare-table').innerHTML = '<thead><tr><th scope="col">团队</th><th scope="col">带VS／总曲数</th>' +
+    singers.map(([, [name]]) => '<th scope="col">' + esc(name) + '</th>').join('') + '</tr></thead><tbody>' +
+    teams.map(([key, name]) => {
+      const teamStats = totals(filteredTracks(key, scope));
+      return '<tr><th scope="row"><button type="button" data-team="' + esc(key) + '" aria-pressed="' +
+        (key === unit) + '">' + esc(name) + '</button></th><td>' + teamStats.withVs + '／' + teamStats.tracks + '</td>' +
+        singers.map(([id]) => '<td>' + teamStats.counts[id] + ' · ' +
+          formatted(percent(teamStats.counts[id], teamStats, mode)) + '</td>').join('') + '</tr>';
+    }).join('') + '</tbody>';
+  updateSongs(tracks);
+}
+for (const id of ['team', 'scope', 'percentage', 'singer']) element(id).addEventListener('change', render);
+element('query').addEventListener('input', () =>
+  updateSongs(filteredTracks(element('team').value, element('scope').value)));
+element('bars').addEventListener('click', event => {
+  const button = event.target.closest('button[data-singer]');
+  if (!button) return;
+  element('singer').value = element('singer').value === button.dataset.singer ? 'any' : button.dataset.singer;
+  render();
+  element('bars').querySelector('button[data-singer="' + button.dataset.singer + '"]').focus();
+});
+element('compare-table').addEventListener('click', event => {
+  const button = event.target.closest('button[data-team]');
+  if (!button) return;
+  element('team').value = button.dataset.team;
+  render();
+  element('compare-table').querySelector('button[data-team="' + button.dataset.team + '"]').focus();
+});
+render();
+</script>
+</body></html>
