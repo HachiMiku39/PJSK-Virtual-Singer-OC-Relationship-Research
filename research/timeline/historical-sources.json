@@ -1,0 +1,730 @@
+{
+  "H2": {
+    "path": "story_jp/area/talk_event_003.txt",
+    "date": "2020-11-07",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 1,
+    "segment_end": 13
+  },
+  "H5": {
+    "path": "story_jp/area/talk_event_003.txt",
+    "date": "2020-11-07",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 42,
+    "segment_end": 57
+  },
+  "H6": {
+    "path": "story_jp/area/talk_event_003.txt",
+    "date": "2020-11-07",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 58,
+    "segment_end": 73
+  },
+  "H10": {
+    "path": "story_jp/area/talk_event_008.txt",
+    "date": "2020-12-29",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 11,
+    "segment_end": 25
+  },
+  "H11": {
+    "path": "story_jp/area/talk_event_008.txt",
+    "date": "2020-12-29",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 26,
+    "segment_end": 41
+  },
+  "H15": {
+    "path": "story_jp/area/talk_event_010.txt",
+    "date": "2021-01-19",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 26,
+    "segment_end": 39
+  },
+  "H26": {
+    "path": "story_jp/area/talk_event_012.txt",
+    "date": "2021-02-07",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 1,
+    "segment_end": 15
+  },
+  "H32": {
+    "path": "story_jp/area/talk_event_012.txt",
+    "date": "2021-02-07",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 92,
+    "segment_end": 105
+  },
+  "H36": {
+    "path": "story_jp/area/talk_event_014.txt",
+    "date": "2021-02-26",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 23,
+    "segment_end": 37
+  },
+  "H42": {
+    "path": "story_jp/area/talk_event_016.txt",
+    "date": "2021-03-20",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 108,
+    "segment_end": 123
+  },
+  "H43": {
+    "path": "story_jp/area/talk_event_016.txt",
+    "date": "2021-03-20",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 124,
+    "segment_end": 139
+  },
+  "H44": {
+    "path": "story_jp/area/talk_event_016.txt",
+    "date": "2021-03-20",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 140,
+    "segment_end": 155
+  },
+  "H53": {
+    "path": "story_jp/area/talk_event_023.txt",
+    "date": "2021-06-30",
+    "rule": "月度区域对话按月末计",
+    "segment_start": 152,
+    "segment_end": 169
+  },
+  "H56": {
+    "path": "story_jp/area/talk_event_025.txt",
+    "date": "2021-06-19",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 162,
+    "segment_end": 175
+  },
+  "H60": {
+    "path": "story_jp/area/talk_event_028.txt",
+    "date": "2021-07-18",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 52,
+    "segment_end": 67
+  },
+  "H61": {
+    "path": "story_jp/area/talk_event_028.txt",
+    "date": "2021-07-18",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 68,
+    "segment_end": 85
+  },
+  "H65": {
+    "path": "story_jp/area/talk_event_029.txt",
+    "date": "2021-07-31",
+    "rule": "月度区域对话按月末计",
+    "segment_start": 150,
+    "segment_end": 166
+  },
+  "H71": {
+    "path": "story_jp/area/talk_event_033.txt",
+    "date": "2021-09-08",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 81,
+    "segment_end": 96
+  },
+  "H72": {
+    "path": "story_jp/area/talk_event_034.txt",
+    "date": "2021-09-19",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 81,
+    "segment_end": 98
+  },
+  "H73": {
+    "path": "story_jp/area/talk_event_035.txt",
+    "date": "2021-09-29",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 69,
+    "segment_end": 83
+  },
+  "H86": {
+    "path": "story_jp/area/talk_event_043.txt",
+    "date": "2021-12-18",
+    "rule": "活动区域对话按结算日计",
+    "segment_start": 82,
+    "segment_end": 101
+  },
+  "H122": {
+    "path": "story_jp/area/talk_event_057.txt",
+    "date": "2022-07-31",
+    "rule": "月度区域对话按月末计",
+    "segment_start": 117,
+    "segment_end": 133
+  },
+  "H123": {
+    "path": "story_jp/area/talk_event_057.txt",
+    "date": "2022-07-31",
+    "rule": "月度区域对话按月末计",
+    "segment_start": 134,
+    "segment_end": 147
+  },
+  "H142": {
+    "path": "story_jp/area/talk_event_066.txt",
+    "date": "2022-08-31",
+    "rule": "月度区域对话按月末计",
+    "segment_start": 117,
+    "segment_end": 136
+  },
+  "H776": {
+    "path": "story_jp/card/01 Ln_星乃一歌/0004_星乃一歌_R4 夜明け前の語らい.txt",
+    "date": "2020-09-30",
+    "rule": "卡片实装日",
+    "segment_start": 89,
+    "segment_end": 170
+  },
+  "H779": {
+    "path": "story_jp/card/01 Ln_星乃一歌/0197_星乃一歌_R4 晴れを願って (event_18).txt",
+    "date": "2021-04-01",
+    "rule": "卡片实装日",
+    "segment_start": 100,
+    "segment_end": 177
+  },
+  "H812": {
+    "path": "story_jp/card/02 Ln_天馬咲希/0209_天馬咲希_R4 窓辺の語らい (event_20).txt",
+    "date": "2021-04-21",
+    "rule": "卡片实装日",
+    "segment_start": 73,
+    "segment_end": 174
+  },
+  "H815": {
+    "path": "story_jp/card/02 Ln_天馬咲希/0283_天馬咲希_R2 クッキー・エール (event_34).txt",
+    "date": "2021-09-10",
+    "rule": "卡片实装日",
+    "segment_start": 5,
+    "segment_end": 113
+  },
+  "H816": {
+    "path": "story_jp/card/02 Ln_天馬咲希/0283_天馬咲希_R2 クッキー・エール (event_34).txt",
+    "date": "2021-09-10",
+    "rule": "卡片实装日",
+    "segment_start": 114,
+    "segment_end": 187
+  },
+  "H847": {
+    "path": "story_jp/card/03 Ln_望月穂波/0247_望月穂波_R3 仲間を想うということ (event_27).txt",
+    "date": "2021-06-30",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 98
+  },
+  "H922": {
+    "path": "story_jp/card/05 MMJ_花里みのり/0019_花里みのり_R3 ライブ前夜の決意.txt",
+    "date": "2020-09-30",
+    "rule": "卡片实装日",
+    "segment_start": 57,
+    "segment_end": 119
+  },
+  "H950": {
+    "path": "story_jp/card/06 MMJ_桐谷遥/0266_桐谷遥_R4 小さなファンと一緒に (event_31).txt",
+    "date": "2021-08-10",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 129
+  },
+  "H1049": {
+    "path": "story_jp/card/10 VBS_白石杏/0250_白石杏_R4 相棒に伝える言葉 (event_28).txt",
+    "date": "2021-07-09",
+    "rule": "卡片实装日",
+    "segment_start": 91,
+    "segment_end": 177
+  },
+  "H1086": {
+    "path": "story_jp/card/11 VBS_東雲彰人/0254_東雲彰人_R4 変わらぬ夏祭り (event_29).txt",
+    "date": "2021-07-20",
+    "rule": "卡片实装日",
+    "segment_start": 87,
+    "segment_end": 189
+  },
+  "H1115": {
+    "path": "story_jp/card/12 VBS_青柳冬弥/0143_青柳冬弥_R2 意外な才能？ (event_7).txt",
+    "date": "2020-12-10",
+    "rule": "卡片实装日",
+    "segment_start": 72,
+    "segment_end": 151
+  },
+  "H1116": {
+    "path": "story_jp/card/12 VBS_青柳冬弥/0165_青柳冬弥_R4 いつの日か、また…… (event_12).txt",
+    "date": "2021-01-31",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 103
+  },
+  "H1158": {
+    "path": "story_jp/card/13 WxS_天馬司/0186_天馬司_R4 お兄ちゃんの苦悩 (event_16).txt",
+    "date": "2021-03-10",
+    "rule": "卡片实装日",
+    "segment_start": 85,
+    "segment_end": 147
+  },
+  "H1188": {
+    "path": "story_jp/card/14 WxS_鳳えむ/0055_鳳えむ_R3 レッツ作戦会議！.txt",
+    "date": "2020-09-30",
+    "rule": "卡片实装日",
+    "segment_start": 73,
+    "segment_end": 125
+  },
+  "H1247": {
+    "path": "story_jp/card/16 WxS_神代類/0174_神代類_R2 マッドネス・ケモケモ (event_13).txt",
+    "date": "2021-02-09",
+    "rule": "卡片实装日",
+    "segment_start": 80,
+    "segment_end": 155
+  },
+  "H1369": {
+    "path": "story_jp/card/20 N25_暁山瑞希/0285_暁山瑞希_R4 ひとときの安息 (event_35).txt",
+    "date": "2021-09-21",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 117
+  },
+  "H1398": {
+    "path": "story_jp/card/21 VS_初音ミク/0083_初音ミク (MMJ)_R2 ステージのセカイ.txt",
+    "date": "2020-09-30",
+    "rule": "卡片实装日",
+    "segment_start": 5,
+    "segment_end": 69
+  },
+  "H1401": {
+    "path": "story_jp/card/21 VS_初音ミク/0084_初音ミク (VBS)_R2 ストリートのセカイ.txt",
+    "date": "2020-09-30",
+    "rule": "卡片实装日",
+    "segment_start": 69,
+    "segment_end": 142
+  },
+  "H1413": {
+    "path": "story_jp/card/21 VS_初音ミク/0126_初音ミク (WxS)_R4 レッツ・チア！ (event_4).txt",
+    "date": "2020-11-09",
+    "rule": "卡片实装日",
+    "segment_start": 83,
+    "segment_end": 163
+  },
+  "H1477": {
+    "path": "story_jp/card/22 VS_鏡音リン/0090_鏡音リン (MMJ)_R2 ステージのセカイ.txt",
+    "date": "2020-09-30",
+    "rule": "卡片实装日",
+    "segment_start": 5,
+    "segment_end": 71
+  },
+  "H1482": {
+    "path": "story_jp/card/22 VS_鏡音リン/0131_鏡音リン (MMJ)_R4 キミの笑顔のために (event_5).txt",
+    "date": "2020-11-19",
+    "rule": "卡片实装日",
+    "segment_start": 68,
+    "segment_end": 120
+  },
+  "H1485": {
+    "path": "story_jp/card/22 VS_鏡音リン/0178_鏡音リン (N25)_R3 出会いの意味を探して (event_14).txt",
+    "date": "2021-02-18",
+    "rule": "卡片实装日",
+    "segment_start": 53,
+    "segment_end": 130
+  },
+  "H1488": {
+    "path": "story_jp/card/22 VS_鏡音リン/0253_鏡音リン (VBS)_R2 ポップ・アウト・セカイ (event_28).txt",
+    "date": "2021-07-09",
+    "rule": "卡片实装日",
+    "segment_start": 5,
+    "segment_end": 84
+  },
+  "H1490": {
+    "path": "story_jp/card/22 VS_鏡音リン/0286_鏡音リン (N25)_R4 アルバムのあの子 (event_35).txt",
+    "date": "2021-09-21",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 75
+  },
+  "H1553": {
+    "path": "story_jp/card/23 VS_鏡音レン/0229_鏡音レン (WxS)_R4 キラキラ好奇心☆ (event_24).txt",
+    "date": "2021-05-31",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 97
+  },
+  "H1555": {
+    "path": "story_jp/card/23 VS_鏡音レン/0256_鏡音レン (VBS)_R4 オレのダンスシューズ！ (event_29).txt",
+    "date": "2021-07-20",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 57
+  },
+  "H1563": {
+    "path": "story_jp/card/23 VS_鏡音レン/0447_鏡音レン (N25)_R4 隠れぎみな挨拶と共に (event_61).txt",
+    "date": "2022-06-10",
+    "rule": "卡片实装日",
+    "segment_start": 75,
+    "segment_end": 145
+  },
+  "H1565": {
+    "path": "story_jp/card/23 VS_鏡音レン/0471_鏡音レン (Ln)_R4 放課後のひととき (event_65).txt",
+    "date": "2022-07-21",
+    "rule": "卡片实装日",
+    "segment_start": 70,
+    "segment_end": 136
+  },
+  "H1610": {
+    "path": "story_jp/card/24 VS_巡音ルカ/0099_巡音ルカ (Ln)_R3 導く手.txt",
+    "date": "2020-09-30",
+    "rule": "卡片实装日",
+    "segment_start": 59,
+    "segment_end": 106
+  },
+  "H1620": {
+    "path": "story_jp/card/24 VS_巡音ルカ/0238_巡音ルカ (N25)_R4 私は私のやりかたで (event_26).txt",
+    "date": "2021-06-21",
+    "rule": "卡片实装日",
+    "segment_start": 72,
+    "segment_end": 149
+  },
+  "H1624": {
+    "path": "story_jp/card/24 VS_巡音ルカ/0344_巡音ルカ (VBS)_R3 自由人参上！ (event_44).txt",
+    "date": "2021-12-20",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 57
+  },
+  "H1674": {
+    "path": "story_jp/card/25 VS_MEIKO/0156_MEIKO (Ln)_R4 ３人目の先輩！ (event_10).txt",
+    "date": "2021-01-10",
+    "rule": "卡片实装日",
+    "segment_start": 65,
+    "segment_end": 118
+  },
+  "H1676": {
+    "path": "story_jp/card/25 VS_MEIKO/0203_MEIKO (N25)_R4 必要な距離 (event_19).txt",
+    "date": "2021-04-11",
+    "rule": "卡片实装日",
+    "segment_start": 86,
+    "segment_end": 163
+  },
+  "H1679": {
+    "path": "story_jp/card/25 VS_MEIKO/0225_MEIKO (MMJ)_R3 赤が似合うニューフェイス！ (event_23).txt",
+    "date": "2021-05-21",
+    "rule": "卡片实装日",
+    "segment_start": 82,
+    "segment_end": 145
+  },
+  "H1682": {
+    "path": "story_jp/card/25 VS_MEIKO/0276_MEIKO (MMJ)_R4 企画会議のヒントはうさぎ！？ (event_33).txt",
+    "date": "2021-08-31",
+    "rule": "卡片实装日",
+    "segment_start": 6,
+    "segment_end": 83
+  },
+  "H1740": {
+    "path": "story_jp/card/26 VS_KAITO/0214_KAITO (VBS)_R4 陽気なDJ現る？ (event_21).txt",
+    "date": "2021-04-30",
+    "rule": "卡片实装日",
+    "segment_start": 69,
+    "segment_end": 148
+  },
+  "H1741": {
+    "path": "story_jp/card/26 VS_KAITO/0236_KAITO (WxS)_R2 チェシャっとスマイル (event_25).txt",
+    "date": "2021-06-11",
+    "rule": "卡片实装日",
+    "segment_start": 77,
+    "segment_end": 155
+  },
+  "H1743": {
+    "path": "story_jp/card/26 VS_KAITO/0272_KAITO (WxS)_R3 座長の一日休暇 (event_32).txt",
+    "date": "2021-08-20",
+    "rule": "卡片实装日",
+    "segment_start": 100,
+    "segment_end": 200
+  },
+  "H1760": {
+    "path": "story_jp/card/26 VS_KAITO/0615_KAITO (N25)_R3 激情の顕現 (event_89).txt",
+    "date": "2023-03-21",
+    "rule": "卡片实装日",
+    "segment_start": 66,
+    "segment_end": 144
+  },
+  "H1797": {
+    "path": "story_jp/event/001 雨上がりの一番星 (Ln_天馬咲希)/001-03 星よりベース.txt",
+    "date": "2020-10-18",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 86
+  },
+  "H1814": {
+    "path": "story_jp/event/006 いつか、背中あわせのリリックを (VBS_白石杏)/006-07 小さな一歩.txt",
+    "date": "2020-12-08",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 107
+  },
+  "H1817": {
+    "path": "story_jp/event/007 KAMIKOU FESTIVAL！ (Mix_暁山瑞希)/007-05 お揃いのシャツ.txt",
+    "date": "2020-12-18",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 85
+  },
+  "H1819": {
+    "path": "story_jp/event/008 聖なる夜に、この歌声を (WxS_草薙寧々)/008-07 セカイの新団員！？.txt",
+    "date": "2020-12-29",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 94
+  },
+  "H1820": {
+    "path": "story_jp/event/009 セカイのハッピーニューイヤー！ (Mix_初音ミク-VBS)/009-03 カウントダウンパーティー！.txt",
+    "date": "2021-01-08",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 101
+  },
+  "H1823": {
+    "path": "story_jp/event/009 セカイのハッピーニューイヤー！ (Mix_初音ミク-VBS)/009-06 羽根つきバトル！.txt",
+    "date": "2021-01-08",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 118
+  },
+  "H1830": {
+    "path": "story_jp/event/010 揺れるまま、でも君は前へ (Ln_望月穂波)/010-02 バンドの柱.txt",
+    "date": "2021-01-19",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 62
+  },
+  "H1840": {
+    "path": "story_jp/event/012 Period of NOCTURNE (VBS_青柳冬弥)/012-08 その手に掴みとった光.txt",
+    "date": "2021-02-07",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 92
+  },
+  "H1846": {
+    "path": "story_jp/event/014 満たされないペイルカラー (N25_東雲絵名)/014-04 ひとりのセカイ.txt",
+    "date": "2021-02-26",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 103
+  },
+  "H1864": {
+    "path": "story_jp/event/019 シークレット・ディスタンス (N25_暁山瑞希)/019-02 奏のスランプ.txt",
+    "date": "2021-04-19",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 83
+  },
+  "H1866": {
+    "path": "story_jp/event/019 シークレット・ディスタンス (N25_暁山瑞希)/019-06 同じ桜なのに.txt",
+    "date": "2021-04-19",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 116
+  },
+  "H1872": {
+    "path": "story_jp/event/021 STRAY BAD DOG (VBS_東雲彰人)/021-06 相棒としてできること.txt",
+    "date": "2021-05-08",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 190
+  },
+  "H1874": {
+    "path": "story_jp/event/022 お悩み聞かせて！わくわくピクニック (Mix_東雲絵名)/022-07 思いがけない援軍.txt",
+    "date": "2021-05-19",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 119
+  },
+  "H1880": {
+    "path": "story_jp/event/024 純白の貴方へ、誓いの歌を！ (Mix_青柳冬弥)/024-06 信頼と理解.txt",
+    "date": "2021-06-09",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 114
+  },
+  "H1882": {
+    "path": "story_jp/event/025 ワンダーマジカルショウタイム！ (WxS_天馬司)/025-05 いざ開演！.txt",
+    "date": "2021-06-19",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 104
+  },
+  "H1885": {
+    "path": "story_jp/event/026 カーネーション・リコレクション (N25_宵崎奏)/026-01 まだ、響かない.txt",
+    "date": "2021-06-28",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 184
+  },
+  "H1889": {
+    "path": "story_jp/event/027 Unnamed Harmony (Ln_天馬咲希)/027-02 新しい音色.txt",
+    "date": "2021-07-07",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 99
+  },
+  "H1896": {
+    "path": "story_jp/event/029 夏祭り、鳴り響く音は (Mix_東雲彰人)/029-02 夏祭りへの招待.txt",
+    "date": "2021-07-29",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 172
+  },
+  "H1899": {
+    "path": "story_jp/event/029 夏祭り、鳴り響く音は (Mix_東雲彰人)/029-08 石畳を行きながら.txt",
+    "date": "2021-07-29",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 121
+  },
+  "H1903": {
+    "path": "story_jp/event/030 きっと最高のsummer！ (Mix_望月穂波)/030-05 見つけだしたハーモニー.txt",
+    "date": "2021-08-08",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 133
+  },
+  "H1907": {
+    "path": "story_jp/event/031 ハッピー・ラブリー・エブリデイ！ (MMJ_桃井愛莉)/031-02 子供達のために！.txt",
+    "date": "2021-08-18",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 147
+  },
+  "H1908": {
+    "path": "story_jp/event/031 ハッピー・ラブリー・エブリデイ！ (MMJ_桃井愛莉)/031-05 想いを届けるために.txt",
+    "date": "2021-08-18",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 114
+  },
+  "H1914": {
+    "path": "story_jp/event/033 ふたり、月うさぎ (Mix_日野森雫)/033-04 あの頃のお月見.txt",
+    "date": "2021-09-08",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 123
+  },
+  "H1917": {
+    "path": "story_jp/event/034 Knock the Future!! (Ln_星乃一歌)/034-01 曲に合った歌詞を.txt",
+    "date": "2021-09-19",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 108
+  },
+  "H1918": {
+    "path": "story_jp/event/034 Knock the Future!! (Ln_星乃一歌)/034-02 スペシャルなニュース.txt",
+    "date": "2021-09-19",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 120
+  },
+  "H1925": {
+    "path": "story_jp/event/035 灯のミラージュ (N25_朝比奈まふゆ)/035-08 ほんの少しの灯.txt",
+    "date": "2021-09-29",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 108
+  },
+  "H1951": {
+    "path": "story_jp/event/044 Same Dreams,Same Colors (VBS_青柳冬弥)/044-01 自由な歌声.txt",
+    "date": "2021-12-29",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 97
+  },
+  "H1956": {
+    "path": "story_jp/event/044 Same Dreams,Same Colors (VBS_青柳冬弥)/044-08 みんなで、同じ景色を.txt",
+    "date": "2021-12-29",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 123
+  },
+  "H2028": {
+    "path": "story_jp/event/061 迷い子の手を引く、そのさきは (N25_朝比奈まふゆ)/061-03 セカイの新たな一員.txt",
+    "date": "2022-06-18",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 102
+  },
+  "H2032": {
+    "path": "story_jp/event/061 迷い子の手を引く、そのさきは (N25_朝比奈まふゆ)/061-07 在りし日の記憶.txt",
+    "date": "2022-06-18",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 182
+  },
+  "H2186": {
+    "path": "story_jp/event/101 つなぐ、星の歌 (Ln_星乃一歌)/101-07 星の歌.txt",
+    "date": "2023-07-29",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 131
+  },
+  "H2199": {
+    "path": "story_jp/event/105 セカイに響け！Your Song (Mix_初音ミク-WxS)/105-08 みんなと一緒に！.txt",
+    "date": "2023-09-09",
+    "rule": "活动结算日作为整篇可读的保守日期",
+    "segment_start": 1,
+    "segment_end": 124
+  },
+  "H2637": {
+    "path": "story_jp/main/1 バーチャル・シンガー/vsleo_01_04 キラキラの毎日.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 59
+  },
+  "H2643": {
+    "path": "story_jp/main/1 バーチャル・シンガー/vsnightcode_01_04 あなたの音楽.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 64
+  },
+  "H2644": {
+    "path": "story_jp/main/1 バーチャル・シンガー/vsstreet_01_04 みんなで歌おう！.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 74
+  },
+  "H2650": {
+    "path": "story_jp/main/2 Leo／need/leo_01_05 バンド、やってみない？.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 82
+  },
+  "H2657": {
+    "path": "story_jp/main/2 Leo／need/leo_01_19 needLe.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 73
+  },
+  "H2667": {
+    "path": "story_jp/main/3 MORE MORE JUMP！/mmj_01_17 もう一度あの景色を.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 110
+  },
+  "H2669": {
+    "path": "story_jp/main/3 MORE MORE JUMP！/mmj_01_19 アイドル新鋭隊.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 73
+  },
+  "H2676": {
+    "path": "story_jp/main/4 Vivid BAD SQUAD/street_01_11 扉を開く勇気を.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 107
+  },
+  "H2677": {
+    "path": "story_jp/main/4 Vivid BAD SQUAD/street_01_14 本気で言ってんのか.txt",
+    "date": "2020-09-30",
+    "rule": "开服主线",
+    "segment_start": 1,
+    "segment_end": 108
+  }
+}

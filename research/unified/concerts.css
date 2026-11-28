@@ -1,0 +1,146 @@
+:host {
+  display: block;
+  min-width: 0;
+}
+
+.concert-panel {
+  --concert-ink: var(--ink, #172638);
+  --concert-muted: var(--muted, #506177);
+  --concert-line: var(--line, #dce4ec);
+  --concert-accent: var(--accent, #0b6575);
+  display: grid;
+  gap: 16px;
+  font: 15px/1.65 system-ui, -apple-system, "PingFang SC", sans-serif;
+  color: var(--concert-ink);
+}
+
+.concert-panel *, .concert-panel *::before, .concert-panel *::after { box-sizing: border-box; }
+.concert-panel [hidden] { display: none !important; }
+
+.concert-intro p { margin: 8px 0 0; color: var(--concert-muted); }
+.concert-header-resources { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin-top: 8px; font-size: .86rem; }
+.concert-intro .concert-date { margin: 0; color: var(--concert-accent); font-variant-numeric: tabular-nums; }
+
+.concert-panel > section, .concert-results > section {
+  min-width: 0;
+  padding: clamp(15px, 2.4vw, 28px);
+  border: 1px solid var(--concert-line);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 3px 18px #28385108;
+}
+
+.concert-section-title {
+  margin: 0;
+  font-size: 1.13rem;
+  line-height: 1.4;
+  font-weight: 690;
+  letter-spacing: -.022em;
+}
+
+.concert-controls {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 10px 14px;
+  margin: 14px 0;
+}
+
+.concert-controls label {
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  gap: 4px;
+  color: var(--concert-muted);
+  font-size: .88rem;
+  font-weight: 620;
+}
+
+.concert-panel .concert-controls select {
+  width: 100%;
+  min-height: 42px;
+  padding: 5px 8px;
+  border: 1px solid #cbd7e2;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--concert-ink);
+  font: inherit;
+  font-size: .95rem;
+}
+
+.concert-panel .concert-controls select:disabled { background: #f4f7f9; color: var(--concert-muted); }
+
+.concert-series-description, .concert-coverage, .concert-footnote, .concert-edition-meta {
+  color: var(--concert-muted);
+  font-size: .86rem;
+}
+
+.concert-series-description { margin: 0 0 13px; }
+.concert-edition { padding-top: 12px; border-top: 1px solid var(--concert-line); }
+.concert-subtitle { margin: 0; font-size: 1.05rem; line-height: 1.4; }
+.concert-edition-meta, .concert-edition-summary { margin: 5px 0 0; }
+.concert-coverage { margin: 6px 0 14px; }
+.concert-footnote { margin: 15px 0 0; }
+
+.concert-basis, .concert-empty {
+  margin: 13px 0 0;
+  padding: 9px 12px;
+  border-left: 3px solid #448d9b;
+  border-radius: 9px;
+  background: #f0f7fa;
+  color: var(--concert-muted);
+  font-size: .88rem;
+}
+
+.concert-results {
+  display: grid;
+  grid-template-columns: minmax(275px, .84fr) minmax(0, 1.16fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.concert-chart {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.concert-chart li {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: .89rem;
+}
+
+.concert-chart-name { display: flex; align-items: center; gap: 7px; min-width: 4.85em; }
+.concert-chart-name::before { width: 9px; height: 9px; flex: 0 0 9px; border-radius: 50%; background: var(--concert-color); content: ""; }
+
+.concert-chart-track { height: 7px; overflow: hidden; border-radius: 100px; background: #eaf0f4; }
+.concert-chart-bar { display: block; width: var(--concert-share); height: 100%; border-radius: inherit; background: var(--concert-color); }
+.concert-chart-value { grid-column: 3; min-width: 6.7em; text-align: end; font-variant-numeric: tabular-nums; }
+.concert-chart-pending { color: var(--concert-muted); }
+
+.concert-results table { width: 100%; margin-top: 12px; border-collapse: collapse; text-align: left; font-size: .88rem; }
+.concert-results thead { background: #eff4f8; }
+.concert-results :is(th, td) { padding: 8px 7px; border-bottom: 1px solid var(--concert-line); vertical-align: top; overflow-wrap: anywhere; }
+.concert-results tr > th:first-child { width: 47%; }
+.concert-results th[scope="row"] { font-weight: 580; }
+.concert-results td:last-child { min-width: 2.8em; }
+.concert-track-group { display: block; color: var(--concert-muted); font-size: .8rem; }
+.concert-source-link { color: #12639a; text-underline-offset: .18em; }
+
+.concert-sources, .concert-notes { display: grid; gap: 7px; margin: 9px 0 0; padding-left: 1.25rem; }
+.concert-notes { color: var(--concert-muted); }
+.concert-panel :focus-visible { outline: 3px solid #2685b7; outline-offset: 3px; }
+
+@media (max-width: 745px) {
+  .concert-results { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 540px) {
+  .concert-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .concert-controls label:last-child { grid-column: 1 / -1; }
+}
