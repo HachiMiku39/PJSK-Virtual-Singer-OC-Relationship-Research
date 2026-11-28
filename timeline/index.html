@@ -7,8 +7,8 @@
 :root{color-scheme:light;--ink:#193b45;--muted:#4f6a73;--line:#d1dfe1;--bg:#f3f7f7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:28px 18px 48px}h1,h2{margin:.25em 0 .65em;line-height:1.2}h1{font-size:clamp(1.8rem,5vw,3rem)}a{color:#065a8c}nav,.filters{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end}section{background:#fff;border:1px solid var(--line);border-radius:12px;margin:18px 0;padding:clamp(12px,3vw,24px)}label{display:grid;gap:5px;font-weight:600;font-size:.92rem}select{padding:6px 9px;border:1px solid #849fa6;border-radius:6px;color:var(--ink);background:white;font:inherit}table{width:100%;border-collapse:collapse;margin:12px 0;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--line);text-align:left;padding:7px 9px;white-space:nowrap}thead{background:#edf6f6}.scroll{overflow-x:auto}button,summary{cursor:pointer}button{color:#09627b;background:white;border:1px solid #9ab3b8;padding:2px 8px;border-radius:5px;font:inherit}button[aria-pressed=true]{background:#dcf1f2}small,.muted{color:var(--muted)}:focus-visible{outline:3px solid #00789c;outline-offset:2px}.note{padding:5px 12px;border-left:3px solid #176177}.bar{height:7px;display:block;background:#25837b;border-radius:2px}
 </style>
 </head>
-<body><main>
-<nav><a href="../all-characters/dashboard.html">剧情关系雷达</a><a href="../music/index.html">歌曲明细</a><a href="README.md">研究方法与来源</a></nav>
+<body><p style="margin:12px 18px"><a href="../">研究首页</a></p><main>
+<nav><a href="../radar/">剧情关系雷达</a><a href="../music/">歌曲明细</a><a href="https://github.com/HachiMiku39/PJSK-Virtual-Singer-OC-Relationship-Research/blob/8e4059b52a1465bc6372e8b715355254c0bb2fd9/research/timeline/README.md">研究方法与来源</a></nav>
 <h1>从1周年到现在，六位VS的角色怎样变化？</h1>
 <section aria-labelledby="story-head">
 <h2 id="story-head">角色关系与历史评分依据</h2>
@@ -78,7 +78,7 @@ function story() {
     (row.rationale?'<p><strong>本截点逐项复评。</strong> '+esc(row.rationale)+'</p>':'')+'<ul>'+grades+'</ul>'+
     (links?'<p>截点前可定位的引用</p><ul>'+links+'</ul>':'')+
     (row.eligible_refs&&undated?'<p>待核公开日期</p><ul>'+undated+'</ul>':'')+
-    (!row.eligible_refs?'<p><a href="../all-characters/refined-ranking.md">当前评分的逐组剧情出处</a></p>':'')+'</details>';
+    (!row.eligible_refs?'<p><a href="https://github.com/HachiMiku39/PJSK-Virtual-Singer-OC-Relationship-Research/blob/8e4059b52a1465bc6372e8b715355254c0bb2fd9/research/all-characters/refined-ranking.md">当前评分的逐组剧情出处</a></p>':'')+'</details>';
 }
 function music() {
   const selected=$('unit').value;
