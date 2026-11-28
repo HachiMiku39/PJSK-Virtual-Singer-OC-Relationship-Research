@@ -12,7 +12,7 @@
 
 ## 查看结果
 
-- [1–6周年至今：剧情评分依据与VS歌曲分布](research/timeline/README.md)提供七个截点的交互对照及历史覆盖说明。
+- [1–6周年至今：剧情评分依据与VS歌曲分布](research/timeline/README.md)复评全部120组关系，提供840条历史评分、逐组日文出处及歌曲分布。
 - [五团歌曲与虚拟歌手占比](research/music/index.html)可切换团队、书下曲范围和占比口径，点歌手查看曲目。详见[统计口径与数据](research/music/README.md)。
 - [11月28日剧情增量复评](research/all-characters/november-28-update.md)列出改分与日文行号。
 - [最新重新深入排序与1:1综合：120组细分、三套完整顺位](research/all-characters/refined-ranking.md)
