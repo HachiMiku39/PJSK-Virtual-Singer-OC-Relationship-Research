@@ -1,4 +1,4 @@
-> **2026-11-28 日服全文复评** · [研究结果与逐期出处](research/timeline/README.md) · [周年趋势](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/timeline/) · [角色雷达](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/radar/) · [五团 VS 曲数与占比](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/music/)
+> **2026-11-28 日服全文复评** · [统一研究页](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/) · [研究结果与逐期出处](research/timeline/README.md)
 
 > **2026-11-09 社区联想补充**：[剧情＋社区候选配对（重点WxS）](research/community/README.md)。司—KAITO、笑梦—未来、宁宁—流歌、类—连；定性候选，剧情原分保留。
 
