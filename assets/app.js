@@ -1,6 +1,6 @@
 const panels = {
-  radar: () => import('./panel-radar.js'),
-  timeline: () => import('./panel-timeline.js'),
+  radar: () => import('./panel-radar.js?v=20261224'),
+  timeline: () => import('./panel-timeline.js?v=20261224'),
   music: () => import('./panel-music.js'),
   concerts: () => import('./panel-concerts.js'),
 };
