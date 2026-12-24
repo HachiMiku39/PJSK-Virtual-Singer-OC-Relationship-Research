@@ -1,6 +1,21 @@
-# 日服剧情全文复评
+# 日服剧情关系评分
 
-[七期交互评分与证据](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/timeline/) · [关系雷达](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/radar/) · [840 条关系列表](timeline-data.json) · [旧分与新分差异](changes.json) · [公开日期补核](date-audit.md)
+**2026 年 12 月 24 日更新**　[本期改分与日文原文](december-24.md) · [关系雷达](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/) · [八期对照](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/#view=timeline) · [全部 960 条评分](timeline-data.json)
+
+新增 228、229 活动和同期卡面、演出及区域对话。31 组关系补入新证据，其中 14 组调整分档。实乃理与连、杏与铃各升一位。综合第一的 20 组保持原位。初音未来与其余五位的平均综合原指数差由上期 7.84 变为 7.59。
+
+|本期|初音未来|镜音铃|镜音连|巡音流歌|MEIKO|KAITO|
+|---|---:|---:|---:|---:|---:|---:|
+|平均综合原指数|87.98|81.11|78.28|81.77|81.26|79.53|
+|综合第一席位|8|2|1|2|4|3|
+
+以下保留 11 月 28 日七期全文复评报告，当中的「当前」均指该日。12 月采用增量判读，歌曲与现场统计保留原版本。
+
+---
+
+# 11 月 28 日全文复评存档
+
+[交互评分与证据](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/timeline/) · [关系雷达](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/radar/) · [全部关系列表](timeline-data.json) · [旧分与新分差异](changes.json) · [公开日期补核](date-audit.md)
 
 固定日文快照内 4,265 个文本全部送入复评并通过段落、原始行号和文件校验。共核对 617,065 行，登记 21,335 条观测，其中 21,108 条已定位公开日期。判断仍由模型按证据分档，原始剧情由各条行号链接提供。 [日文快照](https://github.com/ci-ke/ProjectSekai-story/tree/d455062747ce062d090ea6909e5836e62cdcbc08/story_jp) · [上次评审](https://github.com/HachiMiku39/PJSK-Virtual-Singer-OC-Relationship-Research/blob/6557a14d11368f4758a4ab2d6b83f6f3e55f62eb/research/timeline/README.md)
 

@@ -1,3 +1,5 @@
+> **2026-12-24 日服剧情更新** · [在线评分与证据](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/) · [本期判读与改分](research/timeline/december-24.md) · [八期对照](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/#view=timeline)
+
 > **2026-11-28 日服全文复评** · [统一研究页](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/) · [研究结果与逐期出处](research/timeline/README.md)
 
 > **2026-11-09 社区联想补充**：[剧情＋社区候选配对（重点WxS）](research/community/README.md)。司—KAITO、笑梦—未来、宁宁—流歌、类—连；定性候选，剧情原分保留。
@@ -6,17 +8,17 @@
 
 # PJSK 虚拟歌手与原创角色的关系研究
 
-项目研究 20 名原创角色与 6 位虚拟歌手的 120 组关系。全文复评覆盖固定日文转录的 4,265 份文本，提供 1 至 6 周年和 2026-11-28 共七个截点评分。成长与情感分别以每位 OC 的最高分为 100。综合取两套相对分的 1:1 平均，再以该 OC 的最高均值归一为 100。每个非零维度附有日文原文行号。 [全文范围和日期核验](research/timeline/date-audit.md)
+项目研究 20 名原创角色与 6 位虚拟歌手的 120 组关系。全文复评覆盖固定日文转录的 4,265 份文本，提供 1 至 6 周年、2026-11-28 及 2026-12-24 共八个截点评分。12 月按变动文本增量复核。成长与情感分别以每位 OC 的最高分为 100。综合取两套相对分的 1:1 平均，再以该 OC 的最高均值归一为 100。每个非零维度附有日文原文行号。 [全文范围和日期核验](research/timeline/date-audit.md)
 
 10 月 12 日版核验 114 组证据窗口，并沿用一歌 6 组首评。历次评分可以在 [旧分与全文复评差异](research/timeline/changes.json) 中对照。
 
 ## 查看结果
 
-- [1–6周年至今：剧情评分依据与VS歌曲分布](research/timeline/README.md)复评全部120组关系，提供840条历史评分、逐组日文出处及歌曲分布。
+- [1–6周年至今：剧情评分依据与VS歌曲分布](research/timeline/README.md)复评全部120组关系，提供960条历史评分、逐组日文出处及歌曲分布。
 - [五团歌曲与虚拟歌手占比](research/music/index.html)可切换团队、书下曲范围和占比口径，点歌手查看曲目。详见[统计口径与数据](research/music/README.md)。
 - [现场演出研究](research/concerts/README.md)比较 COLORFUL LIVE 与 SEKAI SYMPHONY 的虚拟歌手参与，附逐曲、逐段署名出处。 [交互图表](https://hachimiku39.github.io/PJSK-Virtual-Singer-OC-Relationship-Research/#view=concerts)
 - [11月28日剧情增量复评](research/all-characters/november-28-update.md)列出改分与日文行号。
-- [最新重新深入排序与1:1综合：120组细分、三套完整顺位](research/all-characters/refined-ranking.md)
+- [历史深评排序与1:1综合：120组细分、三套完整顺位](research/all-characters/refined-ranking.md)
 - [原整数档核验附录：20角色、120组、逐维理由与正文定位](research/all-characters/README.md)
 - [交互雷达图、角色对照与热力矩阵](research/all-characters/dashboard.html)：下载后用浏览器打开HTML，切换角色/指标，点击VS圆点或矩阵数字查看分档与来源，支持导出CSV；配色采用角色代表色、线型区分成长、情感与综合，单页离线运行，无外部依赖。GitHub文件页通常显示源码。
 - [同分深入评价：历史粗档50份比较记录，原47个同分组合全部有结论](research/all-characters/tie-review.md)
@@ -27,7 +29,11 @@
 
 图表的数据截止与日文转录固定版本一致；不同SEKAI形象及现实歌声作品按基础VS汇总，具体因果保留媒介说明。接受礼物、共同出场和姓名共现不会自动变成OC主动投入或个人成长功劳。
 
-## 分数是什么
+## 当前评分与历史量表
+
+当前采用全文复评量表，12 月依据新增剧情补充判读。成长和情感各有 7 对同分，综合无并列。同分依据见[八期报告](research/timeline/README.md)。下列整数档、细分无同分校验和旧候选说明用于历史版本。
+
+## 历史量表说明
 
 成长方向是VS对OC，向量[K,C,S,T,B]，按K→S→C→T→B优先比较；显示指数只用于阅读。情感方向是OC对VS，分别看表达、信任/袒露、主动投入、关系定位。综合原平均=(相对细分成长+相对细分情感)/2，严格1:1；综合相对分再按每角色最高原平均归一100；不作为恋爱、人气或真实内心百分比。相对分按同角色同指标六位VS最高原始值归一到100，不同角色的100不能直接比较绝对深度。旧粗档中的宁宁、类成长因果优先序与展示指数不同；旧K→S→C→T→B顺序保留在附录，当前名次按细分指数。每项解释与限制均在全角色报告。
 
@@ -47,7 +53,7 @@
 
 ```sh
 python3 research/all-characters/recompute_all.py
-python3 research/all-characters/build_dashboard.py
+python3 research/timeline/apply_december.py
 python3 research/miku-centrality/audit_mirai.py
 ```
 

@@ -1,0 +1,182 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PJSK · 全角色关系研究</title><style>
+:root{color-scheme:light;--ink:#193b45;--muted:#52707a;--line:#d4e2e5;--bg:#f3f7f7;--growth:#087f8c;--emotion:#bd4d51}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,"PingFang SC",sans-serif}main{max-width:1320px;margin:auto;padding:30px 28px}h1{font-size:30px;letter-spacing:.01em;margin:8px 0}h2{font-size:21px;margin:0 0 12px}h3{font-size:17px;margin:16px 0 8px}p{margin:8px 0}.eyebrow{letter-spacing:.12em;font-size:12px;color:var(--growth);font-weight:700}.subtle{color:var(--muted)}.notice{border-left:3px solid var(--growth);padding:8px 14px;background:#e8f1f1;margin:16px 0}.controls{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}.controls label{display:flex;flex-direction:column;gap:5px;min-width:160px}select,button{font:inherit;color:inherit}select{border:1px solid #adc6ce;border-radius:7px;background:white;padding:8px 30px 8px 10px;max-width:100%}button{cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:7px 12px;background:white}button:hover{background:#e5f0f1}button:focus-visible,select:focus-visible,a:focus-visible,[role=button]:focus-visible{outline:3px solid #f2a53b;outline-offset:3px}a{color:#056c80;overflow-wrap:anywhere}.layout{display:grid;grid-template-columns:minmax(400px,1.03fr) minmax(380px,1fr);gap:22px}.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:22px;min-width:0}.chart{width:100%;max-width:600px;display:block;margin:auto}.chart text{fill:var(--ink);font:13px system-ui}.chart .ring{fill:none;stroke:#dce6e8}.chart .axis{stroke:#e0e9eb}.chart .node{cursor:pointer}.chart .node:hover circle,.chart .node:focus circle{stroke-width:4}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-bottom:8px}.key{width:20px;display:inline-block;height:3px;vertical-align:middle;margin-right:5px}.dash{background:repeating-linear-gradient(to right,currentColor 0 5px,transparent 5px 8px)}.score{font-size:28px;font-weight:650;font-variant-numeric:tabular-nums}.stats{display:flex;gap:30px;flex-wrap:wrap}.stats p{font-size:12px;color:var(--muted)}.stats strong{color:var(--ink)}.dimtabs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}.dimtabs button{font-size:13px}.dimtabs button[aria-pressed=true]{background:var(--ink);color:white}.reason{padding:14px;background:#f1f6f6;border-radius:7px;min-height:120px}.sources{font-size:13px;padding-left:20px;max-height:300px;overflow:auto}.sources li{margin-bottom:10px}.range{display:block;color:var(--muted);font-size:12px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;margin:12px 0;font-variant-numeric:tabular-nums}th,td{padding:8px;text-align:left;border-bottom:1px solid var(--line)}th{font-size:12px;color:var(--muted);font-weight:600}td{font-size:13px}td.num{text-align:right}.rowbutton{padding:2px 5px;white-space:nowrap}.heat th{white-space:nowrap}.heat button{width:100%;min-width:65px;border:0;padding:10px 5px;font-variant-numeric:tabular-nums}.unknown{background:#edf0f1!important;color:#62717a!important}.footer{font-size:13px;color:var(--muted);margin-top:20px}.wide{margin-top:22px}.badge{display:inline-block;font-size:12px;padding:3px 8px;border-radius:5px;background:#e3efef;margin:4px 4px 4px 0}details{margin-top:15px}summary{cursor:pointer}#detail{scroll-margin-top:16px}#heatmap{max-height:700px;overflow:auto}.summary-table{margin-top:12px}.selected td{background:#eaf3f4}@media(max-width:900px){main{padding:20px 14px}.layout{grid-template-columns:1fr}.panel{padding:16px}}@media(prefers-reduced-motion:no-preference){.chart circle{transition:stroke-width .15s}}@media print{.controls,button.download{display:none}.layout{display:block}.panel{break-inside:avoid}.sources{max-height:none}.heat{font-size:10px}}
+ 
+.digest{margin:0 0 18px;border:1px solid #c5dfdc;border-radius:16px;background:linear-gradient(110deg,#f1faf8,#f8fbfc);padding:16px 18px;color:#173e46}
+.digest-title{display:flex;align-items:center;flex-wrap:wrap;gap:3px 14px;margin-bottom:10px}
+.digest-title strong{font-size:16px;color:#075f58}.digest-title span{font-size:13px;color:#44616b}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.digest button{border:1px solid #d2e4e3;background:white;border-radius:10px;min-height:44px;height:auto;width:100%;padding:10px 13px;text-align:left;display:grid;gap:3px;white-space:normal;color:#193b45;font:inherit;line-height:1.45;cursor:pointer;box-shadow:0 1px 2px #16475508}
+.digest button:hover,.digest button:focus-visible{border-color:#168675;background:#fafffe;box-shadow:0 0 0 2px #15776b22}
+.digest b{display:flex;gap:7px;align-items:center;font-size:14px}.digest b:before{content:"";width:9px;height:9px;border:1px solid #163b4530;border-radius:50%;background:var(--pair)}
+.digest b:after{content:"↗";margin-left:auto;color:#537d7b;font-size:14px}
+.digest small{color:#49636e;font-size:13px;line-height:1.6}
+.digest details{border:0;border-radius:0;background:transparent;padding:0;margin:11px 0 0}.digest summary{font-size:14px;font-weight:650;color:#0a635e;cursor:pointer}
+.digest .change-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(234px,100%),1fr));gap:8px}
+.change-grid button{padding:8px 12px}.digest p{font-size:13px;color:#42616a;margin:12px 0 6px}
+#delta-note{font-size:14px;line-height:1.65;margin:12px 0;padding:10px 13px;border-left:3px solid #199985;background:#f1f9f7;border-radius:0 8px 8px 0;color:#21494b}
+#delta-note p{margin:4px 0}#delta-note strong{color:#086960}#delta-note small{font-size:13px}
+#delta-note:empty{display:none}#delta-note summary{cursor:pointer}#delta-note ul{margin:6px 0;padding-left:18px}#delta-note .range{display:block;color:#506177;font-size:12px}
+#detail{scroll-margin-top:84px}.digest [hidden]{display:none}
+@media(max-width:740px){.digest{padding:12px}.picks{grid-template-columns:1fr;gap:6px}.digest button{padding:8px 11px}.digest-title{gap:2px 8px}.digest-title strong{width:100%}}
+</style></head><body><p style="padding:10px;text-align:center"><a href="../timeline/december-24.md">12 月复评与出处</a> · <a href="../community/README.md">社区候选配对（历史资料）</a> · <a href="../timeline/index.html">周年趋势</a></p><main><header><div class="eyebrow">PROJECT SEKAI / 日文剧情关系研究</div><h1>20名角色，120段关系</h1><p class="subtle" id="track-title"></p><div class="notice" id="review-scope"></div></header>
+<div class="digest" id="changes">
+<div class="digest-title"><strong>本期更新 · 12 月 24 日</strong><span>14 组调整分档，17 组补充证据</span></div>
+<div id="highlights" class="picks"></div>
+<details id="all-changes"><summary>查看全部 31 组剧情与分数变化</summary>
+<p>按原指数判断是否改分。相对分也会随同一角色其他歌手的得分变化。杏对铃和流歌的综合分仅差约 0.04，名次很接近。</p>
+<div id="review-grid" class="change-grid"></div></details></div>
+<div class="controls"><label>原创角色<select id="oc"></select></label><label>评分量尺<select id="scale"><option value="full">最新剧情 · 12 月 24 日</option><option value="fine">历史深评细分 · 三套最高100</option><option value="relative">历史粗档 · 相对100</option><option value="raw">历史粗档 · 未归一，仅复核</option></select></label><label>雷达显示<select id="mode"><option value="combined">综合相对分 · 最高100</option><option value="both">成长＋情感</option><option value="growth">成长作用</option><option value="emotion">情感表现</option></select></label><label>对照角色（相对分只比较轮廓）<select id="compare"><option value="">不对照</option></select></label><label>直接查看VS<select id="vs"></select></label></div>
+<div class="layout"><section class="panel"><h2 id="profile"></h2><div class="legend" id="legend"></div><svg class="chart" id="radar" viewBox="0 0 500 440" role="img" aria-label="六位虚拟歌手的成长与情感雷达图"></svg><p class="subtle" style="font-size:13px">六条轴分别为六位VS，范围0–100。实线圆点为成长，虚线方点为情感，点线方点为综合；颜色对应原创角色。圆点可点击或键盘选取。情感待查处断线，灰色“？”只标记缺失，不代表零分。</p><div class="tablewrap summary-table"><table><thead><tr><th>VS</th><th>成长顺位</th><th>情感顺位</th><th>综合顺位</th><th id="ghead">相对成长</th><th id="ehead">相对情感</th><th>综合原平均</th><th>综合相对分</th></tr></thead><tbody id="six"></tbody></table></div></section>
+<section class="panel" id="detail" aria-live="polite"><h2 id="pairtitle"></h2><div id="status"></div><div class="stats"><div><p><span id="gcaption">相对成长指数</span></p><strong class="score" id="gi"></strong></div><div><p><span id="ecaption">相对情感指数（OC → VS）</span></p><strong class="score" id="ei"></strong></div><div><p id="ccaption">综合相对分 · 最高100</p><strong class="score" id="ci"></strong></div></div><p class="subtle" id="rawindices"></p><p class="subtle" id="bounds"></p><div class="notice" id="finebasis"></div><div id="delta-note"></div><div class="dimtabs" id="dims" aria-label="选择分档维度"></div><div class="reason"><strong id="dimtitle"></strong><p id="reason"></p></div><h3>该维度正文来源</h3><p class="subtle" id="scopehint" style="font-size:12px"></p><ol class="sources" id="sources"></ol><details><summary id="tie-heading">历史粗档并列比较（新细分顺序见评分）</summary><div id="tiereviews"></div></details><details><summary id="line-heading">独立强线与归因限制</summary><p id="stronglines"></p><ul id="rejects"></ul></details></section></div>
+<section class="panel wide"><h2>全角色矩阵 · 点击数字查看证据</h2><div class="controls"><label>矩阵指标<select id="heatmode"><option value="combined">综合相对分 · 最高100</option><option value="growth">成长指数</option><option value="emotion">情感指数</option></select></label><label>组合筛选<select id="unit"><option value="">全部组合</option></select></label><button class="download" id="export" type="button">导出分档CSV</button></div><div class="tablewrap" id="heatmap"></div></section>
+<section class="panel wide"><h2>评分边界与来源</h2><p>成长向量[K,C,S,T,B]，优先序为K→S→C→T→B；展示指数50K/4＋15C/10＋20S/4＋10T/3＋5B/4。n只数已核K2以上独立问题，同一问题的回忆与感谢合并；n为0/1/2/3/4+时C为0/4/7/9/10。情感四维各0–4，合计/16×100，最新剧情沿用全文复评细档：K、S及情感四维在原整数档内按实际内容分为0/0.25/0.50/0.75子档，4仍封顶；C/T/B按原规则计数。各组细分理由列于详情，完整编码见最新报告。综合原平均=(相对细分成长+相对细分情感)/2，严格1:1；综合相对分=100×原平均/同角色六VS最高原平均。三套各自最高100，原平均单列用于复算；用未舍入值计算后才显示两位小数。综合相对分不能直接当作两个单项的平均，正比例归一不改变两项权重或排序。每个同分组合都须完成剧情比较；修订后的新同分再次评价。无法可靠区分的关系保留并列并说明证据边界。</p><p>相对分＝100×本组原始指数÷同角色、同指标六位VS的最高原始指数。三套各自最高者100；原始粗档、细分原指数均保留。历史深评细分的成长、情感、综合三套在各角色内部均无同分。全文复评采用逐维正文证据，可信的并列保留对读理由。细分为研究估计，接近顺序注明暂定，唯一模型顺序不等于剧情有确定的微小强弱差距。归一后的100仅为组内基准，不是量尺满档，不能跨角色比较绝对强度。成长因果优先序仍单列，可能与展示指数最高者不同。历史档的待查或全零量尺留空。全文档的全零量尺显示已核证据下界0。</p><p>任何情感维度待查时，正式指数留空。可能范围只把未知档允许0–4代入，不是统计置信区间。定位与成长作用不能互相替代；收到礼物不等于自己主动投入。群体实际参与须具名或确认范围，不能因同场给六人均分。</p><p>各SEKAI形象和现实歌声作品按基础VS汇总，解释保留媒介与形象区别。剧情来自第三方日文转录的固定快照。12 月按变动篇章增量复核，旧证据保留各自的版本链接。历史档保留连续窗和选读行，全文档标记逐段抽取后用于该维度判读的正文行号。编码暂为首轮研究判断，尚无第二编码者一致性验证。</p><p><a href="refined-ranking.md">历史深评排序与综合报告</a> · <a href="README.md">历史粗档逐维报告</a> · <a href="tie-review.md">同分深入评价记录</a> · <a href="../balance/README.md">PJSK、魔法未来与“端水”</a> · <a href="assessments.json">含旧候选与哈希的数据</a></p><p>配色采用PJSK各角色代表色，依据<a href="character-colors.json">萌娘百科镜像条目色值与来源表</a>；不混用团体色或音源本体印象色。浅色带深色描边，文本保留高对比度。</p><p class="footer">第三方剧情快照：<code id="commit"></code>。单页内嵌数据，无外部图表依赖；来源链接联网打开固定版本。</p></section></main>
+<script id="research-data" type="application/json">__RADAR_DATA__</script>
+<script>
+'use strict';const D=JSON.parse(document.getElementById('research-data').textContent),$=id=>document.getElementById(id),R=D.records,V=['Miku','Rin','Len','Luka','MEIKO','KAITO'],names=V.map(k=>R.find(r=>r.vs_key===k).vs),OCs=Array.from(new Set(R.map(r=>r.oc))),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),fmt=n=>n===null?'待查':n.toFixed(2),grow=r=>r.growth.vector,value=(r,k)=>k==='combined'?compositeValue(r):isDetailed()?detailed(r)[k+'_index']:$('scale').value==='raw'?r[k].index:r[k].relative_index,color=(r)=>D.palette.entries[r.pair_id.split('_')[0]].hex;let selected=R[0].pair_id,dimension=0;
+function lex(r){const[K,C,S,T,B]=grow(r);return[K,S,C,T,B]}function cmp(a,b){let x=lex(a),y=lex(b);for(let i=0;i<5;i++)if(x[i]!==y[i])return y[i]-x[i];return 0}
+function option(v,l){return `<option value="${esc(v)}">${esc(l)}</option>`} $('oc').innerHTML=OCs.map(oc=>option(oc,oc)).join('');$('compare').innerHTML+=OCs.map(oc=>option(oc,oc)).join('');$('vs').innerHTML=V.map((k,i)=>option(k,names[i])).join('');$('unit').innerHTML+=Array.from(new Set(R.map(r=>r.unit))).map(u=>option(u,u)).join('');$('commit').textContent=D.source_commit;
+const initial=new URLSearchParams(location.hash.slice(1));if(initial.has('oc')){const found=R.find(r=>r.pair_id.startsWith(initial.get('oc')+'_'));if(found)$('oc').value=found.oc}if(V.includes(initial.get('vs')))$('vs').value=initial.get('vs');if(['combined','both','growth','emotion'].includes(initial.get('mode')))$('mode').value=initial.get('mode');if(['full','fine','relative','raw'].includes(initial.get('scale')))$('scale').value=initial.get('scale');
+function mean(r){const g=value(r,'growth'),e=value(r,'emotion');return g===null||e===null?null:(g+e)/2}function compositeValue(r){if(isDetailed())return detailed(r).combined_index;const m=mean(r);if($('scale').value==='raw')return m;const values=R.filter(x=>x.oc===r.oc).map(mean);if(values.length!==6||values.some(x=>x===null))return null;const den=Math.max(...values);return den===0?null:100*(m/den)}
+function getRows(oc){return V.map(k=>R.find(r=>r.oc===oc&&r.vs_key===k))}function point(i,val){const a=-Math.PI/2+i*Math.PI/3;return[250+140*val/100*Math.cos(a),210+140*val/100*Math.sin(a)]}const pts=xs=>xs.map(p=>p.join(',')).join(' ');
+function drawRadar(rows){let h='<title>'+esc(rows[0].oc)+'的VS关系雷达</title><desc>当前'+(isFull()?'最新剧情截点，综合由1:1原平均归一':isDetailed()?'深评细分、三套最高100，综合由1:1原平均归一':$('scale').value==='raw'?'历史原始粗档':'历史粗档角色内最高100')+'。实线圆点成长，虚线方点情感；颜色对应角色。缺失值断线。</desc>';for(const n of [25,50,75,100]){h+=`<polygon class="ring" points="${pts(V.map((_,i)=>point(i,n)))}"/><text x="230" text-anchor="end" y="${210-140*n/100+13}" style="fill:#6d8790;font-size:11px">${n}</text>`}V.forEach((k,i)=>{const p=point(i,100),l=point(i,123),vc=D.palette.entries[k].hex;h+=`<line class="axis" x1="250" y1="210" x2="${p[0]}" y2="${p[1]}"/><circle cx="${p[0]}" cy="${p[1]}" r="7" fill="${vc}" stroke="#40566a" stroke-width="1"/><text x="${l[0]}" y="${l[1]+5}" text-anchor="middle">${esc(names[i])}</text>`});
+const groups=[{rows,label:rows[0].oc,compare:false}];if($('compare').value&&$('compare').value!==rows[0].oc)groups.push({rows:getRows($('compare').value),label:$('compare').value,compare:true});const kinds=$('mode').value==='both'?['growth','emotion']:[$('mode').value];let legends=[];
+for(const group of groups)for(const kind of kinds){const c=color(group.rows[0]),values=group.rows.map(r=>value(r,kind)),all=values.every(v=>v!==null),dashed=kind!=='growth',dash=kind==='combined'?'stroke-dasharray="3 4"':dashed?'stroke-dasharray="7 5"':'';legends.push(`<span><i class="key ${dashed?'dash':''}" style="color:${c};border:1px solid #40566a;height:5px;${dashed?'':`background:${c}`}"></i>${esc(group.label)} · ${kind==='growth'?'成长（实线圆点）':kind==='emotion'?'情感（虚线方点）':'综合最高100（点线方点）'}</span>`);
+if(all&&kind==='growth'&&!group.compare)h+=`<polygon points="${pts(values.map((v,i)=>point(i,v)))}" fill="${c}" fill-opacity=".08" stroke="none"/>`;for(let i=0;i<6;i++){const next=(i+1)%6;if(values[i]!==null&&values[next]!==null){let a=point(i,values[i]),b=point(next,values[next]);h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#40566a" stroke-opacity=".65" stroke-width="${group.compare?3.7:5}" ${dash}/><line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${c}" stroke-width="${group.compare?2:3.2}" ${dash}/>`}if(values[i]===null){const p=point(i,110);h+=`<text x="${p[0]}" y="${p[1]+4}" text-anchor="middle" style="fill:#788a91">?</text>`;continue}const p=point(i,values[i]),q=group.compare?4:5;h+=`<g class="node" tabindex="0" role="button" data-pair="${group.rows[i].pair_id}" aria-label="${esc(group.label+' 与 '+names[i]+' '+(kind==='growth'?'成长':kind==='emotion'?'情感':'综合')+' '+fmt(values[i])+'，查看来源')}"><title>${esc(group.label+' / '+names[i]+': '+fmt(values[i])+'；'+(kind==='combined'?'归一前平均 ':'原指数 ')+fmt(kind==='combined'?mean(group.rows[i]):isDetailed()?detailed(group.rows[i])[kind+'_index_raw']:group.rows[i][kind].index))}</title>${kind==='growth'?`<circle cx="${p[0]}" cy="${p[1]}" r="${q}" fill="${group.compare?'white':c}" stroke="#40566a" stroke-width="1.8"/>`:`<rect x="${p[0]-q}" y="${p[1]-q}" width="${q*2}" height="${q*2}" fill="${c}" stroke="#40566a" stroke-width="1.8"/>`}</g>`}}$('radar').innerHTML=h;$('legend').innerHTML=legends.join('');$('radar').querySelectorAll('[data-pair]').forEach(el=>{el.addEventListener('click',()=>showPair(el.dataset.pair));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showPair(el.dataset.pair)}})})}
+function refData(k){const r=D.refs[k],c=D.source_catalog[r.source_id];return{...c,...r,url:c.url+'#L'+r.start_line}}
+function showDimension(){if(isFull()){showFullDimension(R.find(r=>r.pair_id===selected));return}const row=R.find(r=>r.pair_id===selected),a=row.audit,isGrowth=dimension<5,i=isGrowth?dimension:dimension-5,fine=isDetailed(),codes=fine?(isGrowth?detailed(row).growth_vector:detailed(row).emotion_vector):(isGrowth?row.growth.vector:row.emotion.vector),notes=isGrowth?a.growth_notes:a.emotion_notes,ids=fine?row.refinement_judgment[isGrowth?'growth_refs':'emotion_refs']:(isGrowth?a.growth_dimension_refs:a.emotion_dimension_refs)[i],titles=['K · 因果深度','C · 独立强线','S · 本人归因','T · 剧情时期','B · 功能类别','情感 · 表达','情感 · 信任与袒露','情感 · 主动投入','情感 · 关系定位'];$('dimtitle').textContent=titles[dimension]+'：'+(codes[i]===null?'待查':codes[i]);$('reason').textContent=notes[i]+(fine?' 细分比较：'+row.refinement_judgment[isGrowth?'growth_comparison':'emotion_comparison']:'');$('scopehint').textContent=fine?'以下为该套细分的比较窗口集合，结合该维原理由阅读；不表示每个链接单独证明全部细档。':codes[i]===null?'这些窗口经过审阅，但尚不足以支持该维度分档。':'链接固定到日文转录版本；“选读行”保留实际显示过的行，不冒充整章精读。';$('sources').innerHTML=ids.map(k=>{const r=refData(k),runs=r.reviewed_line_runs.map(([s,e])=>s===e?s:s+'–'+e).join('、');return `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(k.split('_').slice(2).join('_')+' · '+r.path.split('/').pop())}</a><span class="range">${r.reading_scope==='selected_dialogue_windows'?'选读行 ':'L'}${esc(runs)} · ${esc(r.review_status)}</span></li>`}).join('');$('dims').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===dimension)))}
+function showPair(id){setTrack();$("delta-note").innerHTML="";selected=id;const r=R.find(r=>r.pair_id===id),a=r.audit;if(r.oc===$('oc').value)$('vs').value=r.vs_key;$('pairtitle').textContent=r.oc+' → '+r.vs;$('tiereviews').innerHTML=(r.tie_review_ids||[]).map(id=>{const t=D.tie_reviews.reviews.find(x=>x.id===id);return '<p><strong>'+esc(id+' · '+(t.input.metric==='growth'?'成长':'情感')+' · 原同分 '+t.input.raw_index.toFixed(2)+' · '+t.status)+'</strong><br>'+esc(t.comparison)+'<br><span class="subtle">'+esc(t.conclusion)+'</span></p>'}).join('')||'<p class="subtle">该关系当前未触发同分审查。</p>';$('status').innerHTML=`<span class="badge">${esc(a.status)}</span><span class="badge">原粗档来源置信度 ${esc(r.growth.confidence)} / 情感 ${esc(r.emotion.confidence)}</span>`;$('gi').textContent=fmt(value(r,'growth'));$('ei').textContent=fmt(value(r,'emotion'));$('ci').textContent=fmt(value(r,'combined'));$('ccaption').textContent=$('scale').value==='raw'?'历史原平均 · 未归一':'综合相对分 · 最高100';$('finebasis').textContent=isDetailed()?'成长第'+detailed(r).growth_rank+'、情感第'+detailed(r).emotion_rank+'、综合第'+detailed(r).combined_rank+'。'+detailed(r).order_caution:'历史粗档对照；最新完整顺序请切换深评细分。';$('gcaption').textContent=isDetailed()?'深评相对成长':$('scale').value==='raw'?'历史原始成长':'历史相对成长';$('ecaption').textContent=isDetailed()?'深评相对情感（OC → VS）':$('scale').value==='raw'?'历史原始情感':'历史相对情感';$('rawindices').textContent='原始成长 '+fmt(r.growth.index)+' / 原始情感 '+fmt(r.emotion.index)+'；深评未归一原指数 '+fmt(detailed(r).growth_index_raw)+' / '+fmt(detailed(r).emotion_index_raw)+'；综合归一前平均 '+fmt(mean(r))+(isDetailed()?'，基准 '+fmt(detailed(r).combined_denominator):'');$('bounds').textContent=r.emotion.index===null?'情感待查；数学可能范围 '+r.emotion.index_interval.map(fmt).join('–')+'（非置信区间）':'独立强线 n='+r.growth.n_strong_lines_reviewed+'；同分不代表相同故事。';const labels=['K','C','S','T','B','表达','信任','投入','定位'];$('dims').innerHTML=labels.map((label,i)=>`<button type="button" aria-pressed="${i===dimension}" data-dim="${i}">${label} ${[...(isDetailed()?detailed(r).growth_vector:r.growth.vector),...(isDetailed()?detailed(r).emotion_vector:r.emotion.vector)][i]??'待查'}</button>`).join('');$('dims').querySelectorAll('button').forEach(el=>el.addEventListener('click',()=>{dimension=Number(el.dataset.dim);showDimension()}));$('stronglines').textContent=a.independent_lines.length?a.independent_lines.join('；'):'已读窗口未确认K2以上独立改变，n=0并非全库不存在。';$('rejects').innerHTML=Object.entries(a.rejected).map(([k,v])=>`<li>${esc(k)}：${esc(v)}</li>`).join('');if(isFull())showFullPairContext(r);showDimension();$('six').querySelectorAll('tr').forEach(el=>el.classList.toggle('selected',el.dataset.pair===selected))}
+function refresh(){const rows=getRows($('oc').value);$('profile').innerHTML=`<span style="display:inline-block;width:12px;height:12px;border:1px solid #40566a;background:${color(rows[0])}"></span> ${esc(rows[0].oc+' · '+rows[0].unit)}`;$('ghead').textContent=$('scale').value==='raw'?'原始成长':'相对成长';$('ehead').textContent=$('scale').value==='raw'?'原始情感':'相对情感';drawRadar(rows);const sorted=[...rows].sort(cmp),unique=Array.from(new Set(sorted.map(r=>JSON.stringify(lex(r)))));const rank=(r,k)=>isDetailed()?detailed(r)[k+'_rank']:1+rows.filter(x=>value(x,k)>value(r,k)).length;$('six').innerHTML=[...rows].sort((a,b)=>value(b,'combined')-value(a,'combined')).map(r=>`<tr data-pair="${r.pair_id}"><td><button class="rowbutton" data-pair="${r.pair_id}">${esc(r.vs)}</button></td><td>${rank(r,'growth')}</td><td>${rank(r,'emotion')}</td><td>${rank(r,'combined')}</td><td class="num">${fmt(value(r,'growth'))}</td><td class="num">${fmt(value(r,'emotion'))}</td><td class="num">${fmt(mean(r))}</td><td class="num">${fmt(value(r,'combined'))}</td></tr>`).join('');$('six').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{$('vs').value=R.find(r=>r.pair_id===b.dataset.pair).vs_key;showPair(b.dataset.pair);saveState()}));showPair(rows.find(r=>r.vs_key===$('vs').value).pair_id);saveState()}
+function saveState(){const oc=R.find(r=>r.oc===$('oc').value).pair_id.split('_')[0];history.replaceState(null,'','#'+new URLSearchParams({oc,vs:$('vs').value,mode:$('mode').value,scale:$('scale').value}))}
+function blend(hex,t){const rgb=hex.slice(1).match(/../g).map(v=>parseInt(v,16));return '#'+rgb.map(v=>Math.round(255*(1-t)+v*t).toString(16).padStart(2,'0')).join('')}function ink(hex){const rgb=hex.slice(1).match(/../g).map(v=>parseInt(v,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]>.32?'#193b45':'#ffffff'}
+function heat(){const kind=$('heatmode').value,unit=$('unit').value;let h='<table class="heat"><thead><tr><th>原创角色</th>'+names.map((n,i)=>'<th><span style="display:inline-block;width:10px;height:10px;border:1px solid #40566a;background:'+D.palette.entries[V[i]].hex+'"></span> '+esc(n)+'</th>').join('')+'</tr></thead><tbody>';for(const oc of OCs){const rr=getRows(oc);if(unit&&rr[0].unit!==unit)continue;h+='<tr><th><span style="border-left:5px solid '+color(rr[0])+';padding-left:7px">'+esc(oc)+'</span></th>'+rr.map(r=>{const n=value(r,kind),bg=n===null?'#edf0f1':blend(color(r),.12+.66*n/100);return `<td><button data-pair="${r.pair_id}" class="${n===null?'unknown':''}" style="background:${bg};color:${ink(bg)}" aria-label="${esc(r.oc+' 与 '+r.vs+' '+(kind==='growth'?'成长':kind==='emotion'?'情感':'综合')+' '+fmt(n)+'，查看证据')}">${fmt(n)}</button></td>`}).join('')+'</tr>'}h+='</tbody></table>';$('heatmap').innerHTML=h;$('heatmap').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const r=R.find(r=>r.pair_id===b.dataset.pair);$('oc').value=r.oc;$('vs').value=r.vs_key;refresh();$('detail').scrollIntoView({block:'start',behavior:'instant'})}))}
+for(const id of ['oc','mode','compare','vs'])$(id).addEventListener('change',refresh);$('scale').addEventListener('change',()=>{refresh();heat()});for(const id of ['heatmode','unit'])$(id).addEventListener('change',heat);
+$('export').addEventListener('click',()=>{const lines=[['关系ID','角色','VS','K','C','S','T','B','独立强线n','成长I','表达','信任','投入','定位','情感I','相对成长','相对情感','核验状态','同分深评编号','深评相对成长','深评相对情感','综合相对分最高100','综合原平均1:1','综合归一基准','深评成长顺位','深评情感顺位','综合顺位','细K','细S','细表达','细袒露','细投入','细定位','成长细分依据','情感细分依据','成长来源编号','情感来源编号',...fullExportHeaders],...R.map(r=>[r.pair_id,r.oc,r.vs,...r.growth.vector,r.growth.n_strong_lines_reviewed,r.growth.index,...r.emotion.vector,r.emotion.index,r.growth.relative_index,r.emotion.relative_index,r.audit.status,(r.tie_review_ids||[]).join('、'),r.refined.growth_index,r.refined.emotion_index,r.refined.combined_index,r.refined.combined_index_raw,r.refined.combined_denominator,r.refined.growth_rank,r.refined.emotion_rank,r.refined.combined_rank,r.refined.growth_vector[0],r.refined.growth_vector[2],...r.refined.emotion_vector,r.refinement_judgment.growth_comparison,r.refinement_judgment.emotion_comparison,r.refinement_judgment.growth_refs.join('、'),r.refinement_judgment.emotion_refs.join('、'),...fullExportValues(r)])].map(line=>line.map(v=>'"'+csvText(v).replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff'+lines],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download='PJSK-120组核验分档-'+D.exhaustive.as_of+'.csv';a.click();URL.revokeObjectURL(url)});
+function isFull() {
+  return $('scale').value === 'full';
+}
+function isDetailed() {
+  return isFull() || $('scale').value === 'fine';
+}
+function detailed(row) {
+  return isFull() ? row.full.refined : row.refined;
+}
+function setTrack() {
+  const full = isFull();
+  $('changes').hidden=!full;
+  $('track-title').textContent = full
+    ? '剧情评分截至 ' + D.exhaustive.as_of
+    : '成长作用与情感表现分别展示 · 历史档截至 ' + D.as_of;
+  $('review-scope').textContent = full
+    ? '在 11 月 28 日全文复评的 ' + D.exhaustive.coverage.sources_total.toLocaleString('zh-CN') + ' 篇基础上补入新剧情。相对分以同一角色的最高分为 100，跨期变化请对照原指数。'
+    : '历史档保留原核验分档、证据窗口与相对分。同一角色内部以最高值100为基准，跨角色比较原指数。';
+  $('tie-heading').textContent = full ? '本期同分对读' : '历史粗档并列比较（新细分顺序见评分）';
+  $('line-heading').textContent = full ? '成长线及归因' : '独立强线与归因限制';
+  $('commit').textContent = full ? D.exhaustive.source_commit : D.source_commit;
+}
+function fullReference(id, includeDate = true) {
+  const item = D.exhaustive.refs[id];
+  const dateLink = includeDate && item.date_url && /^https:\/\//i.test(item.date_url)
+    ? '<a href="' + esc(item.date_url) + '" target="_blank" rel="noopener">公开日依据</a>' : '';
+  const canonical = includeDate && item.canonical_story_url && /^https:\/\//i.test(item.canonical_story_url)
+    ? '<a href="' + esc(item.canonical_story_url) + '" target="_blank" rel="noopener">同文的已日期版本</a>' : '';
+  return '<a href="' + esc(item.url) + '" target="_blank" rel="noopener">' + esc(item.title) + '</a>'
+    + '<span class="range">' + esc(item.date || '公开日待核') + ' · ' + esc(item.basis || '日期依据待核')
+    + (dateLink ? ' · ' + dateLink : '') + (canonical ? ' · ' + canonical : '') + '</span>';
+}
+function showFullDimension(row) {
+  const labels = ['K · 因果深度', 'C · 独立强线', 'S · 本人归因', 'T · 剧情时期', 'B · 功能类别',
+    '情感 · 表达', '情感 · 信任与袒露', '情感 · 主动投入', '情感 · 关系定位'];
+  const scores = [...row.full.refined.growth_vector, ...row.full.refined.emotion_vector];
+  const sources = row.full.refs_by_dimension[dimension];
+  $('dimtitle').textContent = labels[dimension] + '：' + scores[dimension];
+  $('reason').textContent = row.full.rationale;
+  $('scopehint').textContent = sources.length
+    ? '上方为该组总评。下列为所选维度使用的日文正文，保留各期快照及原文件行号。'
+    : '本截点已审证据未给该维度授分。';
+  $('sources').innerHTML = sources.map(id => '<li>' + fullReference(id) + '</li>').join('');
+  $('dims').querySelectorAll('button').forEach((button, i) => button.setAttribute('aria-pressed', String(i === dimension)));
+}
+function showFullPairContext(row) {
+  const full = row.full, score = full.refined;
+  const prev=full.previous, now=[...score.growth_vector,...score.emotion_vector];
+  const oldRank=prev.combined_relative_rank;
+  const change=full.changed_dimensions.map(i=>fullExportDimensions[i]+' '+prev.grades[i]+' → '+now[i]).join('　');
+  const comparison='综合 '+fmt(prev.combined_relative)+' → '+fmt(score.combined_index)
+    +' · 第 '+oldRank+(oldRank!==score.combined_rank?' 名 → 第 '+score.combined_rank:'')+' 名';
+  const raw='成长原指数 '+fmt(prev.growth)+' → '+fmt(score.growth_index_raw)+'　情感原指数 '+fmt(prev.emotion)+' → '+fmt(score.emotion_index_raw);
+  const indirect=score.combined_index<prev.combined_relative-1e-8 ? '同一角色的最高分提高，归一后的综合分随之下降。'
+    : oldRank!==score.combined_rank&&!change ? '本组原指数未变，其他歌手的分数改变了顺位。' : '';
+  const links=full.new_refs.map(id=>'<li>'+fullReference(id)+'</li>').join('');
+  if (links || indirect) $('delta-note').innerHTML='<strong>11 月 28 日 → 12 月 24 日</strong><p>'+esc(comparison)+'</p><small>'+esc(raw).replace('　','<br>')+'</small>'
+    +(change?'<p>'+esc(change)+'</p>':'')+(indirect?'<p>'+esc(indirect)+'</p>':'')
+    +(links?'<details><summary>本期日文出处 · '+full.new_refs.length+' 处</summary><ul>'+links+'</ul></details>':'');
+
+  $('status').innerHTML = '<span class="badge">' + esc(full.status) + '</span><span class="badge">'
+    + esc(D.exhaustive.as_of) + '</span>';
+  $('gcaption').textContent = '本期 · 相对成长';
+  $('ecaption').textContent = '本期 · 相对情感（OC → VS）';
+  $('finebasis').textContent = '成长第' + score.growth_rank + '、情感第' + score.emotion_rank
+    + '、综合第' + score.combined_rank + '。以该截点可核验的剧情证据取档。';
+  $('rawindices').textContent = '本期原指数 ' + fmt(score.growth_index_raw) + ' / ' + fmt(score.emotion_index_raw)
+    + '；原指数1:1均值 ' + fmt(score.raw_pair_mean) + '；综合归一前平均 ' + fmt(score.combined_index_raw)
+    + '，基准 ' + fmt(score.combined_denominator);
+  $('bounds').textContent = full.date_unresolved.length
+    ? full.date_unresolved.length + ' 条待核公开日的证据见下方归因栏目。'
+    : '零分表示截至本期未找到足以授分的证据。';
+  $('stronglines').textContent = '成长独立线记档 C=' + score.growth_vector[1] + '。' + full.rationale;
+  $('rejects').innerHTML = full.date_unresolved.map(id => '<li>' + fullReference(id, false) + '</li>').join('');
+  $('tiereviews').innerHTML = D.exhaustive.ties.filter(tie => tie.pairs.includes(row.pair_id)).map(tie => {
+    const other = R.find(r => r.pair_id === tie.pairs.find(id => id !== row.pair_id));
+    const metric = {growth: '成长', emotion: '情感', combined_relative: '综合'}[tie.metric];
+    const citations = Object.values(tie.refs_by_pair ?? {}).flat()
+      .map(id => '<li>' + fullReference(id) + '</li>').join('');
+    return '<p><strong>' + esc(metric + ' · 与 ' + other.vs + ' 并列') + '</strong><br>'
+      + esc(tie.rationale) + '</p>' + (citations ? '<ul>' + citations + '</ul>' : '');
+  }).join('') || '<p class="subtle">该关系在当前截点无同分对读记录。</p>';
+}
+
+const fullExportDimensions = ['K', 'C', 'S', 'T', 'B', '表达', '信任', '投入', '定位'];
+const fullExportHeaders = [
+  '本期截止日', ...fullExportDimensions.map(key => '全文档' + key),
+  '全文成长原指数', '全文情感原指数', '全文原指数均值1:1', '全文相对成长', '全文相对情感',
+  '全文综合原平均1:1', '全文综合归一基准', '全文综合相对分', '全文成长顺位', '全文情感顺位', '全文综合顺位',
+  '本期判读依据','上期综合相对分','上期综合顺位','本期证据状态', ...fullExportDimensions.map(key => '全文来源·' + key),
+];
+function fullExportValues(row) {
+  const score = row.full.refined;
+  return [
+    D.exhaustive.as_of, ...score.growth_vector, ...score.emotion_vector,
+    score.growth_index_raw, score.emotion_index_raw, score.raw_pair_mean, score.growth_index, score.emotion_index,
+    score.combined_index_raw, score.combined_denominator, score.combined_index, score.growth_rank,
+    score.emotion_rank, score.combined_rank, row.full.rationale, row.full.previous.combined_relative, row.full.previous.combined_relative_rank, row.full.status,
+    ...row.full.refs_by_dimension.map(group => group.map(id => D.exhaustive.refs[id].url).join('、')),
+  ];
+}
+function csvText(value) {
+  const text = String(value ?? '待查');
+  return typeof value === 'string' && /^\s*[=+\-@]/.test(text) ? "'" + text : text;
+}
+
+function renderUpdates(){
+  const picks=[['OC12_Rin','冬弥承认自己仍挂念对手','综合 69.05 → 77.58'],
+    ['OC16_KAITO','从正视不安到接下 W 公演','成长原指数 82.92 → 89.79'],
+    ['OC05_Len','从手工花插到周年聚会','综合第 4 名 → 第 3 名']];
+  const button=(r,note,delta)=>'<button type="button" data-open="'+r.pair_id+'" style="--pair:'+color(r)+'"><b>'+esc(r.oc+' × '+r.vs)+'</b>'+
+    (note?'<span>'+esc(note)+'</span>':'')+'<small>'+esc(delta)+'</small></button>';
+  $('highlights').innerHTML=picks.map(([id,note,delta])=>button(R.find(r=>r.pair_id===id),note,delta)).join('');
+  const reviews=R.filter(r=>r.full.new_refs.length).sort((a,b)=>Number(!!b.full.changed_dimensions.length)-Number(!!a.full.changed_dimensions.length));
+  $('review-grid').innerHTML=reviews.map(r=>button(r,'',r.full.changed_dimensions.length?
+    '综合 '+fmt(r.full.previous.combined_relative)+' → '+fmt(r.full.refined.combined_index):'补充证据 · 分档不变')).join('');
+  for(const box of ['highlights','review-grid']) $(box).querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{
+    const r=R.find(r=>r.pair_id===btn.dataset.open);
+    $('oc').value=r.oc;$('vs').value=r.vs_key;$('scale').value='full';$('compare').value='';
+    dimension=r.full.changed_dimensions[0]??r.full.refs_by_dimension.findIndex(list=>list.some(id=>r.full.new_refs.includes(id)));
+    if(r.pair_id==='OC12_Rin') dimension=6;
+    if(dimension<0) dimension=0;
+    $('all-changes').open=false;
+    refresh();heat();$('detail').scrollIntoView({block:'start'});
+  }));
+}
+renderUpdates();
+refresh();heat();
+</script></body></html>

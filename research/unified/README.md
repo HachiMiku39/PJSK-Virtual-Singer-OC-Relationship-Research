@@ -5,6 +5,7 @@
 ## 从仓库构建
 
 ```sh
+python3 research/timeline/apply_december.py
 python3 research/unified/build.py --out /tmp/pjsk-pages --source-ref "$(git rev-parse HEAD)"
 node research/unified/verify-unified.mjs /tmp/pjsk-pages research
 ```

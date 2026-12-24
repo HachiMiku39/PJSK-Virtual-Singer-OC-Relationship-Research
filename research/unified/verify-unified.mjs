@@ -176,6 +176,19 @@ async function checkRadar(module, json) {
     }
   }
   assert.equal(new URLSearchParams(location.hash.slice(1)).get('scale'), 'raw');
+  nodes.scale.value = 'full';
+  nodes.scale.fire('change');
+  assert.equal(nodes.highlights.querySelectorAll('button').length, 3);
+  assert.equal(nodes['review-grid'].querySelectorAll('button').length, 31);
+  for(const button of nodes['review-grid'].querySelectorAll('button')){
+    button.click();
+    const row = data.records.find(r=>r.pair_id===button.dataset.open);
+    assert.equal(nodes.pairtitle.textContent,row.oc+' → '+row.vs);
+    assert(nodes['delta-note'].innerHTML.includes(row.full.previous.combined_relative.toFixed(2)));
+    for(const id of row.full.new_refs)assert(nodes['delta-note'].innerHTML.includes(escape(data.exhaustive.refs[id].url)));
+  }
+  nodes.highlights.querySelectorAll('button')[0].click();
+  assert(nodes.dimtitle.textContent.includes('信任'));
   const marker = nodes.radar.querySelector('[data-pair]');
   assert(marker);
   marker.fire('keydown', { key: 'Enter' });
@@ -206,7 +219,7 @@ async function checkRadar(module, json) {
 function checkTimeline(module, json) {
   const data = JSON.parse(json);
   assert.equal(data.records.length, 120);
-  assert.equal(data.checkpoints.length, 7);
+  assert.equal(data.checkpoints.length, 8);
   const { nodes } = mount(module, views.timeline[0], json);
   assert(nodes.coverage.textContent.includes('4,265'));
   let checks = 0;
@@ -219,7 +232,7 @@ function checkTimeline(module, json) {
       });
       assert.equal(nodes['pair-heading'].textContent, record.oc + ' — ' + record.vs);
       assert.equal(nodes['pair-table'].querySelectorAll('tr').length, 6);
-      assert.equal(nodes.series.querySelectorAll('tr').length, 7);
+      assert.equal(nodes.series.querySelectorAll('tr').length, 8);
       assert(nodes.series.innerHTML.includes(row.combined_relative.toFixed(2)));
       for (const reference of row.eligible_refs)
         assert(nodes.details.innerHTML.includes(escape(data.refs[reference].url)));

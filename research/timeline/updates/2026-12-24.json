@@ -1,0 +1,1084 @@
+{
+  "date": "2026-12-24",
+  "base_date": "2026-11-28",
+  "base_revision": "d455062747ce062d090ea6909e5836e62cdcbc08",
+  "revision": "ae53f7e4fb678a866eb0e867214f27e0257c0444",
+  "master_revision": "c91348c62270ae2a251166816fb74068eda51441",
+  "inventory": {
+    "story_jp/area/talk_event_217.txt": "11cf8754dcb5d83d810cefeb6770aadb93ea73437038b394f128113f8c446ea0",
+    "story_jp/area/talk_event_220.txt": "0c29c3c57e79b3b387f6e7de8199f486886d52949de73083ff0d40b3553f7402",
+    "story_jp/area/talk_event_228.txt": "5f490375370dca2f8d3a294aaaac7474d8855d0ca53e8f5cdf35b28cca780053",
+    "story_jp/area/talk_event_229.txt": "1036c0ac825d2da140f915f800b881af9b9f1e05405a8994bb4b08bb9d6b4ca5",
+    "story_jp/card/08 MMJ_日野森雫/1303_日野森雫_R3 待ちわびた瞬間 (event_190).txt": "33a9d1a048d7b14abe2af9c05687c4648631d654d0f27ce5e92e32607fbf2688",
+    "story_jp/card/08 MMJ_日野森雫/1506_日野森雫_RB Happy Birthday！！2026.txt": "3538bc99500c706a1697e14e48463fcf8269d42d29efd3e4f028466e69d662c4",
+    "story_jp/card/09 VBS_小豆沢こはね/1505_小豆沢こはね_R2 頼りになる味方 (event_228).txt": "964f3f492310c67e3360321bfcc06e87f038611a181adb128a9bc0dcccfe0d4c",
+    "story_jp/card/10 VBS_白石杏/1502_白石杏_R4 集中できない授業 (event_228).txt": "e4c68f0c083b0fd9901436e867fdc5619fa7df3c173dd2276259f4ebd989ea75",
+    "story_jp/card/11 VBS_東雲彰人/1503_東雲彰人_R4 挑発には挑発を (event_228).txt": "6156f6672a31e00cc42291f8c433c0bf5b7112e25f5769e2101a876671998903",
+    "story_jp/card/12 VBS_青柳冬弥/1501_青柳冬弥_R4 『熱』の輪郭を手に (event_228).txt": "ccacb520620cf4675343d549bd3123a3bcfa001f4a4bbe1d349396e6de20fe2c",
+    "story_jp/card/13 WxS_天馬司/1508_天馬司_R4 発声練習は元気よく！ (event_229).txt": "dec4ae337497f77bbd0e8b43484bc0bffb50374f2aeafe61b97f63f5890cd167",
+    "story_jp/card/14 WxS_鳳えむ/1511_鳳えむ_R2 奇跡の結晶を探して (event_229).txt": "06b827c6081e7cdc3d1567dc4d12d06811e216f8d538532e055be042670438e9",
+    "story_jp/card/15 WxS_草薙寧々/1510_草薙寧々_R3 小さな違和感 (event_229).txt": "1dafe7556bdc0ee3f0aca4c48572e16f7e696f672757e4068256ed99b37813d0",
+    "story_jp/card/16 WxS_神代類/1507_神代類_R4 抗えない引力 (event_229).txt": "c344d55aad695af601ac2340c44a7ce3cc46b71c828021b766cc8f8a193d1289",
+    "story_jp/card/22 VS_鏡音リン/1504_鏡音リン (VBS)_R3 こぼれた安堵 (event_228).txt": "3fc032e78e7d63430359afded97d2af7801321b015a116e50c59bf6d56ad6478",
+    "story_jp/card/22 VS_鏡音リン/1512_鏡音リン_RB Happy Anniversary！！2026.txt": "14d154b19f651f7c299817527ef2380b228283039fe768f0ce2a8e6d0faacef2",
+    "story_jp/card/23 VS_鏡音レン/1513_鏡音レン_RB Happy Anniversary！！2026.txt": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897",
+    "story_jp/card/26 VS_KAITO/1509_KAITO (WxS)_R4 寄り添うという覚悟 (event_229).txt": "54ca38d6f78c8264ced058380bb1eae8e972d4477a3aafadc0e4fc3bbc2a2ca2",
+    "story_jp/event/226 ワンダーランズ×ショウタイム Memories/226-02 ワンダーランズ×ショウタイム  Memories 2.txt": "1b3c7a7b06c2e502a83bca46ee7ca4b61f58ef14cf7e2d48725c52a5c7461af5",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-01 焦燥.txt": "e4243e94f6a8633cca0eae29e8b8fb2393c77c135ffb5921fb904ecdf8babae5",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-02 もたらされた知らせ.txt": "44e4568a440ce17715a7b63a06a77eb00266378f8e68acd26e0e4b8a6bb90051",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-03 それぞれの今.txt": "356f8f1e1e56908a5975626090e76f70e4d39e3b0bbab3ee21a21cb31d0eccfb",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-04 思わぬ提案.txt": "58e51a6f4422352043a98bc038c0db2e3987b1d6d55aa82b0a6f8edfd5cca5f1",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-05 懐かしい熱さ.txt": "80bb108378dc616d74dbed8655e22b369afa4bb524668b33bfaebcd28dc03f73",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-06 伝えたいことは.txt": "b40891c9ab36054b2ca749e87c9b53abc8e517ba21fdd1d60ff1bf5e539c2b33",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-07 ぶつける想い.txt": "a81782447b7624535265715f1e19f7289bd9083fd419c3cc417231b9571b1783",
+    "story_jp/event/228 Spark the Pulse (VBS_青柳冬弥)/228-08 この火で世界を.txt": "23fe677ca585b2d2254f5ace05f864a5e16a388ff41596fe2f596a2bfe86239b",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-01 新たな舞台へ.txt": "f28004d035eebe654408659082c41b138295ace5117f05540b301d4f573cfb83",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-02 彼の誘い.txt": "5db96492a37077639a0826e59b90f0599f6e505b4e07d56dc8a6346d20895e53",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-03 異様.txt": "3912ac3f52ce3e2f8a36463b0101ebf1ae816497b12d145e0e3367ab5a7d5f17",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-04 削る者達.txt": "f9859267ef339b40c3dfb393bb64a4d9bfed40d2e02126a3e15ce3935df39240",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-05 橋を避けて.txt": "1c098bc242829f9343e5cd14ebd840a447877cd4e3a54bd65a8d6db509856112",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-06 僕の本質.txt": "cded4e4a42dcd66298fe36bebdea8cefa3a05b1a9aaba81dbc408fb8553767fc",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-07 進むためには.txt": "0f210eb85b1cab4aff4358676312e7016d1538be0d15c65d9e0fd037099d9663",
+    "story_jp/event/229 Grotesque in the Mirror (WxS_神代類)/229-08 せめぎあう想い.txt": "dbf357568cac6d5f958c9e15ebe4a1da7c6741ff866a62f68044a34381ed2263",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-01 25時、ナイトコードで。  Memories 1.txt": "1fcd54a641ba3a163b8c0d4b8a879ba9c1ac8acf78610cea89a053c5c8b2a45f",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-02 25時、ナイトコードで。  Memories 2.txt": "4841109575c43a05188be2a0e6889b3d1132ef3858e5684519028f5611bf17a2",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-03 25時、ナイトコードで。  Memories 3.txt": "f5f12bb46c1bee2cee0ba8e024d3b51d911ce02898be5a2339153bb097cbbd1b",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-04 25時、ナイトコードで。  Memories 4.txt": "8a716163005fa8a0eac8dfedd44c32120162eb1352ece1604d3bcfd850abe01f",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-05 25時、ナイトコードで。  Memories 5.txt": "40387d7c8e15ce8c229d38681fa1e9b88b7adb3a1c04aac39861db0ad19ecab5",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-06 25時、ナイトコードで。  Memories 6.txt": "414e20c78b6812004fc5a11d910463ac16d411f757d3050189dad2fc58a134b1",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-07 25時、ナイトコードで。  Memories 7.txt": "cdbec6abf95352945394fb747e168efcd3f8047cd331c75850842cdc2559dc50",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-08 25時、ナイトコードで。  Memories 8.txt": "3267c078b31dddc93615b681a20c0392bf0bb57842c63417b612fc99504e368a",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-09 25時、ナイトコードで。  Memories 9.txt": "d01cef282b41cbb8992c587d81d428c173c361e940bb31642b54fba69942d5b1",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-10 25時、ナイトコードで。  Memories 10.txt": "bb5cb4ecdc19e6f216f7018dbf67b2e4109b874555b6f8b352aa80a499bbdf36",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-11 25時、ナイトコードで。  Memories 11.txt": "9e733fb2270f4c4dfc7ec4a7947c6aa733f7c771d6628fac58434126795cedee",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-12 25時、ナイトコードで。  Memories 12.txt": "9133a27f37e62e087133eea5242cbd4facd9c68f6c53ace16c22f2f362d6128e",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-13 25時、ナイトコードで。  Memories 13.txt": "1f0efe1048428b095bf03ca148c21b05f4ae8956d7470cc184030dbc985fc67d",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-14 25時、ナイトコードで。  Memories 14.txt": "9ec396b5d82cd955076e996d89e5503ce8e57653d93fdf24eddf31657115a154",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-15 25時、ナイトコードで。  Memories 15.txt": "304a84be611ea44a7dd79608d90b8662bfaedd4e6c8689a70edb3b05e546d191",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-16 25時、ナイトコードで。  Memories 16.txt": "73297eafee4e8238826cf7b7deea9f47dffb942d07beffa5c812a80d39df6fc0",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-17 25時、ナイトコードで。  Memories 17.txt": "ee10f880e3a57d4595c9fba9a6af88781c769aa26532d00d072e8e828d756cce",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-18 25時、ナイトコードで。  Memories 18.txt": "414c56c9228df4dfff55269dc1ae72044ae699d94617c6a25add9da92c66e18b",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-19 25時、ナイトコードで。  Memories 19.txt": "c7f8e66cd436df8f1a24c24ed0722e30f4fda539223245237362b3a71d9dd490",
+    "story_jp/event/230 25時、ナイトコードで。 Memories/230-20 25時、ナイトコードで。  Memories 20.txt": "9b2aa74558ad10c91f5fc7a92856eb9ff3fa7cf419b74362d2be1c48274f8732",
+    "story_jp/main/5 ワンダーランズ×ショウタイム/wonder_01_11 えむの夢.txt": "b5876b27b9bbac2037a12d4dbf6016fde6365c59c831501df91bf3f006ceac76",
+    "story_jp/mysekai/01 Ln_星乃一歌.txt": "b5a68b22697f39051ed14b34e7f2c77d8fb72f332be46ed0aa59fd1069f3f2c6",
+    "story_jp/mysekai/02 Ln_天馬咲希.txt": "9c537203fbd4d2362b18d5f6b98cccbcf47d0d8b98e436321e6ce39f0ce48cfb",
+    "story_jp/mysekai/03 Ln_望月穂波.txt": "bd90e5948a87fd5289664465cf1eba5041eff62c207358e6b397dbd4445209fc",
+    "story_jp/mysekai/04 Ln_日野森志歩.txt": "42d53ccde44ff8654a576d532ceb4f27a1abf54e17610f4d4f91fa92cbe4ca92",
+    "story_jp/mysekai/05 MMJ_花里みのり.txt": "849231d7a3d003fac874b10a3dc25a960b9273d3fcea3af28ee60affbbcf7544",
+    "story_jp/mysekai/06 MMJ_桐谷遥.txt": "902c311c79819169bbbccf017e3817891e1307f460fff55fdfca5efb56f3c849",
+    "story_jp/mysekai/07 MMJ_桃井愛莉.txt": "8fd730db93eb1908bd2e935531238c38f0c53922c988c4dde4f3da3d501f72df",
+    "story_jp/mysekai/08 MMJ_日野森雫.txt": "d1ee9f124ec6025bccda301b5542345779b28068f115fa5fe060980fc4a7fd75",
+    "story_jp/mysekai/09 VBS_小豆沢こはね.txt": "cb3a7d15241abff53734124a9a0a143bd0271b85b0c11a808afc06c822d0e4bd",
+    "story_jp/mysekai/10 VBS_白石杏.txt": "d494c54b9afe37e7d8a4617e41e43c45a2a4b4223738ddd91b1622c8e666d51e",
+    "story_jp/mysekai/11 VBS_東雲彰人.txt": "769b8504e818f2021079b09f146ee4384c3c50bfced04b451f2913b57bc7c0a5",
+    "story_jp/mysekai/12 VBS_青柳冬弥.txt": "b7b800292e474346e157291be026bb7c5f1e682319138198ee1d25016b945e95",
+    "story_jp/mysekai/13 WxS_天馬司.txt": "8ed1619b360e413ca13eedc085f1ae245a0718e817b72fe425271a94c79e1723",
+    "story_jp/mysekai/14 WxS_鳳えむ.txt": "6cdfe2b25191949cd192cfe575cdd53cbb33755d42d9bacbaa3abdf22d6d5b7d",
+    "story_jp/mysekai/15 WxS_草薙寧々.txt": "a403b3c810274864c71f9bcd38c235fe0c274a8612a60cc7e8cb4615bda4b0f1",
+    "story_jp/mysekai/16 WxS_神代類.txt": "8ba4abd9754ca0d42b3b28832e24a9c6afaf9ed0001cb3dfb2a44d64083f9f7e",
+    "story_jp/mysekai/17 N25_宵崎奏.txt": "29c0a6591e15366159324a4fa04c6cf4b3bea4e296cf1f3017ddec9823e8274a",
+    "story_jp/mysekai/18 N25_朝比奈まふゆ.txt": "b47f8a8cc6633f9c1ea21227df47ea2d34b0b448cbb588c7858c3e9e68dc273b",
+    "story_jp/mysekai/19 N25_東雲絵名.txt": "305f1646d59046f384bfd48e6549d0614098da6e819fc8c833f61f21cdb701fd",
+    "story_jp/mysekai/20 N25_暁山瑞希.txt": "333b941da170ea6e991f6b92909bfcf592cdd7d129eaf7504852cf4c50c321eb",
+    "story_jp/mysekai/27 Ln_初音ミク.txt": "7c8a9fce4ac5c79eb93bd40617bbadf960d3e3682d507c38c54ad17fc5fb5d9a",
+    "story_jp/mysekai/28 MMJ_初音ミク.txt": "1b55d643c40bca2222ad037af28ea64c9d6ccf9edf4ae03c1cd59f45dc543ff0",
+    "story_jp/mysekai/29 VBS_初音ミク.txt": "d2c8cb3976beb3eb5c854e1b6b2b8db3298f087cb96807d2783889ee99379653",
+    "story_jp/mysekai/30 WxS_初音ミク.txt": "adc1d2fd7204c8e0245b25044afc904812a29cc678980f407ebbd3a1923fa1a1",
+    "story_jp/mysekai/31 N25_初音ミク.txt": "f4fdcd1a141f5a94e16b0140234f9039eecfa6ca0eccf5a5c6f8263db9cddf39",
+    "story_jp/mysekai/33 MMJ_鏡音リン.txt": "5b4cc2dafb1d02a36682b67081f9f6ff22a67d0f8d249f6d789979d8654341bd",
+    "story_jp/mysekai/39 VBS_鏡音レン.txt": "e38e3df10dd8ca3e3e6458ea1dd6f6a6ee52fda67e65f345c47cd220551781d0",
+    "story_jp/mysekai/42 Ln_巡音ルカ.txt": "ec8b1ea46ad0e6cbd869a25a6807b314dae4c01dba2d6da6d62227880df193e0",
+    "story_jp/mysekai/49 VBS_MEIKO.txt": "31d9be9436e90b1d5a0f3ade5d32a917b4cc028a05a8f8cdce199f64d1b54499",
+    "story_jp/mysekai/55 WxS_KAITO.txt": "63442f0e8825202d6bcc36222494688d7147b9660a161766070c14f008e1e6ca",
+    "story_jp/special/sp073 コネクトライブ FEEL Pure Harmony 前日ストーリー.txt": "2020dadbb51097a9709d00de7cf8c2f5c501d9a91f66e9ce08f53639998d22ba",
+    "story_jp/virtual_live/527 Spark the Pulse アフターライブ (event_228).txt": "67c791580411f079100dfa83a58c71bc132965a8b99ffb7439864fcaa1f98a9b",
+    "story_jp/virtual_live/528 HAPPY BIRTHDAYライブ 雫 2026.txt": "fb2c3b27423621383d4c87a3d30019ac2c9b2bf057483a9e2ecaae66fc4cf484",
+    "story_jp/virtual_live/531 Grotesque in the Mirror アフターライブ (event_229).txt": "7fdcfbe7fe49b207dac4fa3f85bdc6f25ade13598ac1a42c66de09c2f0ddde2f",
+    "story_jp/virtual_live/532 HAPPY ANNIVERSARYライブ リン 2026.txt": "2ed1f8be762662ee23a73e909bfba932e24c7b4754a34f7dd9cf6a5254944d84",
+    "story_jp/virtual_live/533 HAPPY ANNIVERSARYライブ レン 2026.txt": "4af4914580a19494fc8159d5bfcc71cf6506fc0237768af46e521278b9dee535"
+  },
+  "refs": {
+    "D1532b5e6b45e256c": {
+      "date": "2026-12-19",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "229-06 · 类说出自己对榊的共鸣和恐惧，KAITO回应（原文 L96–L115）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/229%20Grotesque%20in%20the%20Mirror%20%28WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E%29/229-06%20%E5%83%95%E3%81%AE%E6%9C%AC%E8%B3%AA.txt#L96-L115",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007894.000005397.html",
+      "sha256": "cded4e4a42dcd66298fe36bebdea8cefa3a05b1a9aaba81dbc408fb8553767fc"
+    },
+    "Db80bb06340b69dca": {
+      "date": "2026-12-19",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "229-06 · 类担心亲手伤害同伴，KAITO请他正视不安（原文 L119–L155）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/229%20Grotesque%20in%20the%20Mirror%20%28WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E%29/229-06%20%E5%83%95%E3%81%AE%E6%9C%AC%E8%B3%AA.txt#L119-L155",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007894.000005397.html",
+      "sha256": "cded4e4a42dcd66298fe36bebdea8cefa3a05b1a9aaba81dbc408fb8553767fc"
+    },
+    "Dcf9c55f8b64283dc": {
+      "date": "2026-12-19",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "229-07 · 类仍无答案，KAITO邀他亲眼看排练（原文 L12–L48）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/229%20Grotesque%20in%20the%20Mirror%20%28WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E%29/229-07%20%E9%80%B2%E3%82%80%E3%81%9F%E3%82%81%E3%81%AB%E3%81%AF.txt#L12-L48",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007894.000005397.html",
+      "sha256": "0f210eb85b1cab4aff4358676312e7016d1538be0d15c65d9e0fd037099d9663"
+    },
+    "D283165a93d2cbc61": {
+      "date": "2026-12-19",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "229-07 · 司、宁宁与笑梦表达信任，类作出回应（原文 L96–L133）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/229%20Grotesque%20in%20the%20Mirror%20%28WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E%29/229-07%20%E9%80%B2%E3%82%80%E3%81%9F%E3%82%81%E3%81%AB%E3%81%AF.txt#L96-L133",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007894.000005397.html",
+      "sha256": "0f210eb85b1cab4aff4358676312e7016d1538be0d15c65d9e0fd037099d9663"
+    },
+    "D5d6ea6e23e08b05b": {
+      "date": "2026-12-19",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "229-08 · 类向榊表明创作底线并接下W公演（原文 L14–L36）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/229%20Grotesque%20in%20the%20Mirror%20%28WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E%29/229-08%20%E3%81%9B%E3%82%81%E3%81%8E%E3%81%82%E3%81%86%E6%83%B3%E3%81%84.txt#L14-L36",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007894.000005397.html",
+      "sha256": "dbf357568cac6d5f958c9e15ebe4a1da7c6741ff866a62f68044a34381ed2263"
+    },
+    "D5f07757a9e2993df": {
+      "date": "2026-12-19",
+      "basis": "日服首场演出",
+      "title": "531 · 类把走出迷惘明确归功于KAITO和大家（原文 L19–L28）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/virtual_live/531%20Grotesque%20in%20the%20Mirror%20%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%96%20%28event_229%29.txt#L19-L28",
+      "date_url": "https://github.com/Team-Haruki/haruki-sekai-master/blob/c91348c62270ae2a251166816fb74068eda51441/master/virtualLives.json",
+      "sha256": "7fdcfbe7fe49b207dac4fa3f85bdc6f25ade13598ac1a42c66de09c2f0ddde2f"
+    },
+    "D589224d43e72222b": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1507 · 铃舍不得丢掉装置，连开口提出办法（原文 L62–L68）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/16%20WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E/1507_%E7%A5%9E%E4%BB%A3%E9%A1%9E_R4%20%E6%8A%97%E3%81%88%E3%81%AA%E3%81%84%E5%BC%95%E5%8A%9B%20%28event_229%29.txt#L62-L68",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1507/",
+      "sha256": "c344d55aad695af601ac2340c44a7ce3cc46b71c828021b766cc8f8a193d1289"
+    },
+    "D2ba3b5406226f7c9": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1507 · 类交付装置并向帮忙搬运的两人道谢（原文 L78–L83）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/16%20WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E/1507_%E7%A5%9E%E4%BB%A3%E9%A1%9E_R4%20%E6%8A%97%E3%81%88%E3%81%AA%E3%81%84%E5%BC%95%E5%8A%9B%20%28event_229%29.txt#L78-L83",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1507/",
+      "sha256": "c344d55aad695af601ac2340c44a7ce3cc46b71c828021b766cc8f8a193d1289"
+    },
+    "D72e6f8d72eefc820": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1507 · 类明确把装置获得新用途归给铃和连（原文 L109–L118）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/16%20WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E/1507_%E7%A5%9E%E4%BB%A3%E9%A1%9E_R4%20%E6%8A%97%E3%81%88%E3%81%AA%E3%81%84%E5%BC%95%E5%8A%9B%20%28event_229%29.txt#L109-L118",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1507/",
+      "sha256": "c344d55aad695af601ac2340c44a7ce3cc46b71c828021b766cc8f8a193d1289"
+    },
+    "D59677b8976c9e5e3": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1507 · MEIKO试穿演出服，类赞赏她的操控（原文 L82–L98）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/16%20WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E/1507_%E7%A5%9E%E4%BB%A3%E9%A1%9E_R4%20%E6%8A%97%E3%81%88%E3%81%AA%E3%81%84%E5%BC%95%E5%8A%9B%20%28event_229%29.txt#L82-L98",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1507/",
+      "sha256": "c344d55aad695af601ac2340c44a7ce3cc46b71c828021b766cc8f8a193d1289"
+    },
+    "D4b184c0bcadfcbfd": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1507 · 类称赞未来避开杂耍棒的反应（原文 L99–L109）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/16%20WxS_%E7%A5%9E%E4%BB%A3%E9%A1%9E/1507_%E7%A5%9E%E4%BB%A3%E9%A1%9E_R4%20%E6%8A%97%E3%81%88%E3%81%AA%E3%81%84%E5%BC%95%E5%8A%9B%20%28event_229%29.txt#L99-L109",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1507/",
+      "sha256": "c344d55aad695af601ac2340c44a7ce3cc46b71c828021b766cc8f8a193d1289"
+    },
+    "D682de9a5ac40fe17": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1510 · 宁宁向未来和流歌讲述对类的担心及自己的试镜焦虑（原文 L98–L120）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/15%20WxS_%E8%8D%89%E8%96%99%E5%AF%A7%E3%80%85/1510_%E8%8D%89%E8%96%99%E5%AF%A7%E3%80%85_R3%20%E5%B0%8F%E3%81%95%E3%81%AA%E9%81%95%E5%92%8C%E6%84%9F%20%28event_229%29.txt#L98-L120",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1510/",
+      "sha256": "1dafe7556bdc0ee3f0aca4c48572e16f7e696f672757e4068256ed99b37813d0"
+    },
+    "Df2192943dc0e9789": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1510 · 流歌劝她相信直觉，未来附和，宁宁决定观察并询问伙伴（原文 L121–L133）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/15%20WxS_%E8%8D%89%E8%96%99%E5%AF%A7%E3%80%85/1510_%E8%8D%89%E8%96%99%E5%AF%A7%E3%80%85_R3%20%E5%B0%8F%E3%81%95%E3%81%AA%E9%81%95%E5%92%8C%E6%84%9F%20%28event_229%29.txt#L121-L133",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1510/",
+      "sha256": "1dafe7556bdc0ee3f0aca4c48572e16f7e696f672757e4068256ed99b37813d0"
+    },
+    "D7a4a57cafe19342f": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1511 · 笑梦请未来和MEIKO一起逛冬日乐园，依次询问想玩的项目（原文 L15–L47）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/14%20WxS_%E9%B3%B3%E3%81%88%E3%82%80/1511_%E9%B3%B3%E3%81%88%E3%82%80_R2%20%E5%A5%87%E8%B7%A1%E3%81%AE%E7%B5%90%E6%99%B6%E3%82%92%E6%8E%A2%E3%81%97%E3%81%A6%20%28event_229%29.txt#L15-L47",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1511/",
+      "sha256": "06b827c6081e7cdc3d1567dc4d12d06811e216f8d538532e055be042670438e9"
+    },
+    "Deb2cc287d234cf63": {
+      "date": "2026-12-11",
+      "basis": "卡牌开放日",
+      "title": "1511 · 找齐雪花后笑梦说出心愿，向两人致谢（原文 L117–L132）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/14%20WxS_%E9%B3%B3%E3%81%88%E3%82%80/1511_%E9%B3%B3%E3%81%88%E3%82%80_R2%20%E5%A5%87%E8%B7%A1%E3%81%AE%E7%B5%90%E6%99%B6%E3%82%92%E6%8E%A2%E3%81%97%E3%81%A6%20%28event_229%29.txt#L117-L132",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1511/",
+      "sha256": "06b827c6081e7cdc3d1567dc4d12d06811e216f8d538532e055be042670438e9"
+    },
+    "D88a6df69b6bea33b": {
+      "date": "2026-12-09",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "228-02 · 冬弥告诉铃警方与街坊对他们的不同态度（原文 L107–L113）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/228%20Spark%20the%20Pulse%20%28VBS_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5%29/228-02%20%E3%82%82%E3%81%9F%E3%82%89%E3%81%95%E3%82%8C%E3%81%9F%E7%9F%A5%E3%82%89%E3%81%9B.txt#L107-L113",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007866.000005397.html",
+      "sha256": "44e4568a440ce17715a7b63a06a77eb00266378f8e68acd26e0e4b8a6bb90051"
+    },
+    "D285fd31c872fabdd": {
+      "date": "2026-12-09",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "228-06 · 冬弥当面感谢铃等人的信任（原文 L61–L74）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/228%20Spark%20the%20Pulse%20%28VBS_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5%29/228-06%20%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%AF.txt#L61-L74",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007866.000005397.html",
+      "sha256": "b40891c9ab36054b2ca749e87c9b53abc8e517ba21fdd1d60ff1bf5e539c2b33"
+    },
+    "D59e518cb3c402624": {
+      "date": "2026-12-09",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "228-06 · 铃问是否仍牵挂对手，冬弥亲口承认（原文 L74–L87）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/228%20Spark%20the%20Pulse%20%28VBS_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5%29/228-06%20%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%AF.txt#L74-L87",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007866.000005397.html",
+      "sha256": "b40891c9ab36054b2ca749e87c9b53abc8e517ba21fdd1d60ff1bf5e539c2b33"
+    },
+    "D7d79892ebca37eb2": {
+      "date": "2026-12-09",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "228-06 · 冬弥随后向三田细说遗憾，并谈及对手的影响（原文 L88–L115）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/event/228%20Spark%20the%20Pulse%20%28VBS_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5%29/228-06%20%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%AF.txt#L88-L115",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007866.000005397.html",
+      "sha256": "b40891c9ab36054b2ca749e87c9b53abc8e517ba21fdd1d60ff1bf5e539c2b33"
+    },
+    "Df351c3a2a451dbe3": {
+      "date": "2026-12-09",
+      "basis": "日服首场演出",
+      "title": "527 · 对练后冬弥点名邀铃一起唱歌（原文 L8–L32）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/virtual_live/527%20Spark%20the%20Pulse%20%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%96%20%28event_228%29.txt#L8-L32",
+      "date_url": "https://github.com/Team-Haruki/haruki-sekai-master/blob/c91348c62270ae2a251166816fb74068eda51441/master/virtualLives.json",
+      "sha256": "67c791580411f079100dfa83a58c71bc132965a8b99ffb7439864fcaa1f98a9b"
+    },
+    "D93f34c70dc2f9815": {
+      "date": "2026-12-09",
+      "basis": "日服首场演出",
+      "title": "527 · 冬弥称街头SEKAI为家，说明铃等人的迎接与守望（原文 L52–L67）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/virtual_live/527%20Spark%20the%20Pulse%20%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%96%20%28event_228%29.txt#L52-L67",
+      "date_url": "https://github.com/Team-Haruki/haruki-sekai-master/blob/c91348c62270ae2a251166816fb74068eda51441/master/virtualLives.json",
+      "sha256": "67c791580411f079100dfa83a58c71bc132965a8b99ffb7439864fcaa1f98a9b"
+    },
+    "Dfca1fa89cba76c29": {
+      "date": "2026-12-09",
+      "basis": "活动结算日，作为整篇可读的保守上界",
+      "title": "a228 · 冬弥主动提出给铃和连的歌唱比赛当裁判（原文 L48–L55）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/area/talk_event_228.txt#L48-L55",
+      "date_url": "https://prtimes.jp/main/html/rd/p/000007866.000005397.html",
+      "sha256": "5f490375370dca2f8d3a294aaaac7474d8855d0ca53e8f5cdf35b28cca780053"
+    },
+    "Da551b4a98b795c3c": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 冬弥协助KAITO为铃和连选曲（原文 L27–L34）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L27-L34",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "D425bc3b3803caf5a": {
+      "date": "2026-11-30",
+      "basis": "卡牌开放日",
+      "title": "1501 · 冬弥讲述钥匙圈的来历和无力感（原文 L27–L58）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/12%20VBS_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5/1501_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5_R4%20%E3%80%8E%E7%86%B1%E3%80%8F%E3%81%AE%E8%BC%AA%E9%83%AD%E3%82%92%E6%89%8B%E3%81%AB%20%28event_228%29.txt#L27-L58",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1501/",
+      "sha256": "ccacb520620cf4675343d549bd3123a3bcfa001f4a4bbe1d349396e6de20fe2c"
+    },
+    "D1b1261ad3499b21c": {
+      "date": "2026-11-30",
+      "basis": "卡牌开放日",
+      "title": "1501 · KAITO回应，冬弥说明心情变化并请求再练（原文 L59–L73）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/12%20VBS_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5/1501_%E9%9D%92%E6%9F%B3%E5%86%AC%E5%BC%A5_R4%20%E3%80%8E%E7%86%B1%E3%80%8F%E3%81%AE%E8%BC%AA%E9%83%AD%E3%82%92%E6%89%8B%E3%81%AB%20%28event_228%29.txt#L59-L73",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1501/",
+      "sha256": "ccacb520620cf4675343d549bd3123a3bcfa001f4a4bbe1d349396e6de20fe2c"
+    },
+    "Dcb0fc703dd4907d7": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 冬弥送给连一张亲自挑的唱片（原文 L50–L52）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L50-L52",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "D71ea4240627739c0": {
+      "date": "2026-12-06",
+      "basis": "日服首场演出",
+      "title": "528 · 雫主动点名说明流歌长期陪伴对自己的意义（原文 L56–L70）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/virtual_live/528%20HAPPY%20BIRTHDAY%E3%83%A9%E3%82%A4%E3%83%96%20%E9%9B%AB%202026.txt#L56-L70",
+      "date_url": "https://github.com/Team-Haruki/haruki-sekai-master/blob/c91348c62270ae2a251166816fb74068eda51441/master/virtualLives.json",
+      "sha256": "fb2c3b27423621383d4c87a3d30019ac2c9b2bf057483a9e2ecaae66fc4cf484"
+    },
+    "Da9bc05a10a59857a": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1512 · 遥和爱莉说明选花经过，雫与实乃理介绍手工花插（原文 L31–L48）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/22%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3/1512_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L31-L48",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1512/",
+      "sha256": "14d154b19f651f7c299817527ef2380b228283039fe768f0ce2a8e6d0faacef2"
+    },
+    "Dda2bdf3bc5fb4272": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1512 · 特制入场券、点歌和事前排练（原文 L51–L66）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/22%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3/1512_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L51-L66",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1512/",
+      "sha256": "14d154b19f651f7c299817527ef2380b228283039fe768f0ce2a8e6d0faacef2"
+    },
+    "D8d2517b826d53637": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 大树SEKAI的约定、布置、音符彩旗与留言气球（原文 L95–L121）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L95-L121",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "D2a4c6daaa87d1d81": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 实乃理等人事前询问两人好奇的食物，现场备齐（原文 L123–L138）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L123-L138",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "D67eaab11496d3503": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1512 · 实乃理带来的游戏、杏和志步解释规则、司主持（原文 L101–L124）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/22%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3/1512_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L101-L124",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1512/",
+      "sha256": "14d154b19f651f7c299817527ef2380b228283039fe768f0ce2a8e6d0faacef2"
+    },
+    "D4e0bda1039bb445a": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1512 · 志步确认策划聚会，杏特地找来美国巧克力（原文 L81–L94）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/22%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3/1512_%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L81-L94",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1512/",
+      "sha256": "14d154b19f651f7c299817527ef2380b228283039fe768f0ce2a8e6d0faacef2"
+    },
+    "Dd9573cdd8691d2dd": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 司带头祝贺大树的连与铃（原文 L147–L155）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L147-L155",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "D20cc6dd391cad36a": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 心羽带来一直拍摄保存的铃连照片（原文 L37–L45）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L37-L45",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "Dbc4cfad768c28c8b": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 街头伙伴为铃连秘密练习并完成接力献唱（原文 L54–L65）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L54-L65",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "D0b4259ea6c24c0c2": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 杏带头祝贺，介绍菜单并主持干杯（原文 L14–L35）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L14-L35",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "Db077ec44c6e0298a": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 彰人按连的风格挑选连帽衫（原文 L47–L49）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L47-L49",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    },
+    "D360b82833c62674b": {
+      "date": "2026-12-09",
+      "basis": "日服首场演出",
+      "title": "527 · 彰人说明刚和铃进行对战练习（原文 L8–L21）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/virtual_live/527%20Spark%20the%20Pulse%20%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%96%20%28event_228%29.txt#L8-L21",
+      "date_url": "https://github.com/Team-Haruki/haruki-sekai-master/blob/c91348c62270ae2a251166816fb74068eda51441/master/virtualLives.json",
+      "sha256": "67c791580411f079100dfa83a58c71bc132965a8b99ffb7439864fcaa1f98a9b"
+    },
+    "D2f6453dd0196d5e6": {
+      "date": "2026-12-23",
+      "basis": "卡牌开放日",
+      "title": "1513 · 彰人回忆等待两人离开后布置会场（原文 L14–L20）",
+      "url": "https://github.com/ci-ke/ProjectSekai-story/blob/ae53f7e4fb678a866eb0e867214f27e0257c0444/story_jp/card/23%20VS_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3/1513_%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3_RB%20Happy%20Anniversary%EF%BC%81%EF%BC%812026.txt#L14-L20",
+      "date_url": "https://pjsk.moe/ja-jp/cards/1513/",
+      "sha256": "0ac57437478294b9082d9d71052140b031e795e60ae435f0baaf26ada7af9897"
+    }
+  },
+  "decisions": {
+    "OC16_KAITO": {
+      "changes": {
+        "0": 3.75,
+        "2": 3.25,
+        "5": 3.25
+      },
+      "review": "类怕自己为了舞台伤害伙伴。KAITO让他正视不安，又把他带到排练现场。类听完三位伙伴的回答，决定接下 W 公演，同时坚持保护演员。演出后他点名感谢 KAITO 和大家。决定已经落实，功劳由几人共享，胜负仍未揭晓。",
+      "refs": [
+        [
+          "Db80bb06340b69dca",
+          "Dcf9c55f8b64283dc",
+          "D283165a93d2cbc61",
+          "D5d6ea6e23e08b05b"
+        ],
+        [],
+        [
+          "Db80bb06340b69dca",
+          "D5f07757a9e2993df"
+        ],
+        [],
+        [
+          "Dcf9c55f8b64283dc"
+        ],
+        [
+          "Db80bb06340b69dca",
+          "D5f07757a9e2993df"
+        ],
+        [
+          "D1532b5e6b45e256c",
+          "Db80bb06340b69dca"
+        ],
+        [],
+        []
+      ]
+    },
+    "OC16_Rin": {
+      "changes": {
+        "2": 2.5,
+        "5": 3
+      },
+      "review": "铃先说把装置丢掉太可惜。类后来明确感谢铃和连提出把装置交给大家，原本要丢的装置已搬进 SEKAI。具体方案由连先开口，铃参与促成这次改变。正式用于演出仍待后续。",
+      "refs": [
+        [
+          "D589224d43e72222b",
+          "D2ba3b5406226f7c9"
+        ],
+        [],
+        [
+          "D72e6f8d72eefc820"
+        ],
+        [],
+        [],
+        [
+          "D2ba3b5406226f7c9",
+          "D72e6f8d72eefc820"
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    "OC16_Len": {
+      "changes": {
+        "5": 3
+      },
+      "review": "连先开口提出办法，后来帮忙搬运。类当面谢过两人，又向大家点名感谢铃和连，让自己的心血有了用武之地。共同署名补强了表达，成长归因仍以此前的婚礼演出为准。",
+      "refs": [
+        [
+          "D589224d43e72222b",
+          "D2ba3b5406226f7c9"
+        ],
+        [],
+        [
+          "D72e6f8d72eefc820"
+        ],
+        [],
+        [],
+        [
+          "D2ba3b5406226f7c9",
+          "D72e6f8d72eefc820"
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    "OC16_MEIKO": {
+      "changes": {},
+      "review": "类让 MEIKO 试穿沉重的演出服，亲眼见她灵活操作并表示佩服。她验证了装置的用途，处置方案已由铃连一起提出。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D59677b8976c9e5e3"
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    "OC16_Miku": {
+      "changes": {},
+      "review": "类看到未来避开高速回旋的杂耍棒，称赞她的反应并鼓励她继续练习。这是具体鼓励，尚未看到他据此改变演出。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D4b184c0bcadfcbfd"
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    "OC15_Luka": {
+      "changes": {},
+      "review": "宁宁怕自己因为试镜焦虑而误读了类。流歌提醒她相信青梅竹马的直觉，宁宁决定继续观察，再问司和笑梦。决定明确，后续是否问过仍待核。既有深层信任已满档。",
+      "refs": [
+        [
+          "Df2192943dc0e9789"
+        ],
+        [],
+        [],
+        [],
+        [
+          "Df2192943dc0e9789"
+        ],
+        [
+          "Df2192943dc0e9789"
+        ],
+        [
+          "D682de9a5ac40fe17"
+        ],
+        [],
+        []
+      ]
+    },
+    "OC15_Miku": {
+      "changes": {},
+      "review": "未来注意到宁宁神色沉重，听她说起类的异样和试镜的不安，又赞同流歌的提醒。宁宁感谢两人并决定继续观察。建议由流歌先提出，未来说会帮忙留意，尚无后续结果。",
+      "refs": [
+        [
+          "Df2192943dc0e9789"
+        ],
+        [],
+        [],
+        [],
+        [
+          "Df2192943dc0e9789"
+        ],
+        [
+          "Df2192943dc0e9789"
+        ],
+        [
+          "D682de9a5ac40fe17"
+        ],
+        [],
+        []
+      ]
+    },
+    "OC14_Miku": {
+      "changes": {},
+      "review": "笑梦带未来和 MEIKO 逛冬季乐园，特地问未来想玩的项目。找齐雪花后，她说希望大家在试镜时发挥好。主动陪伴已有充分证据，试镜表现没有在这里揭晓。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Deb2cc287d234cf63"
+        ],
+        [],
+        [
+          "D7a4a57cafe19342f"
+        ],
+        []
+      ]
+    },
+    "OC14_MEIKO": {
+      "changes": {},
+      "review": "笑梦按 MEIKO 的兴趣先选鬼屋，三人一起找齐雪花。笑梦亲口感谢两人的鼓励。共同游园延续了她过去的主动邀约。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Deb2cc287d234cf63"
+        ],
+        [],
+        [
+          "D7a4a57cafe19342f"
+        ],
+        []
+      ]
+    },
+    "OC12_Rin": {
+      "changes": {
+        "5": 3,
+        "6": 2,
+        "7": 3.75
+      },
+      "review": "冬弥告诉铃街坊仍在怀疑他们，也在铃追问时承认放不下对手。更深的悔意随后向三田说出，信任记到具体袒露。冬弥当面道谢、主动邀唱，又参与周年选曲。他说这里像家，感谢的是铃和大家，未把新曲的突破单独归给铃。",
+      "refs": [
+        [],
+        [],
+        [
+          "D285fd31c872fabdd"
+        ],
+        [],
+        [],
+        [
+          "D285fd31c872fabdd",
+          "D93f34c70dc2f9815"
+        ],
+        [
+          "D88a6df69b6bea33b",
+          "D59e518cb3c402624",
+          "D7d79892ebca37eb2"
+        ],
+        [
+          "Df351c3a2a451dbe3",
+          "Dfca1fa89cba76c29",
+          "Da551b4a98b795c3c"
+        ],
+        [
+          "D93f34c70dc2f9815"
+        ]
+      ]
+    },
+    "OC12_KAITO": {
+      "changes": {},
+      "review": "冬弥向 KAITO 讲起钥匙圈作为搭档证明的意义，又说出它牵连彰人后自己的无力感。KAITO 让他看到两人的回忆并没有受损。冬弥亲口说心情轻松了些，随即请求继续练习。信任已达上限，成长仍由此前的作曲与搭档支援支撑。",
+      "refs": [
+        [
+          "D1b1261ad3499b21c"
+        ],
+        [],
+        [
+          "D1b1261ad3499b21c"
+        ],
+        [],
+        [
+          "D1b1261ad3499b21c"
+        ],
+        [
+          "D1b1261ad3499b21c"
+        ],
+        [
+          "D425bc3b3803caf5a"
+        ],
+        [],
+        []
+      ]
+    },
+    "OC12_Len": {
+      "changes": {},
+      "review": "冬弥参与选曲，又特意挑了自己常听、觉得连会喜欢的唱片相赠。这是针对连个人喜好的回礼，投入此前已满档。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da551b4a98b795c3c",
+          "Dcb0fc703dd4907d7"
+        ],
+        []
+      ]
+    },
+    "OC08_Luka": {
+      "changes": {
+        "5": 3.5
+      },
+      "review": "生日会上，雫唱完后主动打断下一轮夸奖，逐一回应。她点名说流歌既俏皮又温柔，长久的守望让她安心。这补足了雫本人对流歌的感受。半决赛的功劳仍按当时的具体行动分配。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D71ea4240627739c0"
+        ],
+        [],
+        [],
+        [
+          "D71ea4240627739c0"
+        ]
+      ]
+    },
+    "OC04_Rin": {
+      "changes": {},
+      "review": "志步为大树的铃和连筹划聚会，按约到场，参与布置并说明游戏规则。对铃的投入此前已满档。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D8d2517b826d53637",
+          "D4e0bda1039bb445a",
+          "D67eaab11496d3503"
+        ],
+        []
+      ]
+    },
+    "OC05_Rin": {
+      "changes": {},
+      "review": "实乃理为舞台铃的花插特别设计了笑脸。她还为大树的两人打听喜欢的食物、带游戏并主持。两处准备都已落实，对铃的投入维持满档。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a"
+        ],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272",
+          "D2a4c6daaa87d1d81",
+          "D67eaab11496d3503"
+        ],
+        []
+      ]
+    },
+    "OC06_Rin": {
+      "changes": {},
+      "review": "遥向铃和连说明按两人的形象挑选了花材，还请他们打开演出邀请函。集体筹备有具体分工，延续了以往的纪念日投入。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272"
+        ],
+        []
+      ]
+    },
+    "OC07_Rin": {
+      "changes": {},
+      "review": "爱莉讲起为挑合适的花找遍附近花店，也参与讨论花插制作和特别演出的准备。对铃的投入已经满档。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272"
+        ],
+        []
+      ]
+    },
+    "OC08_Rin": {
+      "changes": {},
+      "review": "雫给两人介绍手作花插的制作过程，又主动说可以点歌。花插已备好，正文停在决定唱串烧。无法确定雫独力承担哪件手作，保留原投入档。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272"
+        ],
+        []
+      ]
+    },
+    "OC09_Rin": {
+      "changes": {
+        "7": 4
+      },
+      "review": "心羽带来日积月累拍下的两人照片，和伙伴们提前排练，完成周年献唱。结合之前为铃排练、主动带她加入合唱，这次又用长期摄影记录为她布置现场。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D20cc6dd391cad36a",
+          "Dbc4cfad768c28c8b"
+        ],
+        []
+      ]
+    },
+    "OC10_Rin": {
+      "changes": {
+        "7": 4
+      },
+      "review": "杏在街头为两人主持庆祝并参与秘密排练，又把在美国吃过的巧克力带给大树的两人，一起准备游戏。补充了送花、教唱之外，按铃的好奇心实际备礼的行动。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D0b4259ea6c24c0c2",
+          "Dbc4cfad768c28c8b",
+          "D4e0bda1039bb445a",
+          "D67eaab11496d3503"
+        ],
+        []
+      ]
+    },
+    "OC13_Rin": {
+      "changes": {
+        "7": 3.75
+      },
+      "review": "司解释了为两人选择高低音谱号的用意，在气球上写满留言，还主持祝贺和游戏。之前他想再见大树的铃，这次亲自按她和连的标志布置会场。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D8d2517b826d53637",
+          "D67eaab11496d3503",
+          "Dd9573cdd8691d2dd"
+        ],
+        []
+      ]
+    },
+    "OC04_Len": {
+      "changes": {
+        "7": 3.5
+      },
+      "review": "志步为大树的铃和连筹划聚会，按约到场，参与布置并说明游戏规则。这次把再见面的约定变成了实际筹备，与此前为连带乐谱和陪他演出相互印证。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D8d2517b826d53637",
+          "D4e0bda1039bb445a",
+          "D67eaab11496d3503"
+        ],
+        []
+      ]
+    },
+    "OC05_Len": {
+      "changes": {
+        "7": 3.75
+      },
+      "review": "实乃理为舞台连的花插添上闪粉，想表现出王子般的偶像气质。她还为大树的两人打听喜欢的食物、带游戏并主持。两处准备都已落实，比此前的跨世界邀约多了按本人偏好准备的实物与活动。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a"
+        ],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272",
+          "D2a4c6daaa87d1d81",
+          "D67eaab11496d3503"
+        ],
+        []
+      ]
+    },
+    "OC06_Len": {
+      "changes": {},
+      "review": "遥向铃和连说明按两人的形象挑选了花材，还请他们打开演出邀请函。集体筹备有具体分工，延续了以往的纪念日投入。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272"
+        ],
+        []
+      ]
+    },
+    "OC07_Len": {
+      "changes": {
+        "7": 3.75
+      },
+      "review": "爱莉讲起为挑合适的花找遍附近花店，也参与讨论花插制作和特别演出的准备。对连的投入从练习与企划上的照顾，延伸到按形象定制并交付礼物。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272"
+        ],
+        []
+      ]
+    },
+    "OC08_Len": {
+      "changes": {},
+      "review": "雫给两人介绍手作花插的制作过程，又主动说可以点歌。花插已备好，正文停在决定唱串烧。无法确定雫独力承担哪件手作，保留原投入档。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Da9bc05a10a59857a",
+          "Dda2bdf3bc5fb4272"
+        ],
+        []
+      ]
+    },
+    "OC09_Len": {
+      "changes": {
+        "7": 4
+      },
+      "review": "心羽带来日积月累拍下的两人照片，和伙伴们提前排练，完成周年献唱。结合此前为连准备剪贴簿、陪唱和寻人，持续照顾已经跨越多种场合。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D20cc6dd391cad36a",
+          "Dbc4cfad768c28c8b"
+        ],
+        []
+      ]
+    },
+    "OC10_Len": {
+      "changes": {
+        "7": 4
+      },
+      "review": "杏在街头为两人主持庆祝并参与秘密排练，又把在美国吃过的巧克力带给大树的两人，一起准备游戏。此前她帮连构思回礼、照看盆花。这次跨世界的准备与回礼也已经兑现。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D0b4259ea6c24c0c2",
+          "Dbc4cfad768c28c8b",
+          "D4e0bda1039bb445a",
+          "D67eaab11496d3503"
+        ],
+        []
+      ]
+    },
+    "OC13_Len": {
+      "changes": {
+        "7": 3.75
+      },
+      "review": "司解释了为两人选择高低音谱号的用意，在气球上写满留言，还主持祝贺和游戏。这次为大树的连实际筹办聚会，补充了此前陪游乐园的连演出和教他做造型的投入。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D8d2517b826d53637",
+          "D67eaab11496d3503",
+          "Dd9573cdd8691d2dd"
+        ],
+        []
+      ]
+    },
+    "OC11_Len": {
+      "changes": {},
+      "review": "彰人在常去的店给连挑了合适的连帽衫，连当面说很喜欢。这件私人礼物有明确对象，投入已达上限。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Db077ec44c6e0298a"
+        ],
+        []
+      ]
+    },
+    "OC11_Rin": {
+      "changes": {},
+      "review": "彰人和冬弥陪铃做对战练习，约好练完再来，还参与筹备周年布置。连帽衫明确送给了连，不能把这份私人礼物同时算给铃。",
+      "refs": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "D360b82833c62674b",
+          "D2f6453dd0196d5e6"
+        ],
+        []
+      ]
+    }
+  }
+}
