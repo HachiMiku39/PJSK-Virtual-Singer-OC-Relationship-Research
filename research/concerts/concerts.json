@@ -1,0 +1,4522 @@
+{
+  "as_of": "2026-11-28",
+  "notes": [
+    "COLORFUL LIVE 按所选场次的演出曲目计数，合唱曲为每位署名歌手各计一次。",
+    "Symphony 发行版按官方明确列有虚拟歌手的 Vocal 署名段计数，一段可包含多首曲目。各版本的分母见所选条目。",
+    "游戏版、原曲、现场版和事后发行版的歌唱署名可能不同。团级标签、旁白、屏幕形象与单纯演奏原曲各自保留。",
+    "图表比较的是有明确资料的版本。昼夜和不同城市可能换曲，公演曝光与剧情关系评分各自统计。"
+  ],
+  "series": [
+    {
+      "id": "sekai-live",
+      "title": "SEKAI LIVE · COLORFUL LIVE",
+      "description": "日本实体 3DCG 演唱会，按演出版本统计每位虚拟歌手的歌唱署名。",
+      "editions": [
+        {
+          "id": "live-1st",
+          "label": "1st · Link",
+          "dates": "千叶 2022-01-28～2022-01-30",
+          "format": "3DCG 角色＋现场乐队",
+          "summary": "千叶最终场六位同唱《千本桜》，三首安可都有初音未来与原创角色共演。",
+          "sources": [
+            {
+              "title": "SEGA 1st 最终场官方报告与逐曲署名",
+              "url": "https://www.sega.jp/topics/detail/220204_3/"
+            },
+            {
+              "title": "1st 官方场次",
+              "url": "https://pjsekai.sega.jp/colorfullive/1st-link/index.html"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "all",
+              "label": "2022-01-30 千叶最终场 · 全部曲目",
+              "basis": "采用 SEGA 官方逐曲演出署名，含安可。",
+              "total_slots": 24,
+              "slots": [
+                {
+                  "title": "needLe",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "フロムトーキョー",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "アイドル新鋭隊",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "天使のクローバー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "Ready Steady",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "シネマ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "セカイはまだ始まってすらいない",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "potatoになっていく",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "悔やむと書いてミライ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "アイディスマイル",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "メルティランドナイトメア",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ビバハピ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "カトラリー",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ベノム",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "テレキャスタービーボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ミラクルペイント",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "Just Be Friends",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "フラジール",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ヒバナ -Reloaded-",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ドラマツルギー",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "千本桜",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "セカイ",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ワーワーワールド",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "群青讃歌",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "oc",
+              "label": "2022-01-30 千叶最终场 · 原创角色共演曲",
+              "basis": "采用 SEGA 官方逐曲演出署名，含安可。 此口径只列有原创角色的曲目，含跨团曲和原创角色独唱或合唱。",
+              "total_slots": 23,
+              "slots": [
+                {
+                  "title": "needLe",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "フロムトーキョー",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "アイドル新鋭隊",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "天使のクローバー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "Ready Steady",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "シネマ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "セカイはまだ始まってすらいない",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "potatoになっていく",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "悔やむと書いてミライ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "アイディスマイル",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "メルティランドナイトメア",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ビバハピ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "カトラリー",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ベノム",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "テレキャスタービーボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ミラクルペイント",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "Just Be Friends",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "フラジール",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ヒバナ -Reloaded-",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ドラマツルギー",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "セカイ",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "ワーワーワールド",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                },
+                {
+                  "title": "群青讃歌",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 1st 最终场官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/220204_3/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "live-2nd",
+          "label": "2nd · Will",
+          "dates": "东京公演（千叶） 2023-01-07～2023-01-09／大阪 2023-02-25～2023-02-26",
+          "format": "3DCG 角色＋现场乐队",
+          "summary": "SEGA 的歌单与东京最终场蓝光曲序一致。官方报道图片拍摄于东京首日，逐曲表未单独指定具体场次。",
+          "sources": [
+            {
+              "title": "SEGA 2nd 官方报告与逐曲署名",
+              "url": "https://www.sega.jp/topics/detail/230228_2/"
+            },
+            {
+              "title": "2nd 官方场次与主办",
+              "url": "https://pjsekai.sega.jp/colorfullive/2nd-will/index.html"
+            },
+            {
+              "title": "日本哥伦比亚 2nd 东京最终场蓝光歌单",
+              "url": "https://columbia.jp/projectsekai/COXA-1311.html"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "all",
+              "label": "SEGA 官方报告歌单 · 全部曲目",
+              "basis": "采用 SEGA 官方逐曲演出署名，含安可。",
+              "total_slots": 23,
+              "slots": [
+                {
+                  "title": "STAGE OF SEKAI",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "Calc.",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "モア！ジャンプ！モア！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ヴァンパイア",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "シネマ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ECHO",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "トンデモワンダーズ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "踊れオーケストラ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "悔やむと書いてミライ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "フォニイ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "千本桜",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "テレキャスタービーボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "にっこり^^調査隊のテーマ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "天使のクローバー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "心予報",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "街",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "DAYBREAK FRONTLINE",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ビターチョコデコレーション",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ロウワー",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ヒバナ -Reloaded-",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ステラ",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "群青讃歌",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "Journey",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "oc",
+              "label": "SEGA 官方报告歌单 · 原创角色共演曲",
+              "basis": "采用 SEGA 官方逐曲演出署名，含安可。 此口径只列有原创角色的曲目，含跨团曲和原创角色独唱或合唱。",
+              "total_slots": 21,
+              "slots": [
+                {
+                  "title": "STAGE OF SEKAI",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "Calc.",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "モア！ジャンプ！モア！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ヴァンパイア",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "シネマ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ECHO",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "トンデモワンダーズ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "踊れオーケストラ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "悔やむと書いてミライ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "フォニイ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "テレキャスタービーボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "にっこり^^調査隊のテーマ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "天使のクローバー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "心予報",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "街",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "DAYBREAK FRONTLINE",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ビターチョコデコレーション",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ロウワー",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ヒバナ -Reloaded-",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "ステラ",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                },
+                {
+                  "title": "Journey",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "SEGA 2nd 官方报告与逐曲署名",
+                    "url": "https://www.sega.jp/topics/detail/230228_2/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "live-3rd",
+          "label": "3rd · Evolve",
+          "dates": "东京公演（千叶） 2024-01-26～2024-01-28／大阪 2024-02-17～2024-02-18",
+          "format": "3DCG 角色＋现场乐队",
+          "summary": "从本届改为昼夜两版，设不同的重点角色。1 月 28 日夜场有完整逐人歌唱名单。",
+          "sources": [
+            {
+              "title": "3rd 官方场次、昼夜分版与主办",
+              "url": "https://pjsekai.sega.jp/colorfullive/3rd-evolve/index.html"
+            },
+            {
+              "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+              "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+            },
+            {
+              "title": "Colorful Palette 3rd 舞台图像制作说明",
+              "url": "https://media.colorfulpalette.co.jp/n/n5b3c7fe16970"
+            },
+            {
+              "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+              "url": "https://dengekionline.com/articles/221659/"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "all",
+              "label": "2024-01-28 东京夜场 · 全部曲目",
+              "basis": "采用当场记者逐曲名单，并与发行方夜版曲序交叉核对。生日、主持和侧屏镜头不计入歌唱曲数。",
+              "total_slots": 24,
+              "slots": [
+                {
+                  "title": "Journey",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "ショウタイム・ルーラー",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "エイリアンエイリアン",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "トンデモワンダーズ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "セツナトリップ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "イフ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "モア！ジャンプ！モア！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "アイディスマイル",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "ジェヘナ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "ザムザ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "雨とペトラ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "Ready Steady",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "虚ろを扇ぐ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "STAGE OF SEKAI",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "Hello, Worker",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "the WALL",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "セカイ",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "仮死化",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "Mr. Showtime",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "てらてら",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "パラソルサイダー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "バグ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "アイムマイン",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "oc",
+              "label": "2024-01-28 东京夜场 · 原创角色共演曲",
+              "basis": "采用当场记者逐曲名单，并与发行方夜版曲序交叉核对。生日、主持和侧屏镜头不计入歌唱曲数。 此口径只列有原创角色的曲目，含跨团曲和原创角色独唱或合唱。",
+              "total_slots": 22,
+              "slots": [
+                {
+                  "title": "Journey",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "ショウタイム・ルーラー",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "エイリアンエイリアン",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "トンデモワンダーズ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "セツナトリップ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "イフ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "モア！ジャンプ！モア！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "アイディスマイル",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "ジェヘナ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "ザムザ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "雨とペトラ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "Ready Steady",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "虚ろを扇ぐ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "STAGE OF SEKAI",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "Hello, Worker",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "the WALL",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "仮死化",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "Mr. Showtime",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "てらてら",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "パラソルサイダー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "バグ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "电击 Online · 1 月 28 日夜场实地报道与逐曲名单",
+                    "url": "https://dengekionline.com/articles/221659/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "day",
+              "label": "东京最终日昼场 · 蓝光歌单",
+              "basis": "日本哥伦比亚发行表可核对曲目和团级标签。昼场逐人演出署名待核。",
+              "total_slots": 24,
+              "slots": [
+                {
+                  "title": "Journey",
+                  "group": "",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "ショウタイム・ルーラー",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "フィクサー",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "にっこり^^調査隊のテーマ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "地球最後の告白を",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "イフ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "アイドル新鋭隊",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "ロウワー",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "メリュー",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "ザムザ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "フェレス",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "街",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "虚ろを扇ぐ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "フロムトーキョー",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "アトラクトライト",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "the WALL",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "セカイ",
+                  "group": "VIRTUAL SINGER",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "仮死化",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "Mr. Showtime",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "てらてら",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "パラソルサイダー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "バグ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "アイムマイン",
+                  "group": "VIRTUAL SINGER",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 3rd 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1352-3/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "live-4th",
+          "label": "4th · Unison",
+          "dates": "大阪 2024-12-13～2024-12-15／东京公演（千叶） 2025-01-24～2025-01-26",
+          "format": "3DCG 角色＋现场乐队",
+          "summary": "官方说明两版的全场成员相同，各个 SEKAI 的虚拟歌手阵容随歌单变化。1 月 24 日夜场有完整逐人名单。",
+          "sources": [
+            {
+              "title": "4th 官方场次及昼夜歌单",
+              "url": "https://pjsekai.sega.jp/colorfullive/4th-unison/index.html"
+            },
+            {
+              "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+              "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+            },
+            {
+              "title": "电影转播发行方 Live Viewing Japan 4th 公告",
+              "url": "https://prtimes.jp/main/html/rd/p/000001768.000003481.html"
+            },
+            {
+              "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+              "url": "https://www.gamer.ne.jp/news/202501260011/"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "all",
+              "label": "2025-01-24 东京夜场 · 全部曲目",
+              "basis": "采用当场记者逐曲名单，并与发行方夜版曲序交叉核对。生日、主持和侧屏镜头不计入歌唱曲数。",
+              "total_slots": 24,
+              "slots": [
+                {
+                  "title": "アイムマイン",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "MOTTO!!!",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ポッピンキャンディ☆フィーバー！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "チュルリラ・チュルリラ・ダッダッダ！",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "世界を照らすテトラッド",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "フォニイ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "トワイライトライト",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "インテグラル",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ヒバナ -Reloaded-",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "酔いどれ知らず",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "Beyond the way",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ショウタイム・ルーラー",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "レグルス",
+                  "group": "Leo/need",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ももいろの鍵",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "仮死化",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ノマド",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "成敗いたAAAAAす！",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "パラソルサイダー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "Peaky Peaky",
+                  "group": "Leo/need",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "キティ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "Flyer!",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "Be The MUSIC!",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "熱風",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "oc",
+              "label": "2025-01-24 东京夜场 · 原创角色共演曲",
+              "basis": "采用当场记者逐曲名单，并与发行方夜版曲序交叉核对。生日、主持和侧屏镜头不计入歌唱曲数。 此口径只列有原创角色的曲目，含跨团曲和原创角色独唱或合唱。",
+              "total_slots": 22,
+              "slots": [
+                {
+                  "title": "MOTTO!!!",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ポッピンキャンディ☆フィーバー！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "チュルリラ・チュルリラ・ダッダッダ！",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "世界を照らすテトラッド",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "フォニイ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "トワイライトライト",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "インテグラル",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ヒバナ -Reloaded-",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "酔いどれ知らず",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "Beyond the way",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ショウタイム・ルーラー",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "レグルス",
+                  "group": "Leo/need",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ももいろの鍵",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "仮死化",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "ノマド",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "成敗いたAAAAAす！",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "パラソルサイダー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "Peaky Peaky",
+                  "group": "Leo/need",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "キティ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "Flyer!",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                },
+                {
+                  "title": "熱風",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 24 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202501260011/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "day",
+              "label": "东京最终日昼场 · 蓝光歌单",
+              "basis": "日本哥伦比亚发行表可核对曲目和团级标签。昼场逐人演出署名待核。",
+              "total_slots": 24,
+              "slots": [
+                {
+                  "title": "アイムマイン",
+                  "group": "VIRTUAL SINGER",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "MOTTO!!!",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "ヴァンパイア",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "テレキャスタービーボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "世界を照らすテトラッド",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "神っぽいな",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "トワイライトライト",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "インテグラル",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "夜もすがら君想ふ",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "DAYBREAK FRONTLINE",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "Beyond the way",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "Glory Steady Go!",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "バグ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "blender",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "はぐ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "ステラ",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "成敗いたAAAAAす！",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "レグルス",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "ももいろの鍵",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "キティ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "Flyer!",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "Be The MUSIC!",
+                  "group": "VIRTUAL SINGER",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                },
+                {
+                  "title": "熱風",
+                  "group": "",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 4th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/projectsekai/COXA-1376.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "live-5th",
+          "label": "5th · Frontier",
+          "dates": "大阪 2025-12-12～2025-12-14／东京公演（千叶） 2026-01-23～2026-01-25",
+          "format": "3DCG 角色＋现场乐队",
+          "summary": "1 月 23 日夜场有三首虚拟歌手六人合唱。侧屏角色出场与逐曲歌唱署名分别处理。",
+          "sources": [
+            {
+              "title": "5th 官方场次及昼夜歌单",
+              "url": "https://pjsekai.sega.jp/colorfullive/5th-frontier/schedule-and-ticket.html"
+            },
+            {
+              "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+              "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+            },
+            {
+              "title": "SEGA 5th 夜场报道、主办与声音制作访谈",
+              "url": "https://www.sega.co.jp/segaway/articles/260915_2/"
+            },
+            {
+              "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+              "url": "https://www.gamer.ne.jp/news/202601250011/"
+            },
+            {
+              "title": "4Gamer · 1 月 23 日同场逐曲名单交叉核对",
+              "url": "https://www.4gamer.net/games/476/G047609/20260129038/"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "all",
+              "label": "2026-01-23 东京夜场 · 全部曲目",
+              "basis": "采用当场记者逐曲名单，并与发行方夜版曲序交叉核对。生日、主持和侧屏镜头不计入歌唱曲数。",
+              "total_slots": 24,
+              "slots": [
+                {
+                  "title": "その音が鳴るなら",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "透明エレジー",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "混沌ブギ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "アイリッド",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "リアライズ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "春嵐",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "オーバーライド",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "アンチユー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "余花にみとれて",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "熱異常",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "Be The MUSIC!",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "キティ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "Glory Steady Go!",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "はぐ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "てらてら",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "シネマ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "Connecting",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "D/N/A",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "Sympathy",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "サイバーパンクデッドボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "キラー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "ULTRA C",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "ハローセカイ",
+                  "group": "VIRTUAL SINGER",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "ペンタトニック",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "oc",
+              "label": "2026-01-23 东京夜场 · 原创角色共演曲",
+              "basis": "采用当场记者逐曲名单，并与发行方夜版曲序交叉核对。生日、主持和侧屏镜头不计入歌唱曲数。 此口径只列有原创角色的曲目，含跨团曲和原创角色独唱或合唱。",
+              "total_slots": 21,
+              "slots": [
+                {
+                  "title": "その音が鳴るなら",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "透明エレジー",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "混沌ブギ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "アイリッド",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "リアライズ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "春嵐",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "オーバーライド",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "アンチユー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "余花にみとれて",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "熱異常",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "キティ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "Glory Steady Go!",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "はぐ",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "てらてら",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "シネマ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "D/N/A",
+                  "group": "25時、ナイトコードで。",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "Sympathy",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "サイバーパンクデッドボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "キラー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "ULTRA C",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                },
+                {
+                  "title": "ペンタトニック",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "Gamer · 1 月 23 日夜场实地报道与逐曲名单",
+                    "url": "https://www.gamer.ne.jp/news/202601250011/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "day",
+              "label": "东京最终日昼场 · 蓝光歌单",
+              "basis": "日本哥伦比亚发行表可核对曲目和团级标签。昼场逐人演出署名待核。",
+              "total_slots": 24,
+              "slots": [
+                {
+                  "title": "アクセラレイト",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "春嵐",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "オーバーライド",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "JUMPIN' OVER !",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "混沌ブギ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "フィラメントフィーバー",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "透明エレジー",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "オーダーメイド",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "虚無さん",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "熱異常",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "Be The MUSIC!",
+                  "group": "VIRTUAL SINGER",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "モア！ジャンプ！モア！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "虚ろを扇ぐ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "ザムザ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "レグルス",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "にっこり^^調査隊のテーマ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "Connecting",
+                  "group": "VIRTUAL SINGER",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "D/N/A",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "Sympathy",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "サイバーパンクデッドボーイ",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "キラー",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "ULTRA C",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "ハローセカイ",
+                  "group": "VIRTUAL SINGER",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                },
+                {
+                  "title": "ペンタトニック",
+                  "group": "",
+                  "vs": null,
+                  "source": {
+                    "title": "日本哥伦比亚 5th 东京最终日昼夜蓝光歌单",
+                    "url": "https://columbia.jp/prod-info/COXA-1407-09/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "live-6th",
+          "label": "6th · Crossing",
+          "dates": "神户 2026-12-25～2026-12-27／横滨 2027-02-26～2027-02-28",
+          "format": "3DCG 角色＋现场乐队",
+          "summary": "官方公告主打跨团共演与现场专门录制的歌唱，入场音源卡将含三首新录歌唱。两版各个 SEKAI 的虚拟歌手阵容有差异，公演尚未开始。",
+          "sources": [
+            {
+              "title": "6th 官方神户与横滨场次及 A/B 版",
+              "url": "https://pjsekai.sega.jp/colorfullive/6th-crossing/schedule-and-ticket.html"
+            },
+            {
+              "title": "SEGA 6th 联合演出与重新录制歌唱公告",
+              "url": "https://www.sega.jp/topics/detail/260728_2/"
+            },
+            {
+              "title": "电影转播发行方 Live Viewing Japan 6th 场次与主办",
+              "url": "https://liveviewing.jp/projectsekai-6th-crossing/"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "live-6th-a",
+              "label": "A 版（神户昼场／横滨夜场）",
+              "basis": "截至资料日期，公演尚未举办。",
+              "total_slots": null,
+              "slots": []
+            },
+            {
+              "id": "live-6th-b",
+              "label": "B 版（神户夜场／横滨昼场）",
+              "basis": "截至资料日期，公演尚未举办。",
+              "total_slots": null,
+              "slots": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sekai-symphony",
+      "title": "SEKAI SYMPHONY",
+      "description": "日本线下管弦乐会。2021–2025 年使用横滨发行资料的歌唱署名段。2026 年单列现场报告。",
+      "editions": [
+        {
+          "id": "2021",
+          "label": "Symphony 2021",
+          "dates": "2021-10-16 横滨 · Pacifico Yokohama 国立大音乐厅",
+          "format": "管弦乐团＋特别乐队",
+          "summary": "东京爱乐交响乐团＋特别乐队。天马司、草薙宁宁的声优作为现场嘉宾。官方网站只预告部分曲目，发行资料补列夜场安可《シネマ》《トンデモワンダーズ》《群青讃歌》。同场也有纯器乐《セカイ》。",
+          "sources": [
+            {
+              "title": "2021 年官方公演资料",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/2021/index.html"
+            },
+            {
+              "title": "2021 年官方发行曲目及 Vocal 署名",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "yokohama-credits",
+              "label": "横滨发行版 · VS 署名段",
+              "unit": "段",
+              "basis": "每段按官方发行曲目表的一栏 Vocal 署名计数。分母为本版至少署名一名 VS 的段落。段内有多首曲目时，名单对应整段。",
+              "total_slots": 10,
+              "slots": [
+                {
+                  "title": "セカイ",
+                  "group": "跨团主题曲",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "ステラ／霽れを待つ",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "アイノマテリアル／モア！ジャンプ！モア！",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "Ready Steady／RAD DOGS",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "ワーワーワールド",
+                  "group": "跨团主题曲",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "セカイはまだ始まってすらいない／Glory Steady Go!／スイートマジック／ミラクルペイント",
+                  "group": "Wonderlands×Showtime · 段内含嘉宾组曲",
+                  "vs": [
+                    "Miku",
+                    "Rin",
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "ジャックポットサッドガール／アイディスマイル",
+                  "group": "25时，Nightcord见。",
+                  "vs": [
+                    "Miku",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "シネマ",
+                  "group": "Vivid BAD SQUAD · 安可",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "トンデモワンダーズ",
+                  "group": "Wonderlands×Showtime · 安可",
+                  "vs": [
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                },
+                {
+                  "title": "群青讃歌",
+                  "group": "跨团主题曲 · 安可",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2021 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2022",
+          "label": "Symphony 2022",
+          "dates": "2022-06-11 横滨 · Pacifico Yokohama 国立大音乐厅",
+          "format": "管弦乐团＋特别乐队",
+          "summary": "东京爱乐交响乐团＋特别乐队。25时四位声优嘉宾同台。发行曲目还包括《ワーワーワールド》《群青讃歌》及五首安可选曲的纯器乐编曲。",
+          "sources": [
+            {
+              "title": "2022 年官方公演资料",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/2022/index.html"
+            },
+            {
+              "title": "2022 年官方发行曲目及 Vocal 署名",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2022/index.html"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "yokohama-credits",
+              "label": "横滨发行版 · VS 署名段",
+              "unit": "段",
+              "basis": "每段按官方发行曲目表的一栏 Vocal 署名计数。分母为本版至少署名一名 VS 的段落。段内有多首曲目时，名单对应整段。",
+              "total_slots": 6,
+              "slots": [
+                {
+                  "title": "needLe／ステラ",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2022 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2022/index.html"
+                  }
+                },
+                {
+                  "title": "モア！ジャンプ！モア！／Color of Drops",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku",
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "2022 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2022/index.html"
+                  }
+                },
+                {
+                  "title": "RAD DOGS／シネマ",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2022 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2022/index.html"
+                  }
+                },
+                {
+                  "title": "Glory Steady Go!／トンデモワンダーズ",
+                  "group": "Wonderlands×Showtime",
+                  "vs": [
+                    "Luka",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2022 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2022/index.html"
+                  }
+                },
+                {
+                  "title": "命に嫌われている／アイディスマイル／限りなく灰色へ／ジャックポットサッドガール／カナデトモスソラ",
+                  "group": "25时，Nightcord见。 · 嘉宾组曲",
+                  "vs": [
+                    "Miku",
+                    "MEIKO",
+                    "Rin",
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "2022 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2022/index.html"
+                  }
+                },
+                {
+                  "title": "セカイ",
+                  "group": "跨团主题曲",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2022 年官方发行曲目及 Vocal 署名",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2022/index.html"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2023",
+          "label": "Symphony 2023",
+          "dates": "2023-06-10 横滨 · Pacifico Yokohama 国立大音乐厅",
+          "format": "管弦乐团＋特别乐队",
+          "summary": "东京爱乐交响乐团＋特别乐队。Leo/need 的星乃一歌、天马咲希两位声优嘉宾入唱。原公布的日野森志步声优中岛由贵因病取消出演，发行资料也只署名前两位现场嘉宾。镜音连在《アトラクトライト》获单曲署名。",
+          "sources": [
+            {
+              "title": "2023 年官方公演资料",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/2023/index.html"
+            },
+            {
+              "title": "2023 年官方发行曲目及 Vocal 署名",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/index.html"
+            },
+            {
+              "title": "2023 年官方 Vocal 署名原图",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+            },
+            {
+              "title": "Warner Music Japan · 2023 年发行范围",
+              "url": "https://wmg.jp/sekai-symphony/discography/27992"
+            },
+            {
+              "title": "中岛由贵所属事务所 · 取消出演公告",
+              "url": "https://www.beffect.co.jp/information/20230607ny/"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "yokohama-credits",
+              "label": "横滨发行版 · VS 署名段",
+              "unit": "段",
+              "basis": "每段按官方发行曲目表的一栏 Vocal 署名计数。分母为本版至少署名一名 VS 的段落。段内有多首曲目时，名单对应整段。",
+              "total_slots": 7,
+              "slots": [
+                {
+                  "title": "DREAM PLACE／ももいろの鍵",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Luka",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2023 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "仮死化／Awake Now",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Miku",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2023 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "88☆彡／potatoになっていく",
+                  "group": "Wonderlands×Showtime",
+                  "vs": [
+                    "Miku",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2023 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "再生／Iなんです",
+                  "group": "25时，Nightcord见。",
+                  "vs": [
+                    "Miku",
+                    "Rin"
+                  ],
+                  "source": {
+                    "title": "2023 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "ロキ／Voices／Flyway／オーダーメイド／相生",
+                  "group": "Leo/need · 段内含嘉宾组曲",
+                  "vs": [
+                    "Rin",
+                    "Len",
+                    "Luka",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2023 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "アトラクトライト",
+                  "group": "Leo/need · 安可",
+                  "vs": [
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "2023 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "Journey",
+                  "group": "跨团主题曲 · 安可",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2023 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2023/img/tracklist.png"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2024",
+          "label": "Symphony 2024",
+          "dates": "2024-06-08 横滨 · Pacifico Yokohama 国立大音乐厅／2024-07-20 大阪 · 大阪国际会议场主厅",
+          "format": "管弦乐团＋特别乐队",
+          "summary": "Vivid BAD SQUAD 四位声优在两地受邀。横滨由东京爱乐交响乐团演奏，大阪由大阪交响乐团演奏，均与特别乐队合作。CD 和 Blu-ray 收录横滨场。",
+          "sources": [
+            {
+              "title": "2024 年官方公演资料",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/2024/index.html"
+            },
+            {
+              "title": "2024 年官方发行曲目及 Vocal 署名",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/index.html"
+            },
+            {
+              "title": "2024 年官方 Vocal 署名原图",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+            },
+            {
+              "title": "Warner Music Japan · 2024 年发行范围",
+              "url": "https://wmg.jp/sekai-symphony/discography/29628"
+            },
+            {
+              "title": "Kyodo Osaka · 2024 大阪场资料",
+              "url": "https://kyodo-osaka.co.jp/search/detail/7398"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "yokohama-credits",
+              "label": "横滨发行版 · VS 署名段",
+              "unit": "段",
+              "basis": "每段按官方发行曲目表的一栏 Vocal 署名计数。分母为本版至少署名一名 VS 的段落。段内有多首曲目时，名单对应整段。",
+              "total_slots": 7,
+              "slots": [
+                {
+                  "title": "STAGE OF SEKAI／purpose",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Rin",
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "2024 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "はぐ／JUMPIN’ OVER !",
+                  "group": "MORE MORE JUMP！",
+                  "vs": [
+                    "Miku",
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "2024 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "キラピピ★キラピカ／箱庭のコラル",
+                  "group": "Wonderlands×Showtime",
+                  "vs": [
+                    "MEIKO",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2024 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "キティ／演劇",
+                  "group": "25时，Nightcord见。",
+                  "vs": [
+                    "Len",
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "2024 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "Traits／ひつじがいっぴき／ミライ／仮死化／烈火",
+                  "group": "Vivid BAD SQUAD · 嘉宾组曲",
+                  "vs": [
+                    "Luka",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2024 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "Beyond the way",
+                  "group": "Vivid BAD SQUAD · 安可",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2024 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "跨团主题曲 · 安可",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2024 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2024/img/tracklist.png"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2025",
+          "label": "Symphony 2025",
+          "dates": "2025-06-15 横滨 · Pacifico Yokohama 国立大音乐厅／2025-11-30 大阪 · 大阪国际会议场主厅",
+          "format": "管弦乐团＋特别乐队",
+          "summary": "MORE MORE JUMP！担任年度声优嘉宾。横滨场为桐谷遥、日野森雫两位，大阪场为四位全员。CD 和 Blu-ray 以横滨场为主，另收录大阪特别嘉宾两曲。",
+          "sources": [
+            {
+              "title": "2025 年官方公演资料",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/2025/index.html"
+            },
+            {
+              "title": "2025 年官方发行曲目及 Vocal 署名",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/index.html"
+            },
+            {
+              "title": "2025 年官方 Vocal 署名原图",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+            },
+            {
+              "title": "Warner Music Japan · 2025 年发行范围",
+              "url": "https://wmg.jp/sekai-symphony/discography/31460"
+            },
+            {
+              "title": "Kyodo Osaka · 2025 大阪场资料",
+              "url": "https://kyodo-osaka.co.jp/search/detail/9910"
+            },
+            {
+              "title": "Warner Music Japan · 大阪场《アイドル新鋭隊》官方演出视频",
+              "url": "https://www.youtube.com/watch?v=TmUX33Tw94I"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "yokohama-credits",
+              "label": "横滨发行版 · VS 署名段",
+              "unit": "段",
+              "basis": "每段按官方发行曲目表的一栏 Vocal 署名计数。分母为本版至少署名一名 VS 的段落。段内有多首曲目时，名单对应整段。",
+              "total_slots": 7,
+              "slots": [
+                {
+                  "title": "「1」／レグルス",
+                  "group": "Leo/need",
+                  "vs": [
+                    "Luka",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "下剋上／blender",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": [
+                    "Rin",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "オールセーブチャレンジ／サイバーパンクデッドボーイ",
+                  "group": "Wonderlands×Showtime",
+                  "vs": [
+                    "Rin",
+                    "KAITO"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "余花にみとれて／トリコロージュ",
+                  "group": "25时，Nightcord见。",
+                  "vs": [
+                    "Miku",
+                    "MEIKO"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "チームメイト／イフ／はしる！とおく！とどく！／パラソルサイダー／アンチユー",
+                  "group": "MORE MORE JUMP！ · 嘉宾演唱",
+                  "vs": [
+                    "Miku",
+                    "Len",
+                    "Luka"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "アイドル新鋭隊",
+                  "group": "MORE MORE JUMP！ · 安可",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                },
+                {
+                  "title": "熱風",
+                  "group": "跨团主题曲 · 安可",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "osaka-bonus",
+              "label": "大阪发行选段 · VS 署名段",
+              "unit": "段",
+              "basis": "发行版仅选收大阪场两首嘉宾曲，两首共用一栏 Vocal 署名。官方单曲视频另外明确标注《アイドル新鋭隊》由 MORE MORE JUMP！与初音未来演绎。",
+              "total_slots": 1,
+              "slots": [
+                {
+                  "title": "チームメイト／アイドル新鋭隊（大阪公演 ver.）",
+                  "group": "MORE MORE JUMP！ · 四位声优",
+                  "vs": [
+                    "Miku",
+                    "Len"
+                  ],
+                  "source": {
+                    "title": "2025 年官方 Vocal 署名原图",
+                    "url": "https://pjsekai.sega.jp/sekaisymphony/cd_blu-ray_2025/img/tracklist.png"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026",
+          "label": "Symphony 2026",
+          "dates": "2026-06-07 大阪／2026-06-13 横滨／2026-08-11 东京 · 东京国际论坛 C 厅",
+          "format": "常规场＋纯器乐场",
+          "summary": "常规场由天马咲希、桐谷遥、白石杏、草薙宁宁、晓山瑞希五位声优作嘉宾，每个原创团体各一位。东京 Instrumental Harmony 全场纯管弦乐，星乃一歌声优野口瑠璃子主持，じん为谈话嘉宾。2027-03-17 计划发行横滨与东京的 CD，Blu-ray 计划仅收横滨。发行方尚未公布逐曲 Vocal 署名。 横滨昼场另可确认初音未来的屏幕旁白，以及在《群青讃歌》的歌唱。",
+          "sources": [
+            {
+              "title": "2026 年官方公演资料",
+              "url": "https://pjsekai.sega.jp/sekaisymphony/2026/index.html"
+            },
+            {
+              "title": "SEGA · 2026 演出日期、嘉宾与纯器乐口径",
+              "url": "https://www.sega.jp/topics/detail/260127_2/"
+            },
+            {
+              "title": "Kyodo Osaka · 2026 大阪场",
+              "url": "https://kyodo-osaka.co.jp/search/detail/12092"
+            },
+            {
+              "title": "东京国际论坛 · Instrumental Harmony",
+              "url": "https://www.t-i-forum.co.jp/visitors/event/detail.html?id=20260811_0129"
+            },
+            {
+              "title": "Warner Music Japan · 2026 年发行范围",
+              "url": "https://wmg.jp/sekai-symphony/discography/33265"
+            },
+            {
+              "title": "Warner Music Japan · 2026 年 Blu-ray 预告",
+              "url": "https://wmg.jp/sekai-symphony/discography/33264"
+            },
+            {
+              "title": "4Gamer · 横滨昼场现场报道与曲目表",
+              "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+            },
+            {
+              "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+              "url": "https://www.gamer.ne.jp/news/202608250021"
+            }
+          ],
+          "programmes": [
+            {
+              "id": "yokohama-day",
+              "label": "6 月 13 日横滨昼场 · 现场报告",
+              "basis": "按逐首拆分组曲，共 19 首。4Gamer 指名初音未来演唱《群青讃歌》，其他逐曲虚拟歌手署名待核。屏幕旁白另记。",
+              "total_slots": 19,
+              "slots": [
+                {
+                  "title": "ペンタトニック",
+                  "group": "管弦乐团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "Sympathy",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "その音が鳴るなら",
+                  "group": "Leo/need",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "アイリッド",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "征け",
+                  "group": "ワンダーランズ×ショウタイム",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "ザムザ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "君の夜をくれ",
+                  "group": "25時、ナイトコードで。",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "私は、私達は",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "Polar Star",
+                  "group": "MORE MORE JUMP！",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "透過する温度",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "街",
+                  "group": "Vivid BAD SQUAD",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "オルターエゴ",
+                  "group": "跨团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "エンヴィーベイビー",
+                  "group": "跨团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "モザイクロール (Reloaded)",
+                  "group": "跨团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "如月アテンション",
+                  "group": "跨团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "グッバイ宣言",
+                  "group": "跨团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "群青讃歌",
+                  "group": "跨团",
+                  "vs": [
+                    "Miku"
+                  ],
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "ハローセカイ",
+                  "group": "管弦乐团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                },
+                {
+                  "title": "Worlders",
+                  "group": "跨团",
+                  "vs": null,
+                  "source": {
+                    "title": "4Gamer · 横滨昼场现场报道与曲目表",
+                    "url": "https://www.4gamer.net/games/476/G047609/20260616019/"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "tokyo-day",
+              "label": "8 月 11 日东京昼场 · Instrumental Harmony",
+              "basis": "官方公布全场为无歌唱的纯管弦乐。Gamer 当场报道列出包括谢幕曲在内的 17 首。",
+              "total_slots": 17,
+              "slots": [
+                {
+                  "title": "ペンタトニック",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "透明なパレット",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "フロート・プランナー",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "オールイン・ワン",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "CR詠ZY",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "化けの花",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "あなたの空が泣くのなら",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "ワンスアポンアドリーム",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "光",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "羽歌",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "天秤、指先で触れて",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "ステラ",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "あちこちデートさん",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "ミルククラウン・オン・ソーネチカ",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "NEO",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "Be The MUSIC!",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                },
+                {
+                  "title": "セカイ",
+                  "group": "管弦乐团",
+                  "vs": [],
+                  "source": {
+                    "title": "Gamer · 8 月 11 日东京昼场现场报道与曲目表",
+                    "url": "https://www.gamer.ne.jp/news/202608250021"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2027",
+          "label": "Symphony 2027",
+          "dates": "计划 2027-05-01 横滨／2027-07-17 大阪／2027-11-23 东京",
+          "format": "已官宣",
+          "summary": "SEGA 于 2026-11-26 公布。常规场宣布每个原创团体各一位声优嘉宾。东京 Classic 公告为纯管弦乐生演奏，不含舞台影像或歌唱。三地仍属未来公演。",
+          "sources": [
+            {
+              "title": "SEGA · 2027 Symphony 和东京 Classic 公告",
+              "url": "https://www.sega.jp/topics/detail/261126_3/"
+            }
+          ],
+          "programmes": []
+        }
+      ]
+    }
+  ]
+}
